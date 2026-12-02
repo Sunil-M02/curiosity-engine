@@ -117,6 +117,180 @@ export const authors: Author[] = [
 
 export const articles: Article[] = [
   {
+    id: "vitamin-b12-catalyst-zinc-air-battery",
+    slug: "vitamin-b12-catalyst-zinc-air-battery",
+    title: "Vitamin B12 Catalyst Powers 250-Cycle Rechargeable Zinc-Air Battery",
+    metaTitle: "Vitamin B12 Catalyst Powers 250-Cycle Rechargeable Zinc-Air Battery | CuriosityFields",
+    excerpt: "University of Cordoba chemists covalently anchored vitamin B12 onto carbon nanotubes to create a rechargeable zinc-air battery completing up to 250 cycles.",
+    metaDescription: "Vitamin B12 covalently bonded to carbon nanotubes powers a safer, nonflammable 250-cycle rechargeable zinc-air battery prototype.",
+    category: "future-innovation",
+    author: authors[1],
+    coverImage: "/images/articles/vitamin-b12-catalyst-zinc-air-battery.jpg",
+    publishedAt: "2026-12-02",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["zinc-air battery","vitamin B12","energy storage","electrocatalyst","clean energy"],
+    content: `<p class="lead">Chemists at the University of Cordoba have built a rechargeable zinc-air battery that uses vitamin B12 anchored to carbon nanotubes as its air-electrode catalyst, completing up to 250 charge and discharge cycles without flammable electrolytes, according to research published in the <a href="https://pubs.rsc.org/ta/article/14/50/34201/1280936/A-vitamin-B12-based-air-electrode-for-high" target="_blank" rel="noopener noreferrer">Journal of Materials Chemistry A</a> (DOI: <a href="https://doi.org/10.1039/d6ta02773c" target="_blank" rel="noopener noreferrer">10.1039/d6ta02773c</a>). By demonstrating that a natural biomolecule can drive both oxygen reduction and oxygen evolution reactions, the prototype points toward safer, recyclable alternatives to conventional lithium-ion storage.</p>
+
+<p>Lithium-ion batteries dominate portable electronics and electric vehicles, yet mining lithium, cobalt, and nickel carries steep environmental and supply-chain costs while organic liquid electrolytes pose fire hazards. Zinc-air batteries offer an appealing alternative: zinc is abundant and recyclable, water-based electrolytes are nonflammable, and drawing oxygen directly from ambient air cuts internal battery weight. Expanding clean storage chemistries complements wider grid efforts in <a href="https://www.curiosityfields.com/article/long-duration-energy-storage-grid-resilience-illinois">long-duration storage</a> and <a href="https://www.curiosityfields.com/article/flux-mediated-ligand-exchange-tunable-metal-organic-framework-glass">tunable MOF glass</a>.</p>
+
+<h2>How Vitamin B12 Unlocks Rechargeable Zinc-Air Cycling</h2>
+
+<p>Most commercial zinc-air cells, such as those in hearing aids, are single-use primary batteries because recharging requires a catalyst that efficiently handles two opposite chemical reactions: the oxygen reduction reaction (ORR) during discharge and the oxygen evolution reaction (OER) during charging. Earlier bio-inspired air electrodes tested iron-containing proteins like hemoglobin and catalase, but those systems struggled with sustained rechargeability.</p>
+
+<p>Lead researchers Valentin Garcia-Caballero, Miguel Lopez-Leon, Manuel Cano, and colleagues solved that limitation by covalently bonding non-pyrolyzed vitamin B12 onto carboxylic-acid-functionalized single-walled carbon nanotubes (VitB12-SWCNTs). Unlike high-temperature pyrolysis that destroys delicate molecular structures, covalent anchoring preserved the cobalt-centered corrin ring intact.</p>
+
+<p>Density functional theory calculations and electrochemical tests reported via <a href="https://www.eurekalert.org/news-releases/1150476" target="_blank" rel="noopener noreferrer">EurekAlert</a> and <a href="https://www.sciencedaily.com/releases/2026/11/261117033909.htm" target="_blank" rel="noopener noreferrer">ScienceDaily</a> showed that VitB12-SWCNTs promote a direct four-electron ORR pathway with an onset potential of +0.85 V versus RHE, a +0.75 V improvement over older adsorbed vitamin B12 electrodes. Under strongly alkaline electrolyte conditions, the molecule shifts into a base-off conformation that also catalyzes OER cleanly.</p>
+
+<figure>
+  <img src="/images/articles/vitamin-b12-catalyst-zinc-air-battery-inline-1.jpg" alt="Clean scientific diagram of a rechargeable zinc-air battery cell showing a metallic zinc anode, aqueous alkaline electrolyte, and a porous carbon-nanotube air cathode functionalized with cobalt-centered vitamin B12 molecules exchanging ambient oxygen" />
+  <figcaption>Working architecture of the University of Cordoba zinc-air cell, where vitamin B12 covalently anchored to carbon nanotubes acts as a bifunctional catalyst for oxygen reduction and evolution.</figcaption>
+</figure>
+
+<h2>Comparing Conventional Lithium-Ion vs. Vitamin B12 Zinc-Air Cells</h2>
+
+<p>Weighing the prototype's electrochemical metrics against conventional lithium-ion packs clarifies both its promise and current laboratory stage.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Battery Chemistry</th>
+      <th>Electrolyte & Safety</th>
+      <th>Catalyst / Key Materials</th>
+      <th>Prototype Performance</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Conventional Lithium-Ion</td>
+      <td>Flammable organic solvent electrolyte</td>
+      <td>Lithium, cobalt, nickel, graphite</td>
+      <td>Commercial standard; thousands of cycles, higher fire risk</td>
+    </tr>
+    <tr>
+      <td>VitB12-SWCNT Zinc-Air</td>
+      <td>Nonflammable water-based alkaline electrolyte</td>
+      <td>Recyclable zinc + vitamin B12 on carbon nanotubes</td>
+      <td>199.4 mAh/g at 1.6 A/g; up to 250 charge-discharge cycles</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>What Post-Mortem Diagnostics Revealed About Battery Aging</h2>
+
+<p>In full zinc-air cell tests, the VitB12-SWCNT air cathode delivered a specific capacity of 199.4 mAh per gram at 1.6 amperes per gram and ran for up to 250 charge-discharge cycles. Crucially, post-mortem X-ray photoelectron spectroscopy and electron microscopy showed that eventual capacity fade did not come from vitamin B12 washing off the nanotubes.</p>
+
+<p>Instead, zincate byproducts from the aqueous electrolyte gradually accumulated and buried the active catalytic surface, confirming that covalent anchoring kept the biomolecular catalyst intact, as noted in <a href="https://scitechdaily.com/scientists-develop-a-groundbreaking-rechargeable-battery-that-runs-on-vitamin-b12/" target="_blank" rel="noopener noreferrer">SciTechDaily</a>. Designing better electrolyte membranes or zincate-resistant pores could extend cycle life substantially.</p>
+
+<p>Integrating biological molecules with engineered nanomaterials echoes broader advances across <a href="https://www.curiosityfields.com/article/flexible-polymer-links-nanoparticle-crystal-superlattices">flexible polymer links</a>, <a href="https://www.curiosityfields.com/article/paper-thin-biohybrid-robots-swim-light-driven-muscle-cells">biohybrid swimming robots</a>, and <a href="https://www.curiosityfields.com/article/networked-metamaterials-absorb-impacts">networked metamaterials</a>, alongside precision nanoscale fabrication in <a href="https://www.curiosityfields.com/article/light-controlled-gene-editing-crispr-spatial-precision">light-controlled gene editing</a> and <a href="https://www.curiosityfields.com/article/ultrathin-multiferroic-films-eliminate-dead-layers-ai-chips">ultrathin multiferroic films</a>.</p>
+
+<p>While 250 cycles remains an early research benchmark compared with commercial grid batteries, proving that an everyday nutrient can replace scarce precious-metal air catalysts opens a realistic, sustainable path for stationary solar and wind energy storage.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>Why did researchers use vitamin B12 inside a zinc-air battery?</h3>
+<p>Vitamin B12 contains a cobalt center capable of driving both oxygen reduction during discharge and oxygen evolution during charging. Anchoring it to carbon nanotubes turns a biological nutrient into a durable bifunctional air-electrode catalyst.</p>
+
+<h3>How many charge cycles did the vitamin B12 battery survive?</h3>
+<p>The experimental zinc-air prototype completed up to 250 charge and discharge cycles and achieved a specific capacity of 199.4 mAh per gram at 1.6 amperes per gram.</p>
+
+<h3>Why are zinc-air batteries safer than lithium-ion batteries?</h3>
+<p>Zinc-air batteries use nonflammable, water-based alkaline electrolytes instead of volatile organic solvents, greatly reducing fire and thermal-runaway risks while relying on abundant, recyclable zinc.</p>
+
+<h3>What caused the prototype battery to lose capacity after 250 cycles?</h3>
+<p>Post-mortem imaging showed the vitamin B12 catalyst remained firmly attached to the carbon nanotubes. Capacity fade occurred because zincate salts gradually built up on the electrode surface and blocked oxygen reactions.</p>
+
+<h3>Could vitamin B12 batteries replace lithium-ion batteries in electric cars soon?</h3>
+<p>Not immediately. The technology is still at the laboratory prototype stage, with near-term potential focused on stationary renewable energy storage once cycle life and zincate management improve.</p>`
+  },
+  {
+    id: "harvard-lithium-niobate-uv-light-chip",
+    slug: "harvard-lithium-niobate-uv-light-chip",
+    title: "Harvard Thin-Film Lithium Niobate Chip Boosts UV Light Power 120-Fold",
+    metaTitle: "Harvard Thin-Film Lithium Niobate Chip Boosts UV Light Power 120-Fold | CuriosityFields",
+    excerpt: "Harvard engineers used 50-nanometer sidewall poling on thin-film lithium niobate to generate 4.2 milliwatts of 390-nm UV light, 120 times stronger than prior chips.",
+    metaDescription: "Sidewall-poled thin-film lithium niobate chips at Harvard convert red light into 4.2 mW of 390-nm UV light for quantum computers and compact sensors.",
+    category: "technology",
+    author: authors[0],
+    coverImage: "/images/articles/harvard-lithium-niobate-uv-light-chip.jpg",
+    publishedAt: "2026-12-02",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["lithium niobate","photonics","ultraviolet laser","quantum computing","Harvard SEAS"],
+    content: `<p class="lead">Harvard engineers have built a microscopic photonic chip that converts red light into 4.2 milliwatts of 390-nanometer ultraviolet light, delivering roughly 120 times more UV output power than previous thin-film lithium niobate devices, according to research published in Nature Communications and reported by <a href="https://www.sciencedaily.com/releases/2026/11/261126063333.htm" target="_blank" rel="noopener noreferrer">ScienceDaily</a> and <a href="https://scitechdaily.com/harvard-breakthrough-brings-powerful-uv-light-sources-onto-a-chip/" target="_blank" rel="noopener noreferrer">SciTechDaily</a>. By placing nanoscale metal electrodes directly along the sidewalls of etched optical waveguides, the team unlocked chip-scale UV power high enough to support trapped-ion quantum computers, portable atomic clocks, and compact environmental sensors.</p>
+
+<p>Generating short-wavelength ultraviolet light inside integrated photonic circuits has long posed a stubborn materials bottleneck. While thin-film lithium niobate excels at manipulating infrared telecommunications signals, earlier ultraviolet prototypes produced only tens of microwatts, far too weak for practical instruments. Scaling light sources onto silicon-compatible wafers is essential if laboratories hope to shrink bulky optical tables down to chips alongside <a href="https://www.curiosityfields.com/article/wafer-scale-2d-semiconductors-moving-beyond-laboratory-samples">wafer-scale 2D semiconductors</a> and <a href="https://www.curiosityfields.com/article/ultrawide-bandgap-semiconductor-7-ev-aluminum-gallium-oxide">ultrawide bandgap semiconductors</a>.</p>
+
+<h2>Turning Red Photons Into Ultraviolet Light on a Chip</h2>
+
+<p>Rather than trying to inject fragile ultraviolet beams directly into microscopic waveguides, co-first authors Kees Franken and Soumya Ghosh, working in Marko Loncar's Harvard John A. Paulson School of Engineering and Applied Sciences laboratory, relied on frequency upconversion. Inside crystalline lithium niobate, two lower-energy red photons combine to generate a single higher-energy ultraviolet photon at 390 nanometers.</p>
+
+<p>Efficient conversion requires a fabrication step called periodic poling, which repeatedly flips the crystal's internal domain orientation at sub-micrometer intervals along centimeter-long waveguides. Previously, engineers faced an awkward trade-off: poling a flat film before etching waveguides made it hard to correct thickness flaws, whereas etching waveguides first kept top-mounted electrodes too far away to invert the crystal cleanly.</p>
+
+<p>The Harvard team eliminated that compromise with "sidewall poling." By positioning patterned metal finger electrodes directly along the sides of the etched waveguide with roughly 50-nanometer alignment accuracy, an applied voltage inverted crystal domains across the entire waveguide cross section. Combining sidewall poling with adapted poling to compensate for film variations pushed chip output to 4.2 milliwatts.</p>
+
+<figure>
+  <img src="/images/articles/harvard-lithium-niobate-uv-light-chip-inline-1.jpg" alt="Technical photonic chip illustration showing red laser light entering an etched thin-film lithium niobate optical waveguide flanked by nanoscale sidewall poling electrodes and emerging as a focused ultraviolet beam" />
+  <figcaption>Conceptual schematic of Harvard's sidewall-poled thin-film lithium niobate waveguide, where nanoscale metal fingers along the ridge invert crystal domains to upconvert red photons into 390-nanometer ultraviolet light.</figcaption>
+</figure>
+
+<h2>Comparing Top-Poling vs. Sidewall-Poled Lithium Niobate</h2>
+
+<p>Contrasting conventional thin-film fabrication against Harvard's sidewall-poled geometry shows why electrode placement made a 120-fold power jump possible.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Fabrication Method</th>
+      <th>Electrode Placement</th>
+      <th>Crystal Domain Inversion</th>
+      <th>UV Output Performance</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Conventional Pre/Top Poling</td>
+      <td>Above unetched film or distant from ridge</td>
+      <td>Partial inversion or sensitive to etching flaws</td>
+      <td>Tens of microwatts; too weak for trapped-ion control</td>
+    </tr>
+    <tr>
+      <td>Harvard Sidewall Poling</td>
+      <td>Metal fingers directly on waveguide sidewalls (~50 nm accuracy)</td>
+      <td>Full cross-sectional inversion plus adapted poling</td>
+      <td>4.2 milliwatts at 390 nm (~120x power increase)</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Why Compact UV Lasers Matter for Quantum Computing and Sensing</h2>
+
+<p>Trapped-ion quantum computers store qubits in electrically charged atoms whose key atomic transitions require near-ultraviolet wavelengths. Today, those systems rely on room-sized racks of bulky free-space lasers, mirrors, and modulators. Replacing external optical tables with integrated UV chips complements hardware advances in <a href="https://www.curiosityfields.com/article/bounded-error-learning-quantum-simulators">quantum simulators</a>, <a href="https://www.curiosityfields.com/article/oscillating-supercurrents-read-out-qubit-states-accuracy">qubit state readout</a>, and <a href="https://www.curiosityfields.com/article/mechanical-drumhead-vibrations-working-memory-qubits">working memory qubits</a>.</p>
+
+<p>Beyond quantum processors, 390-nanometer light supports chip-scale atomic clocks and portable spectrometers capable of detecting greenhouse gases and atmospheric pollutants. Integrating optical sources cleanly onto compact substrates also parallels precision thermal and ultrafast hardware work in <a href="https://www.curiosityfields.com/article/3d-printed-thermal-cloaks-hide-objects-infrared-cameras">3D-printed thermal cloaks</a>, <a href="https://www.curiosityfields.com/article/300-attosecond-hard-x-ray-pulses-focus-power-electron-motion">hard X-ray pulses</a>, and <a href="https://www.curiosityfields.com/article/grain-boundary-engineering-metals-defy-deep-freeze-20-kelvin">grain-boundary engineering</a>.</p>
+
+<p>Still, Franken and Ghosh note that unexplored nonlinear optical effects appear inside lithium niobate at short ultraviolet wavelengths, and scaling 50-nanometer sidewall alignment to high-volume commercial foundries will require further process engineering. Even with those challenges ahead, turning a classic telecom crystal into a milliwatt-class UV engine brings truck-sized quantum optics closer to a single wafer.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>How does Harvard's chip create ultraviolet light from red light?</h3>
+<p>The device uses nonlinear frequency upconversion inside thin-film lithium niobate waveguides. Two lower-energy red photons combine inside the poled crystal lattice to emit a single higher-energy ultraviolet photon at 390 nanometers.</p>
+
+<h3>What is sidewall poling in integrated photonics?</h3>
+<p>Sidewall poling places nanoscale metal finger electrodes directly along the sides of an etched optical waveguide with roughly 50-nanometer precision. Applying voltage through those electrodes flips crystal domains uniformly across the entire waveguide.</p>
+
+<h3>How much power did the new UV photonic chip produce?</h3>
+<p>The chip generated 4.2 milliwatts of ultraviolet light at 390 nanometers, representing roughly 120 times the output power of previous thin-film lithium niobate UV devices that reached only tens of microwatts.</p>
+
+<h3>Why do trapped-ion quantum computers need ultraviolet light sources?</h3>
+<p>Trapped-ion qubits rely on specific atomic energy transitions that respond to near-ultraviolet wavelengths. Moving those UV sources onto microscopic chips could shrink room-sized laser systems into compact, scalable quantum hardware.</p>
+
+<h3>What other applications could benefit from chip-scale UV light?</h3>
+<p>Besides trapped-ion quantum computing, compact 390-nanometer light sources can power portable atomic clocks and sensitive atmospheric instruments designed to monitor greenhouse gases and air pollutants.</p>`
+  },
+  {
     id: "westminster-abbey-roman-sarcophagus-saxon-abbot",
     slug: "westminster-abbey-roman-sarcophagus-saxon-abbot",
     title: "Westminster Abbey Roman Sarcophagus Skeleton Dated to Late Saxon Abbots",
