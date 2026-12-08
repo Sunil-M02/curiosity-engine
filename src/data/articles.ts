@@ -117,6 +117,178 @@ export const authors: Author[] = [
 
 export const articles: Article[] = [
   {
+    id: "homo-erectus-rainforest-southern-china-caves",
+    slug: "homo-erectus-rainforest-southern-china-caves",
+    title: "Chinese Cave Teeth Show Homo Erectus Survived in Tropical Rainforests",
+    metaTitle: "Chinese Cave Teeth Show Homo Erectus Survived in Tropical Rainforests | CuriosityFields",
+    excerpt: "Fossil teeth from Baxian and Naxian caves in southern China show Homo erectus adapted to dense tropical rainforests until 184,000 to 324,000 years ago.",
+    metaDescription: "Five independent dating methods and enamel proteins reveal Homo erectus survived in southern China's tropical rainforests far longer than previously thought.",
+    category: "history",
+    author: authors[1],
+    coverImage: "/images/articles/homo-erectus-rainforest-southern-china-caves.jpg",
+    publishedAt: "2026-12-08",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["Homo erectus","human evolution","southern China","paleoproteomics","Nature"],
+    content: `<p class="lead">Fossilized teeth recovered from two limestone caves in southern China reveal that Homo erectus adapted to dense tropical rainforests and persisted until at least 184,000 to 324,000 years ago, far later than scientists once thought, according to research published in <a href="https://www.researchgate.net/publication/418071424_Rainforest_adaptation_in_late_Homo_erectus_from_southern_China" target="_blank" rel="noopener noreferrer">Nature</a> (DOI: 10.1038/s41586-026-11155-6). Combining five independent dating methods with enamel protein signatures and strontium isotopes, an international team led by Kira Westaway, Renaud Joannes-Boyau, and Wei Liao overturned the assumption that only modern humans thrived in closed-canopy jungles.</p>
+
+<p>For decades, paleoanthropologists portrayed Homo erectus as a savanna and open-woodland specialist that spread across Eurasia nearly two million years ago before vanishing as forests thickened. Determining where extinct hominins actually survived helps clarify how multiple human lineages overlapped across Asia, complementing recent fossil re-evaluations in <a href="https://www.curiosityfields.com/article/tooth-enamel-proteins-zero-male-markers-homo-naledi-fossils">tooth enamel proteins</a>, <a href="https://www.curiosityfields.com/article/18-million-year-old-ape-fossil-egypt-hominoid-history">early hominoid history</a>, and <a href="https://www.curiosityfields.com/article/ancient-cave-sediment-dna-europeans-survived-last-ice-age">cave sediment DNA</a>.</p>
+
+<h2>Five Dating Methods Pinpoint Guangxi Cave Fossils</h2>
+
+<p>The new fossils come from Baxian and Naxian caves, situated roughly 15 kilometers (9 miles) apart amid steep karst limestone hills near Chongzuo City in Guangxi, southern China. To establish reliable ages where DNA rarely survives warm subtropical humidity, geochronologist Kira Westaway of Macquarie University and collaborators applied five independent dating techniques across both the teeth and surrounding cave sediments and mineral formations.</p>
+
+<p>Those tests placed the Baxian Cave fossils between 324,000 and 184,000 years ago and the Naxian Cave fossils between 319,000 and 241,000 years ago, representing the youngest reliably dated evidence of Homo erectus on mainland China, as reported by <a href="https://archaeology.org/news/2026/11/19/homo-erectus-survived-in-southern-chinas-tropical-rainforests/" target="_blank" rel="noopener noreferrer">Archaeology Magazine</a> and <a href="https://www.sciencedaily.com/releases/2026/12/261201200721.htm" target="_blank" rel="noopener noreferrer">ScienceDaily</a>.</p>
+
+<figure>
+  <img src="/images/articles/homo-erectus-rainforest-southern-china-caves-inline-1.jpg" alt="Documentary paleoanthropology photograph showing fossilized hominin molar teeth recovered from limestone cave sediments beside digital micro-CT dental cross-sections under natural laboratory light" />
+  <figcaption>Fossilized Middle Pleistocene hominin teeth from southern China's karst caves, whose internal enamel structure, ancient protein sequences, and strontium isotopes document late Homo erectus survival in dense rainforests.</figcaption>
+</figure>
+
+<h2>Ancient Proteins, Rainforest Isotopes, and One Mystery Tooth</h2>
+
+<p>Because fossil teeth alone can be tricky to classify, researchers sampled tiny fragments for paleoproteomics, reading ancient enamel proteins that outlast fragile DNA. Eight teeth matched Homo erectus morphology, and four of five sampled teeth carried an amino-acid variant previously seen only in East Asian Homo erectus.</p>
+
+<p>Meanwhile, faunal assemblages and strontium isotope ratios locked inside tooth enamel confirmed that these individuals inhabited closed-canopy tropical rainforests and ranged across substantial territory. Intriguingly, one Baxian tooth labeled PA1796 lacked the signature Homo erectus protein variant and differed from modern human teeth, raising the possibility that a second lineage such as Denisovans or Homo longi shared the region.</p>
+
+<h2>Comparing Baxian and Naxian Cave Evidence</h2>
+
+<p>Contrasting both Guangxi cave sites illustrates how overlapping chronologies and shared forest fauna anchor the late survival timeline.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Cave Site (Chongzuo)</th>
+      <th>Age Range (5 Dating Methods)</th>
+      <th>Fossil & Protein Findings</th>
+      <th>Paleoenvironment</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Baxian Cave</td>
+      <td>324,000 to 184,000 years ago</td>
+      <td>Homo erectus teeth plus unresolved specimen PA1796</td>
+      <td>Closed-canopy tropical rainforest</td>
+    </tr>
+    <tr>
+      <td>Naxian Cave</td>
+      <td>319,000 to 241,000 years ago</td>
+      <td>Homo erectus dental morphology & East Asian enamel proteins</td>
+      <td>Closed-canopy tropical rainforest</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Scientific Debate Over Isolated Teeth and Extinction</h2>
+
+<p>Independent paleoanthropologist <a href="https://www.johnhawks.net/p/another-rethink-of-homo-erectus-and" target="_blank" rel="noopener noreferrer">John Hawks</a> notes an important scientific caveat: ancient enamel protein datasets still rely on a very small number of diagnostic amino-acid positions and lack full comparative Denisovan dental samples. Confirming whether every Guangxi specimen belongs strictly to Homo erectus or reflects regional diversity will require larger protein panels and additional cranial remains.</p>
+
+<p>Even with that healthy debate, showing that Middle Pleistocene hominins navigated dense subtropical jungles reshapes how researchers trace human adaptability alongside <a href="https://www.curiosityfields.com/article/new-crocodile-genus-great-sphinx-rocks-egypt-fossil">reclassified museum fossils</a>, <a href="https://www.curiosityfields.com/article/mohenjo-daro-urban-inequality-falling-gini-coefficient">ancient city inequality</a>, <a href="https://www.curiosityfields.com/article/4000-year-old-fortified-wall-morocco-north-african-history">North African history</a>, and <a href="https://www.curiosityfields.com/article/abydos-skulls-royal-retainer-sacrifice">early Egypt burials</a>.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>Where were the late Homo erectus teeth discovered?</h3>
+<p>Researchers recovered the fossil teeth from Baxian and Naxian caves, two limestone karst sites roughly 15 kilometers apart near Chongzuo City in Guangxi, southern China.</p>
+
+<h3>How old are the southern China Homo erectus fossils?</h3>
+<p>Using five independent dating methods on teeth and cave sediments, scientists dated Baxian Cave to 324,000 to 184,000 years ago and Naxian Cave to 319,000 to 241,000 years ago.</p>
+
+<h3>How did scientists tell the teeth belonged to Homo erectus without DNA?</h3>
+<p>Because tropical heat destroys ancient DNA, the team extracted surviving enamel proteins and combined those amino-acid signatures with 3D measurements of external and internal tooth shape.</p>
+
+<h3>Why is surviving in a tropical rainforest surprising for Homo erectus?</h3>
+<p>Scientists long assumed Homo erectus depended on open grasslands or woodlands and that only Homo sapiens possessed the behavioral flexibility to thrive in dense, closed-canopy rainforests.</p>
+
+<h3>What was unusual about the ninth tooth labeled PA1796?</h3>
+<p>Specimen PA1796 lacked the characteristic Homo erectus enamel protein signature and did not match modern humans, suggesting another archaic lineage like Denisovans may have lived nearby.</p>`
+  },
+  {
+    id: "epfl-fusion-tokamak-lh-transition-theory",
+    slug: "epfl-fusion-tokamak-lh-transition-theory",
+    title: "EPFL Fusion Theory Predicts Tokamak Plasma Heat-Retention Thresholds",
+    metaTitle: "EPFL Fusion Theory Predicts Tokamak Plasma Heat-Retention Thresholds | CuriosityFields",
+    excerpt: "EPFL physicists solved a 40-year fusion confinement puzzle, predicting minimum heating thresholds of 43 MW for ITER and 26 MW for compact SPARC.",
+    metaDescription: "Physical Review Letters theory from EPFL predicts the tokamak L-H confinement power threshold from first principles for future fusion reactors like ITER and SPARC.",
+    category: "science",
+    author: authors[0],
+    coverImage: "/images/articles/epfl-fusion-tokamak-lh-transition-theory.jpg",
+    publishedAt: "2026-12-08",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["nuclear fusion","tokamak","EPFL","ITER","plasma physics"],
+    content: `<p class="lead">Physicists at EPFL's Swiss Plasma Center have solved a 40-year-old nuclear fusion mystery by deriving a first-principles theory that predicts how much heating power a tokamak reactor needs to switch plasma into a high-confinement state, according to research published in <a href="https://link.aps.org/pdf/10.1103/rw25-wy15" target="_blank" rel="noopener noreferrer">Physical Review Letters</a> (DOI: 10.1103/rw25-wy15) and reported by <a href="https://actu.epfl.ch/news/solving-a-40-year-puzzle-in-fusion-energy-2/" target="_blank" rel="noopener noreferrer">EPFL News</a>. Applying the equations to upcoming reactors suggests France's ITER will need at least 43 megawatts to reach high confinement, comfortably below its 73-megawatt heating budget, whereas compact SPARC sits near a tighter 26-megawatt threshold.</p>
+
+<p>To produce net electricity from nuclear fusion, magnetic confinement reactors called tokamaks must trap hydrogen plasma hotter than the Sun's core without letting heat leak into the vessel walls. Since the 1980s, engineers have relied on a sudden jump called the L-H (low-to-high) confinement transition: once heating power crosses a critical threshold, edge plasma turbulence abruptly calms and energy confinement roughly doubles. Decoding extreme-plasma transitions sits alongside fundamental physics advances in <a href="https://www.curiosityfields.com/article/qcd-critical-point-star-experiment-quark-gluon-plasma">early universe matter</a>, <a href="https://www.curiosityfields.com/article/altermagnetism-confirmed-third-fundamental-branch-of-magnetism">fundamental magnetism phases</a>, and <a href="https://www.curiosityfields.com/article/electrically-tunable-microcavities-light-supersolid-room-temp">light supersolid microcavities</a>.</p>
+
+<h2>How Edge Turbulence Creates Its Own Protective Barrier</h2>
+
+<p>For four decades, tokamak operators estimated L-H power thresholds using empirical scaling laws fit to past experiments, leaving large uncertainties when scaling up to billion-dollar reactors. Lead author Brenno De Lucca, Paolo Ricci, Benoît Labit, and colleagues tackled the puzzle using flux-driven two-fluid simulations of a diverted tokamak.</p>
+
+<p>Their simulations show that as input heating rises, electromagnetic drift-wave turbulence near the plasma edge spontaneously drives a sheared electric-and-magnetic (E x B) flow. Once that sheared flow grows strong enough, it tears apart turbulent eddies and suppresses heat transport across the plasma boundary, locking in H-mode confinement.</p>
+
+<p>The team also explained a puzzling magnetic asymmetry observed in laboratories for decades: reactors require less heating power when the ion drift points toward the tokamak's magnetic X-point than when the field reverses. Their quasilinear analysis traced that difference to time-reversal symmetry breaking caused by finite particle collisions, as summarized in <a href="https://www.sciencedaily.com/releases/2026/12/261202080914.htm" target="_blank" rel="noopener noreferrer">ScienceDaily</a>.</p>
+
+<figure>
+  <img src="/images/articles/epfl-fusion-tokamak-lh-transition-theory-inline-1.jpg" alt="Clean scientific plasma physics diagram showing a tokamak cross-section where edge drift-wave turbulence generates sheared E x B flows that suppress heat transport at the L-H transition" />
+  <figcaption>Tokamak edge confinement mechanism from the EPFL theory: above a critical heating power, electromagnetic drift-wave turbulence drives sheared flows that suppress edge eddies and double energy retention.</figcaption>
+</figure>
+
+<h2>Predicting Heating Margins for ITER and SPARC</h2>
+
+<p>By deriving closed analytical equations for both low-density and high-density operating branches, the Swiss Plasma Center team pinpointed the exact density minimum where a tokamak reaches H-mode most easily.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Fusion Device</th>
+      <th>EPFL Predicted L-H Minimum</th>
+      <th>Planned Auxiliary Heating</th>
+      <th>Operational Margin</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ITER (France)</td>
+      <td>43 megawatts</td>
+      <td>73 megawatts</td>
+      <td>Comfortable 30-megawatt headroom above threshold</td>
+    </tr>
+    <tr>
+      <td>SPARC (Compact High-Field)</td>
+      <td>26 megawatts</td>
+      <td>25 megawatts</td>
+      <td>Tight margin leaving minimal room for uncertainty</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Physics Limits and Clean-Energy Context</h2>
+
+<p>Reliable fusion power could eventually anchor carbon-free electricity grids alongside clean energy advances addressing <a href="https://www.curiosityfields.com/article/global-warming-accelerated-035-celsius-per-decade-since-2015">accelerated global warming</a> and <a href="https://www.curiosityfields.com/article/coral-reef-extinction-risk-iucn-red-list-44-percent">coral reef risk</a>, while complementing quantum-scale materials work in <a href="https://www.curiosityfields.com/article/photonic-materials-control-light-scale-of-atoms-picocavities">photonic materials</a> and <a href="https://www.curiosityfields.com/article/subcycle-videography-quantum-electron-jumps-graphene">quantum electron jumps</a>.</p>
+
+<p>Even with analytical accuracy matching or beating empirical scalings, the authors note that two-fluid simulations simplify full kinetic plasma effects and still await direct experimental testing on next-generation burning plasmas like ITER and SPARC. Having a physics-based forecasting tool gives engineers a far clearer blueprint before firing up full-scale fusion reactors.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What is the L-H transition in a fusion tokamak?</h3>
+<p>The L-H transition is an abrupt shift from low-confinement (L-mode) to high-confinement (H-mode) plasma operation. Crossing a critical heating power suppresses edge turbulence and roughly doubles how long the reactor retains thermal energy.</p>
+
+<h3>How did EPFL physicists solve the 40-year-old fusion puzzle?</h3>
+<p>Using flux-driven two-fluid simulations and quasilinear theory, they showed that electromagnetic drift-wave turbulence generates a sheared E x B flow that suppresses edge eddies, while finite collisionality explains magnetic-field-direction asymmetry.</p>
+
+<h3>What does the theory predict for the ITER fusion reactor?</h3>
+<p>The EPFL model predicts ITER will need at least 43 megawatts of heating power to enter high-confinement mode, comfortably below its planned 73-megawatt heating capacity.</p>
+
+<h3>Why is SPARC's predicted power threshold tighter than ITER's?</h3>
+<p>Applying the equations to Commonwealth Fusion Systems' compact SPARC tokamak yields a 26-megawatt minimum threshold, very close to SPARC's planned 25-megawatt heating capacity.</p>
+
+<h3>Does this breakthrough mean commercial fusion power is ready now?</h3>
+<p>No. The study provides a predictive theoretical tool for planning plasma confinement, but engineering burning-plasma reactors still requires full experimental validation on upcoming devices.</p>`
+  },
+  {
     id: "pink-noise-slow-waves-csf-sleep",
     slug: "pink-noise-slow-waves-csf-sleep",
     title: "Synchronized Pink Noise Boosts Brain's Nighttime Fluid-Cleaning Waves",
