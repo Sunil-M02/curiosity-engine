@@ -117,6 +117,200 @@ export const authors: Author[] = [
 
 export const articles: Article[] = [
   {
+    id: "mit-workspace-models-robot-muscle-memory",
+    slug: "mit-workspace-models-robot-muscle-memory",
+    title: "MIT Workspace Models Give Robots Fast Muscle Memory Without AI Agents",
+    metaTitle: "MIT Workspace Models Give Robots Fast Muscle Memory Without AI Agents | CuriosityFields",
+    excerpt: "MIT CSAIL and CMU researchers distilled large vision-language reasoning offline into lightweight Workspace Models, lifting robot manipulation accuracy to 92 percent.",
+    metaDescription: "MIT CSAIL and CMU Workspace Models replace slow runtime AI agents with compact latent muscle memory, lifting robotic manipulation accuracy to roughly 92 percent.",
+    category: "future-innovation",
+    author: authors[1],
+    coverImage: "/images/articles/mit-workspace-models-robot-muscle-memory.jpg",
+    publishedAt: "2026-12-09",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["robotics","MIT CSAIL","Workspace Models","vision-language models","edge autonomy"],
+    content: `<p class="lead">Researchers at MIT's Computer Science and Artificial Intelligence Laboratory and Carnegie Mellon University have built Workspace Models, a robotic memory system that distills large vision-language reasoning into a compact module running in milliseconds, according to a <a href="https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201" target="_blank" rel="noopener noreferrer">December 1, 2026 MIT News report</a> and their <a href="https://arxiv.org/abs/2609.20820" target="_blank" rel="noopener noreferrer">CoRL 2026 paper</a> (arXiv:2609.20820). Across simulated and real-world robotic arm tests, the approach reached roughly 92 percent task success, beating agent-based keyframe baselines by about 25 percentage points.</p>
+
+<p>Home and factory robots often fail at multi-step chores because their next move depends on something they saw minutes earlier, such as which drawer holds a tool. Feeding every past video frame into a robot's controller overwhelms memory and causes spurious correlations, while querying giant vision-language models (VLMs) on the fly creates severe lag. Solving real-time physical autonomy complements advances in <a href="https://www.curiosityfields.com/article/autonomous-caltech-robot-assembles-truss-structures-orbit">autonomous orbital robots</a>, <a href="https://www.curiosityfields.com/article/paper-thin-biohybrid-robots-swim-light-driven-muscle-cells">biohybrid swimming robots</a>, and <a href="https://www.curiosityfields.com/article/motorless-active-materials-crawl-dig">motorless active materials</a>.</p>
+
+<h2>Moving Vision-Language Reasoning Offline</h2>
+
+<p>Recent robotics pipelines attach AI agent harnesses directly to frontier VLMs, asking the large model at runtime to search through camera history and pick out relevant keyframes. That design consumes heavy compute on every step and leaves the robot sluggish when objects shift unexpectedly.</p>
+
+<p>Lead authors Nitish Dashora and Douglas Chen, supervised by MIT professor Pulkit Agrawal and Carnegie Mellon assistant professor Max Simchowitz, flipped that workflow. In their <a href="https://openreview.net/forum?id=aPosmVaV9y" target="_blank" rel="noopener noreferrer">OpenReview CoRL 2026 presentation</a>, two large VLMs run offline during training: one reviews full task videos while another extracts spatial details from individual frames.</p>
+
+<p>Those VLMs supervise a lightweight encoder called the Workspace Model, teaching it to compress raw visual history into compact numerical summaries called workspace tokens or latent vectors. During live deployment, the frontier VLMs stay turned off, and a small action policy reads only the compact latent memory to command the robot arm in milliseconds.</p>
+
+<h2>How Saliency-Driven Supervision Outperforms Keyframe Agents</h2>
+
+<p>By training the Workspace Model with a set-reconstruction decoder loss, the encoder learns to preserve only task-salient facts, such as object counts, occluded locations, and prior placement steps, while discarding background clutter. Carnegie Mellon robotics researcher Sarvesh Patil, who was not involved in the work, noted that amortizing VLM compute to training time delivers major speed and cost savings at deployment.</p>
+
+<figure>
+  <img src="/images/articles/mit-workspace-models-robot-muscle-memory-inline-1.jpg" alt="Technical architecture diagram showing large vision-language models supervising a lightweight Workspace Model offline to generate compact latent memory tokens for real-time robotic arm control" />
+  <figcaption>Workspace Models architecture: large vision-language models label salient video and spatial history offline during training, enabling a compact policy to control a robotic arm in milliseconds during deployment.</figcaption>
+</figure>
+
+<p>In virtual and physical block-sorting evaluations requiring long-horizon memory, the Workspace Model achieved roughly 92 percent success, outperforming the next-best agentic keyframe-lookup method by about 25 percentage points. Compressing heavy foundation-model intelligence into lean deployment hardware mirrors broader shifts in <a href="https://www.curiosityfields.com/article/ai-models-hardware-software-co-design-at-the-edge">edge AI co-design</a>, <a href="https://www.curiosityfields.com/article/mit-slic-small-ai-analog-chip-design">compact analog models</a>, and <a href="https://www.curiosityfields.com/article/ultrathin-multiferroic-films-eliminate-dead-layers-ai-chips">low-power AI chips</a>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Memory Architecture</th>
+      <th>Runtime VLM Queries</th>
+      <th>Reaction Latency</th>
+      <th>Primary Bottleneck</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Full Raw History Policy</td>
+      <td>None</td>
+      <td>Slow on long clips</td>
+      <td>Spurious correlations and overfitting</td>
+    </tr>
+    <tr>
+      <td>Agentic Keyframe Lookup</td>
+      <td>Required in-the-loop</td>
+      <td>High inference lag</td>
+      <td>Compute cost and control aliasing</td>
+    </tr>
+    <tr>
+      <td>MIT Workspace Models</td>
+      <td>Offline training only</td>
+      <td>Milliseconds at runtime</td>
+      <td>Sequence scaling on very long tasks</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>What Comes Next for Latent Robot Harnesses</h2>
+
+<p>Dashora describes the approach as a latent harness where large AI agents act as offline meta-learners, deciding which muscle-memory skills a compact controller should retain rather than micromanaging every motor command. Much like <a href="https://www.curiosityfields.com/article/worldparticle-ai-unifies-fluid-solid-protein-physics">unified physics models</a> that compress complex dynamics into reusable representations, latent memory lets robots generalize across unfamiliar kitchens and factory workbenches.</p>
+
+<p>The team notes one current limitation: encoding very long observation sequences still scales computation upward as tasks lengthen. Next, they plan to introduce recurrent updates so the Workspace Model processes smaller incremental streams and to train the system with robotics-specific VLMs for sharper spatial manipulation.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What are Workspace Models in robotics?</h3>
+<p>Workspace Models are lightweight memory encoders developed by MIT CSAIL and Carnegie Mellon University that compress a robot's past camera observations into compact latent vectors for fast, real-time motor control.</p>
+
+<h3>Do Workspace Models run large vision-language models during robot operation?</h3>
+<p>No. Large vision-language models run only offline during training to label which historical details matter, allowing the deployed robot to run a small, fast policy without runtime VLM queries.</p>
+
+<h3>How well did Workspace Models perform in tests?</h3>
+<p>Across simulated and real-world robotic arm manipulation tasks requiring long-term memory, the system succeeded roughly 92 percent of the time, beating the closest agentic keyframe-lookup baseline by about 25 percentage points.</p>
+
+<h3>Why do robots struggle when given their entire video history?</h3>
+<p>Raw video histories contain massive amounts of irrelevant visual clutter, which causes robot policies to overfit on spurious correlations and fail when objects or lighting change in new environments.</p>
+
+<h3>What is the next step for MIT's robotic memory research?</h3>
+<p>The researchers plan to add a recurrent architecture to keep compute low over very long tasks and to supervise training with robotics-specialized vision-language models for stronger spatial precision.</p>`
+  },
+  {
+    id: "mit-conditional-squeezing-quantum-cantilever",
+    slug: "mit-conditional-squeezing-quantum-cantilever",
+    title: "MIT Physicists Squeeze a Hair-Width Cantilever Near the Quantum Regime",
+    metaTitle: "MIT Physicists Squeeze a Hair-Width Cantilever Near the Quantum Regime | CuriosityFields",
+    excerpt: "MIT, Arizona, and LSU physicists used laser cavity measurements and quantum Wiener filtering to squeeze a 70-micrometer cantilever near its quantum ground state.",
+    metaDescription: "MIT physicists pushed a hair-width 70-micrometer mechanical cantilever near its quantum ground state using conditional squeezing, opening new tests of quantum gravity.",
+    category: "technology",
+    author: authors[0],
+    coverImage: "/images/articles/mit-conditional-squeezing-quantum-cantilever.jpg",
+    publishedAt: "2026-12-09",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["quantum physics","conditional squeezing","MIT","Nature Physics","quantum gravity"],
+    content: `<p class="lead">Physicists at MIT, the University of Arizona, and Louisiana State University have cooled and measured a 70-micrometer mechanical cantilever to within a few quanta of its quantum ground state, according to a December 7, 2026 study in <a href="https://www.sci.news/physics/quantum-mechanical-oscillator-15244.html" target="_blank" rel="noopener noreferrer">Nature Physics</a> (DOI: 10.1038/s41567-026-03537-4) and an <a href="https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207" target="_blank" rel="noopener noreferrer">MIT News report</a>. Roughly as long as a human hair is wide, the lollipop-shaped beam is 1,000 times larger than the nanoscale beads previously prepared using the measurement-only method called conditional squeezing.</p>
+
+<p>Everyday objects obey classical mechanics because thermal vibrations drown out subtle quantum effects. Even after researchers chill a laboratory device near absolute zero, stray heat and quantum measurement noise still mask its underlying state. Bridging that classical-to-quantum boundary connects directly to precision hardware advances in <a href="https://www.curiosityfields.com/article/mechanical-drumhead-vibrations-working-memory-qubits">mechanical drumhead memory</a>, <a href="https://www.curiosityfields.com/article/oscillating-supercurrents-read-out-qubit-states-accuracy">oscillating supercurrent readout</a>, and <a href="https://www.curiosityfields.com/article/entangled-atomic-clocks-quantum-time">entangled ion clocks</a>.</p>
+
+<h2>How Conditional Squeezing Turns Measurement Into State Preparation</h2>
+
+<p>In classical physics, shining a flashlight on a swinging pendulum lets you see its motion without noticeably pushing it. At the quantum scale, every photon carries momentum and delivers a tiny kick known as quantum back-action, disturbing the object being observed.</p>
+
+<p>Lead authors Benjamin B. Lane and Junxin Chen, working with MIT mechanical engineering professor Vivishek Sudhir and MIT School of Science dean Nergis Mavalvala, turned that disturbance into a tool. The team fabricated a 70-micrometer reflective cantilever at the University of Arizona and mounted it inside a cryogenic refrigerator at Louisiana State University cooled to about 50 kelvins.</p>
+
+<p>Once the cantilever sat inside an optical cavity bounded by two mirrors, a laser beam bounced back and forth across the tiny beam roughly 1,000 times before exiting. That multi-pass interaction generated a continuous stream of displacement data while channeling most of the photon back-action into the cantilever's momentum rather than its position.</p>
+
+<p>Conceptually, Sudhir compares the effect to squeezing a round balloon into an oblong oval. By compressing uncertainty in the cantilever's back-and-forth displacement at the expense of greater uncertainty in its momentum, the measurement itself steers the mechanical beam toward a pure quantum state.</p>
+
+<h2>Quantum Wiener Filtering and Experimental Scale</h2>
+
+<p>Extracting a near-quantum trajectory from noisy optical data required a signal-processing upgrade. The researchers extended classical Wiener filtering, originally developed by MIT mathematician Norbert Wiener to pull faint radio signals out of static, so it could continuously estimate quantum displacement and momentum in real time, as detailed in <a href="https://www.sciencedaily.com/releases/2026/12/261207182454.htm" target="_blank" rel="noopener noreferrer">ScienceDaily</a>.</p>
+
+<figure>
+  <img src="/images/articles/mit-conditional-squeezing-quantum-cantilever-inline-1.jpg" alt="Scientific optical cavity diagram showing a 70-micrometer reflective cantilever inside a cryogenic vacuum chamber with laser beams bouncing between cavity mirrors for conditional quantum squeezing" />
+  <figcaption>Optical cavity and conditional squeezing setup: laser photons reflect roughly 1,000 times off a 70-micrometer cantilever cooled to 50 kelvins, feeding a quantum Wiener filter that compresses displacement uncertainty.</figcaption>
+</figure>
+
+<p>Instead of starting at thousands of thermal energy quanta, the filtered cantilever dropped to within a few quanta of its ground state. Studying how macroscopic light-matter systems behave at this threshold complements work on <a href="https://www.curiosityfields.com/article/photonic-materials-control-light-scale-of-atoms-picocavities">atomic-scale photonic cavities</a> and <a href="https://www.curiosityfields.com/article/subcycle-videography-quantum-electron-jumps-graphene">subcycle electron imaging</a>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Experiment Feature</th>
+      <th>Previous Nanoscale Beads</th>
+      <th>MIT 2026 Cantilever</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Mechanical Object</td>
+      <td>Optically trapped nanoparticles</td>
+      <td>70-micrometer reflective cantilever</td>
+    </tr>
+    <tr>
+      <td>Relative Scale</td>
+      <td>Baseline nanoscale regime</td>
+      <td>Roughly 1,000x larger object</td>
+    </tr>
+    <tr>
+      <td>Operating Temperature</td>
+      <td>Cryogenic or room-temp trap</td>
+      <td>Cooled to ~50 kelvins</td>
+    </tr>
+    <tr>
+      <td>Preparation Method</td>
+      <td>Conditional quantum squeezing</td>
+      <td>Cavity laser + quantum Wiener filter</td>
+    </tr>
+    <tr>
+      <td>Primary Physics Goal</td>
+      <td>Mesoscopic quantum control</td>
+      <td>Testing gravity on quantum mass</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Why Hair-Width Quantum Objects Matter for Gravity</h2>
+
+<p>Most quantum experiments involve atoms, ions, or photons whose gravitational pull is far too weak to measure in a lab. Because gravity acts on mass, testing whether spacetime itself obeys quantum mechanics requires preparing objects massive enough to exert a detectable gravitational influence while still behaving quantum mechanically.</p>
+
+<p>Caltech physicist Yanbei Chen, who was not involved in the study, noted in the MIT announcement that using measurement itself to prepare mechanical quantum states opens a direct path toward larger masses and stronger squeezing. Scaling similar verification and control architectures also informs <a href="https://www.curiosityfields.com/article/bounded-error-learning-quantum-simulators">quantum simulator verification</a> and <a href="https://www.curiosityfields.com/article/ibm-encoded-quantum-circuits-verification">encoded quantum circuits</a>.</p>
+
+<p>Next, the collaboration plans to refine optical losses and push larger, heavier cantilevers even closer to a single quantum of vibrational energy. If a visible-scale beam can sit cleanly in a squeezed quantum state, tabletop experiments may finally test how gravity interacts with quantum superpositions.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What is conditional quantum squeezing?</h3>
+<p>Conditional quantum squeezing is a measurement-based technique that reduces uncertainty in one quantum property, such as an object's position, while allowing uncertainty in its complementary property, momentum, to grow.</p>
+
+<h3>How large is the cantilever used in the MIT experiment?</h3>
+<p>The lollipop-shaped cantilever is about 70 micrometers long, roughly the width of a human hair, making it about 1,000 times larger than nanoscale beads previously prepared by conditional squeezing.</p>
+
+<h3>Did the researchers cool the cantilever to absolute zero?</h3>
+<p>No. They cooled the cantilever to roughly 50 kelvins inside a Louisiana State University refrigerator to strip away most thermal heat, then used laser measurements and Wiener filtering to suppress remaining classical noise.</p>
+
+<h3>How does Wiener filtering help create a quantum state?</h3>
+<p>Extended to quantum signals, Wiener filtering processes continuous laser reflections from the optical cavity to separate true cantilever displacement from measurement noise, estimating the state within a few quanta of its ground state.</p>
+
+<h3>Why do physicists want larger objects in quantum states?</h3>
+<p>Gravity acts on mass, and atoms are too light to reveal gravitational quantum effects. Preparing hair-width or larger mechanical objects in quantum states creates a tabletop testbed for studying how gravity behaves at the quantum scale.</p>`
+  },
+  {
     id: "homo-erectus-rainforest-southern-china-caves",
     slug: "homo-erectus-rainforest-southern-china-caves",
     title: "Chinese Cave Teeth Show Homo Erectus Survived in Tropical Rainforests",
