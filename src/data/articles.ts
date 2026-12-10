@@ -117,6 +117,194 @@ export const authors: Author[] = [
 
 export const articles: Article[] = [
   {
+    id: "ai-scdori-maps-glioblastoma-cell-plasticity",
+    slug: "ai-scdori-maps-glioblastoma-cell-plasticity",
+    title: "Deep Learning Tool scDORI Maps Rules Driving Brain Cancer Adaptation",
+    metaTitle: "Deep Learning Tool scDORI Maps Rules Driving Brain Cancer Adaptation | CuriosityFields",
+    excerpt: "EMBL, DKFZ, and Sanger researchers used the scDORI deep-learning model on 1M+ cells to map glioblastoma plasticity rules and reprogram tumor cells via MYT1L.",
+    metaDescription: "EMBL and DKFZ deep-learning tool scDORI mapped glioblastoma cell plasticity across 1M+ cells in Nature, revealing safeguard switches like MYT1L.",
+    category: "artificial-intelligence",
+    author: authors[1],
+    coverImage: "/images/articles/ai-scdori-maps-glioblastoma-cell-plasticity.jpg",
+    publishedAt: "2026-12-10",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["artificial intelligence","glioblastoma","scDORI","Nature","cancer genomics"],
+    content: `<p class="lead">Researchers at the European Molecular Biology Laboratory (EMBL), the German Cancer Research Center (DKFZ), and the Wellcome Sanger Institute have used a new deep-learning model called scDORI to prove that glioblastoma brain tumor cells follow predictable molecular rules rather than random mutations when shifting states, according to a <a href="https://www.sciencedaily.com/releases/2026/12/261202080923.htm" target="_blank" rel="noopener noreferrer">December 8, 2026 EMBL report</a> and their study in Nature (DOI: 10.1038/s41586-026-11177-0). By boosting a single safeguard regulator predicted by the AI, the team reprogrammed patient tumor cells into less aggressive states and extended survival in mice.</p>
+
+<p>Glioblastoma remains one of the deadliest adult brain cancers because cells inside a single tumor continually switch identities, resembling nerve cells, stem cells, or injury-response cells to dodge drugs. Decoding hidden cellular state rules parallels other clinical breakthroughs in <a href="https://www.curiosityfields.com/article/ai-bladder-cancer-early-detection">early cancer detection</a>, <a href="https://www.curiosityfields.com/article/ai-ekg-biomarker-sudden-cardiac-death">clinical AI biomarkers</a>, and <a href="https://www.curiosityfields.com/article/ai-ehr-glucosamine-alzheimers-progression">health-record AI</a>.</p>
+
+<h2>Building a Million-Cell Spatial Atlas of Brain Tumors</h2>
+
+<p>For years, oncologists assumed that glioblastoma's shape-shifting behavior, known as cellular plasticity, occurred haphazardly. To test that view, Wellcome Sanger Institute group leader Omer Bayraktar and colleagues profiled DNA, epigenetic marks, and RNA from tumors donated by 12 patients, building the largest molecular atlas of glioblastoma assembled to date.</p>
+
+<p>Collaborating with Oliver Stegle's computational biology group at EMBL Heidelberg and DKFZ, the team integrated single-cell measurements with spatial transcriptomics. Every single patient tumor displayed a consistent spatial architecture, with cells in specific molecular states occupying distinct tumor neighborhoods rather than scattering at random.</p>
+
+<p>To verify that those transitions were truly rule-bound, the researchers grew patient-derived glioblastoma cells on three-dimensional brain-like organoids. Cells inside the lab-grown organoids followed the same structured transformation pathways seen in real patient biopsies.</p>
+
+<figure>
+  <img src="/images/articles/ai-scdori-maps-glioblastoma-cell-plasticity-inline-1.jpg" alt="Scientific computational biology diagram showing single-cell multi-omic tumor data feeding into the scDORI deep-learning model to reconstruct glioblastoma gene regulatory networks and safeguard switches" />
+  <figcaption>How scDORI decodes tumor plasticity: deep learning analyzes gene activity and regulatory switches across more than 1 million patient cells to identify safeguard factors such as MYT1L.</figcaption>
+</figure>
+
+<h2>How scDORI Pinpoints Molecular Safeguards</h2>
+
+<p>Led by Moritz Mall at DKFZ and first author Manu Saraswat, the team trained the deep-learning tool scDORI across more than 1 million glioblastoma cells to reconstruct the gene regulatory networks governing cell identity. Rather than treating tumor heterogeneity as noise, scDORI used natural cell-to-cell variations as millions of built-in biological experiments.</p>
+
+<p>The model uncovered a hierarchical regulatory program containing molecular safeguards that lock cells into less adaptable states. Boosting one predicted safeguard, MYT1L, restricted cellular plasticity in patient-derived glioblastoma cells and extended mouse survival when those cells were transplanted.</p>
+
+<p>Manipulating additional scDORI-predicted regulators steered cancer cells into targeted states on command, echoing broader progress in <a href="https://www.curiosityfields.com/article/ai-screens-peptides-natural-appetite-suppressing-molecule-brp">AI molecular screening</a> and <a href="https://www.curiosityfields.com/article/worldparticle-ai-unifies-fluid-solid-protein-physics">protein physics modeling</a>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Research Component</th>
+      <th>Previous Assumption</th>
+      <th>2026 Nature / scDORI Finding</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>State Transitions</td>
+      <td>Unpredictable random switching</td>
+      <td>Rule-based pathways across 12 patient tumors</td>
+    </tr>
+    <tr>
+      <td>Tumor Spatial Layout</td>
+      <td>Disorganized cellular mixing</td>
+      <td>Consistent spatial neighborhoods in every patient</td>
+    </tr>
+    <tr>
+      <td>AI Model Role (scDORI)</td>
+      <td>Descriptive cell clustering</td>
+      <td>Causal network reconstruction across 1M+ cells</td>
+    </tr>
+    <tr>
+      <td>Therapeutic Concept</td>
+      <td>Target single static cell state</td>
+      <td>Activate safeguards like MYT1L to freeze plasticity</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Limitations and Next Steps Toward Clinical Therapies</h2>
+
+<p>While reprogramming cancer cells rather than trying solely to destroy them offers a fresh therapeutic strategy, the researchers emphasize that clinical treatments remain years away. Organoid models and mouse transplants capture core regulatory behavior, yet human trials will require safe, targeted delivery of genetic or drug switches across the blood-brain barrier.</p>
+
+<p>Ensuring robust biological predictions as models move from research atlases toward medicine also reinforces the importance of <a href="https://www.curiosityfields.com/article/fractal-basins-limit-ai-predictability-reproducibility">AI predictability limits</a> and <a href="https://www.curiosityfields.com/article/ai-model-safety-reports-disclosure-gap-explained">AI model governance</a>. Next, the EMBL, DKFZ, and Sanger teams plan to apply the scDORI framework to additional brain disorders and solid tumors.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What is scDORI and what did it discover?</h3>
+<p>scDORI is a deep-learning tool developed by EMBL and DKFZ researchers that reconstructs gene regulatory networks across more than 1 million glioblastoma cells, revealing predictable rules governing how brain tumor cells change states.</p>
+
+<h3>What is cellular plasticity in glioblastoma?</h3>
+<p>Cellular plasticity is the ability of glioblastoma cells to switch between nerve-like, stem-like, and injury-response molecular identities, helping tumors evade therapies designed for only one cell type.</p>
+
+<h3>What happened when researchers boosted MYT1L?</h3>
+<p>Increasing the expression of the safeguard regulator MYT1L in patient-derived tumor cells reduced their ability to switch states, lowered malignancy, and extended survival when transplanted into mice.</p>
+
+<h3>How many patient tumors were mapped in the Nature atlas?</h3>
+<p>Wellcome Sanger Institute researchers profiled DNA, epigenetic marks, and RNA across tumors from 12 glioblastoma patients, analyzing more than 1 million single cells alongside spatial transcriptomics and 3D organoids.</p>
+
+<h3>Is this reprogramming therapy ready for patients?</h3>
+<p>No. The study establishes the biological rules and demonstrates proof-of-concept reprogramming in patient cells and mice, and substantial drug-delivery and clinical testing are still required before patient trials.</p>`
+  },
+  {
+    id: "chandra-supermassive-black-hole-pair-mg-b2016-112",
+    slug: "chandra-supermassive-black-hole-pair-mg-b2016-112",
+    title: "NASA Chandra Spots Two Supermassive Black Holes 570 Light-Years Apart",
+    metaTitle: "NASA Chandra Spots Two Supermassive Black Holes 570 Light-Years Apart | CuriosityFields",
+    excerpt: "NASA's Chandra and VLT MUSE used gravitational lensing to confirm two 10-million-solar-mass black holes orbiting just 570 light-years apart in MG B2016+112.",
+    metaDescription: "NASA Chandra and VLT MUSE confirmed the tightest supermassive black hole pair in the early universe, separated by 570 light-years in MG B2016+112.",
+    category: "astronomy",
+    author: authors[0],
+    coverImage: "/images/articles/chandra-supermassive-black-hole-pair-mg-b2016-112.jpg",
+    publishedAt: "2026-12-10",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["black holes","Chandra","NASA","gravitational lensing","astrophysics"],
+    content: `<p class="lead">Using NASA's Chandra X-ray Observatory alongside the Very Large Telescope's MUSE spectrograph, astronomers have confirmed the tightest orbiting pair of supermassive black holes ever observed in the young universe, separated by just 570 light-years, according to a <a href="https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/" target="_blank" rel="noopener noreferrer">December 9, 2026 NASA report</a>. Located in the distant system MG B2016+112 when the cosmos was only about 2 billion years old, each black hole weighs at least 10 million times the mass of our Sun.</p>
+
+<p>Observing how giant black holes grow and pair up soon after the Big Bang helps astronomers reconstruct how early galaxies assembled and merged. Studying extreme environments in the distant cosmos complements recent breakthroughs in <a href="https://www.curiosityfields.com/article/jwst-lap1-b-pristine-galaxy-reionization">pristine early galaxies</a>, <a href="https://www.curiosityfields.com/article/milky-way-bar-shock-norma-arm">Milky Way structure</a>, and <a href="https://www.curiosityfields.com/article/pa-30-supernova-1181-zombie-star-knots">stellar remnant physics</a>.</p>
+
+<h2>Gravitational Lensing Unlocks a Record Cosmic Separation</h2>
+
+<p>Even the sharpest telescopes on Earth or in orbit cannot directly resolve two black holes separated by 570 light-years across billions of light-years of space. Instead, the research team led by Dan Schwartz of the Center for Astrophysics | Harvard &amp; Smithsonian (CfA) relied on a natural cosmic magnifying glass called gravitational lensing.</p>
+
+<p>When a massive foreground galaxy sits directly between Earth and a distant quasar system, its gravity bends and splits incoming light into multiple magnified images. In 2021, Schwartz's team spotted two X-ray sources inside MG B2016+112, but they could not rule out that the second signal was merely a lensed jet from a single black hole.</p>
+
+<p>Deeper Chandra X-ray exposures, published alongside a companion VLT MUSE study in The Astrophysical Journal and The Astrophysical Journal Letters, resolved that ambiguity. The second object's X-ray signature could only come from a distinct, heavily gas-obscured supermassive black hole.</p>
+
+<figure>
+  <img src="/images/articles/chandra-supermassive-black-hole-pair-mg-b2016-112-inline-1.jpg" alt="Scientific astrophysics visualization of two supermassive black holes separated by 570 light-years inside a merged early galaxy, magnified by foreground gravitational lensing" />
+  <figcaption>Gravitational lensing of MG B2016+112 splits and magnifies X-ray and optical light from two supermassive black holes, each exceeding 10 million solar masses, separated by 570 light-years.</figcaption>
+</figure>
+
+<h2>Tracing Two Merged Galaxies in the Early Cosmos</h2>
+
+<p>Co-author Julia Sisk-Reynes of the University of Maryland, Baltimore County, who co-led the MUSE analysis with Jianghao Huyan of the University of South Carolina and Nanjing University, explained that the pair likely formed when two large galaxies collided. After the galaxies merged, each galaxy's central supermassive black hole sank toward the combined core.</p>
+
+<p>Co-author Anna Barnacka of CfA noted that gravitational tugs from surrounding stars and dense gas pulled the two black holes inward to this record-setting proximity. Combining multi-wavelength data from Chandra, Hubble, and ground-based spectrographs parallels other high-energy sky surveys highlighted in <a href="https://www.curiosityfields.com/article/bepicolombo-xray-telescope-first-light">space X-ray telescopes</a> and <a href="https://www.curiosityfields.com/article/parker-solar-probe-magnetic-field-reversals-solar-wind">magnetic plasma turbulence</a>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>System Property</th>
+      <th>Confirmed Measurement in MG B2016+112</th>
+      <th>Cosmic Significance</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Cosmic Age Observed</td>
+      <td>~2 billion years after the Big Bang</td>
+      <td>Earliest epoch for a confirmed sub-kiloparsec pair</td>
+    </tr>
+    <tr>
+      <td>Projected Separation</td>
+      <td>570 light-years</td>
+      <td>Tightest confirmed pair at this cosmic distance</td>
+    </tr>
+    <tr>
+      <td>Black Hole Masses</td>
+      <td>At least 10 million solar masses each</td>
+      <td>Rapid early growth inside colliding host galaxies</td>
+    </tr>
+    <tr>
+      <td>Detection Technique</td>
+      <td>Chandra X-ray + VLT MUSE + gravitational lensing</td>
+      <td>Natural lensing magnifies unresolvable core structure</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>A Two-Billion-Year Path to Gravitational Waves</h2>
+
+<p>Despite sitting remarkably close by cosmic standards, the two giants in MG B2016+112 are not yet gravitationally bound into a tight binary. Astronomers estimate they would need to shrink below 100 light-years apart before locking together and radiating gravitational waves on a roughly two-billion-year path toward coalescence.</p>
+
+<p>Because gravitational lensing alignments like MG B2016+112 are rare, upcoming wide-field surveys will be essential to finding more early pairs. Co-author Adi Foord noted that combining Chandra X-ray follow-up with facilities like <a href="https://www.curiosityfields.com/article/roman-space-telescope-fuel-lifetime-l2-orbit">Roman Space Telescope</a>, <a href="https://www.curiosityfields.com/article/vera-c-rubin-observatory-discovers-two-milky-way-companions">Vera Rubin survey</a>, ESA's Euclid mission, and the Square Kilometer Array will uncover many similar systems.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>How far apart are the two black holes in MG B2016+112?</h3>
+<p>Chandra X-ray and VLT MUSE measurements place the two supermassive black holes roughly 570 light-years apart, making them the tightest confirmed pair ever found at that early cosmic distance.</p>
+
+<h3>How old was the universe when this black hole pair existed?</h3>
+<p>Astronomers are seeing the MG B2016+112 system as it appeared when the universe was only about 2 billion years old, providing a rare window into early galaxy mergers.</p>
+
+<h3>How could telescopes detect two black holes so far away?</h3>
+<p>A foreground galaxy acted as a gravitational lens, bending and magnifying the system's X-ray and optical light into multiple brighter images that Chandra and MUSE could distinguish.</p>
+
+<h3>Are the two supermassive black holes about to collide?</h3>
+<p>No. They are not yet gravitationally bound to each other and must draw well within 100 light-years before radiating gravitational waves and merging over roughly two billion years.</p>
+
+<h3>How massive is each black hole in the MG B2016+112 pair?</h3>
+<p>Spectroscopic data from the Very Large Telescope's MUSE instrument indicate that each of the two supermassive black holes contains at least 10 million times the mass of our Sun.</p>`
+  },
+  {
     id: "mit-workspace-models-robot-muscle-memory",
     slug: "mit-workspace-models-robot-muscle-memory",
     title: "MIT Workspace Models Give Robots Fast Muscle Memory Without AI Agents",
