@@ -117,6 +117,185 @@ export const authors: Author[] = [
 
 export const articles: Article[] = [
   {
+    id: "electrophile-drug-conjugate-cancer-sugar-fat-metabolism",
+    slug: "electrophile-drug-conjugate-cancer-sugar-fat-metabolism",
+    title: "Experimental Cancer Drug Overloads Sugar Burn While Blocking Fat Fuel",
+    metaTitle: "Experimental Cancer Drug Overloads Sugar Burn While Blocking Fat Fuel | CuriosityFields",
+    excerpt: "UT Austin's electrophile-drug conjugate XJ-4-85 forces cancer cells to overdrive sugar breakdown while blocking CPT2 fat fuel, killing melanoma in mice.",
+    metaDescription: "UT Austin Nature Chemical Biology study unveils XJ-4-85, an electrophile-drug conjugate that overdrives cancer sugar burn while blocking backup fat fuel.",
+    category: "science",
+    author: authors[1],
+    coverImage: "/images/articles/electrophile-drug-conjugate-cancer-sugar-fat-metabolism.jpg",
+    publishedAt: "2026-12-11",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["cancer metabolism","Nature Chemical Biology","UT Austin","glycolysis","drug discovery"],
+    content: `<p class="lead">Scientists at The University of Texas at Austin have engineered an experimental compound that forces cancer cells to burn sugar in overdrive while simultaneously cutting off their backup fat supply, killing aggressive melanoma in mice while largely sparing healthy tissue, according to a <a href="https://www.sciencedaily.com/releases/2026/12/261209060300.htm" target="_blank" rel="noopener noreferrer">December 10, 2026 UT Austin report</a> in Nature Chemical Biology (DOI: 10.1038/s41589-026-02289-9). Rather than trying to starve tumors of glucose, the two-part molecule turns cancer's own sugar appetite into fatal metabolic stress.</p>
+
+<p>Rapidly dividing cancer cells consume far more glucose than normal cells, a century-old hallmark that inspired decades of drugs designed to block sugar intake. Yet tumors routinely survive glucose starvation by switching fuel sources. Uncovering counterintuitive physical and biochemical levers in complex systems mirrors breakthroughs across <a href="https://www.curiosityfields.com/article/bismuth-sulfide-solar-charge-recombination">solar charge physics</a>, <a href="https://www.curiosityfields.com/article/photonic-materials-control-light-scale-of-atoms-picocavities">atomic-scale photonic materials</a>, and <a href="https://www.curiosityfields.com/article/subcycle-videography-quantum-electron-jumps-graphene">ultrafast electron imaging</a>.</p>
+
+<h2>How a Two-Headed Electrophile-Drug Conjugate Works</h2>
+
+<p>Led by molecular biosciences professor Xiaolu (Lulu) Lim Ang Cambronne, chemistry professor Ku-Lung (Ken) Hsu, and postdoctoral designer Xiaoding Jiang, the team created a compact chemical class called electrophile-drug conjugates (EDCs). Unlike bulky antibody-drug conjugates (ADCs) that can only latch onto proteins on a cell's outer surface, small EDC molecules slip inside cancer cells to reach intracellular enzymes.</p>
+
+<p>The lead molecule, named XJ-4-85, delivers a coordinated metabolic one-two punch, as detailed in <a href="https://news.utexas.edu/2026/08/05/experimental-drug-turns-cancers-favorite-fuel-sugar-against-it/" target="_blank" rel="noopener noreferrer">UT News</a>. First, XJ-4-85 covalently binds to an enzyme called PFKL, accelerating glycolysis so the tumor burns sugar faster than its machinery can safely handle.</p>
+
+<p>Once bound to PFKL, the molecule releases a second chemical payload that blocks CPT2, a mitochondrial enzyme cells rely on to burn fatty acids for backup energy. With sugar processing jammed into overdrive and fat oxidation shut down, cancer cells collapse under severe metabolic stress.</p>
+
+<figure>
+  <img src="/images/articles/electrophile-drug-conjugate-cancer-sugar-fat-metabolism-inline-1.jpg" alt="Scientific biochemical mechanism diagram showing electrophile-drug conjugate XJ-4-85 entering a cancer cell to hyper-activate PFKL glycolysis while releasing a CPT2 blocker that halts fatty acid oxidation" />
+  <figcaption>Dual-action EDC mechanism: XJ-4-85 enters the tumor cell, covalently activates PFKL to overdrive sugar breakdown, and releases a CPT2 inhibitor that blocks backup fat metabolism.</figcaption>
+</figure>
+
+<h2>Broad Cell-Line Activity and Mouse Melanoma Results</h2>
+
+<p>In laboratory dishes, the compound killed multiple human cancer types, including melanoma, leukemia, breast cancer, lung cancer, liver cancer, and neuroblastoma. When tested in mice bearing aggressive melanoma tumors, most cancer cells died while non-cancerous cells experienced far less damage.</p>
+
+<p>Examining how specialized molecular chemistry governs extreme biological survival also connects to discoveries in <a href="https://www.curiosityfields.com/article/heme-molecules-preserved-115-million-year-old-dinosaur-blood">ancient heme molecules</a> and <a href="https://www.curiosityfields.com/article/red-sea-brine-pools-microbial-life">deep-sea microbial life</a>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Drug Class</th>
+      <th>Target Location</th>
+      <th>Manufacturing &amp; Mechanism</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Traditional Glucose Blockers</td>
+      <td>Glucose transporters or glycolytic enzymes</td>
+      <td>Attempt to starve tumors; cancer switches to backup fuels</td>
+    </tr>
+    <tr>
+      <td>Antibody-Drug Conjugates (ADCs)</td>
+      <td>Outer cell-surface proteins only</td>
+      <td>Large biologics; complex manufacturing and limited intracellular reach</td>
+    </tr>
+    <tr>
+      <td>Electrophile-Drug Conjugates (EDCs)</td>
+      <td>Intracellular enzymes (PFKL + CPT2)</td>
+      <td>Small synthetic molecule; overdrives sugar burn while blocking fat fuel</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Early-Stage Caveats and Potential Beyond Oncology</h2>
+
+<p>Because EDCs are fully synthetic small molecules rather than engineered antibodies, Hsu notes they are significantly simpler to manufacture and can target intracellular proteins out of reach for ADCs. Cambronne adds that pairing covalent enzyme targeting with localized payload release could eventually extend beyond oncology to other metabolic or inflammatory diseases.</p>
+
+<p>Still, the UT Austin researchers stress that XJ-4-85 remains an early preclinical prototype tested only in cell cultures and mice. Extensive safety, dosing, and toxicology studies are required before any human clinical trials can begin, much as foundational breakthroughs in <a href="https://www.curiosityfields.com/article/altermagnetism-confirmed-third-fundamental-branch-of-magnetism">fundamental magnetism phases</a> and <a href="https://www.curiosityfields.com/article/epfl-fusion-tokamak-lh-transition-theory">tokamak plasma theory</a> require years of engineering validation.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>How does the new UT Austin cancer drug kill tumor cells?</h3>
+<p>Instead of starving cancer cells of glucose, the compound XJ-4-85 activates the enzyme PFKL to force sugar breakdown into overdrive while releasing a second blocker that disables CPT2, cutting off backup fat energy.</p>
+
+<h3>What are electrophile-drug conjugates (EDCs)?</h3>
+<p>EDCs are small synthetic molecules that bind covalently to an intracellular target protein and release a secondary therapeutic payload inside the cell, offering a simpler chemical counterpart to antibody-drug conjugates.</p>
+
+<h3>Why couldn't antibody-drug conjugates reach these targets?</h3>
+<p>Antibodies are large proteins that generally cannot cross cell membranes, restricting ADCs to surface markers, whereas small EDC molecules enter cells to hit internal metabolic enzymes like PFKL and CPT2.</p>
+
+<h3>Which cancers responded to XJ-4-85 in laboratory tests?</h3>
+<p>In cell-culture experiments, the drug showed activity against melanoma, leukemia, breast cancer, lung cancer, liver cancer, and neuroblastoma, and it killed most tumor cells in mice with aggressive melanoma.</p>
+
+<h3>Is this experimental cancer treatment ready for human patients?</h3>
+<p>No. The Nature Chemical Biology study reports preclinical results in human cell lines and mice, and substantial pharmacology and safety testing is needed before human clinical trials can start.</p>`
+  },
+  {
+    id: "amygdala-memory-filter-everyday-experiences",
+    slug: "amygdala-memory-filter-everyday-experiences",
+    title: "Human Amygdala Neurons Filter Everyday Moments for Long-Term Memory",
+    metaTitle: "Human Amygdala Neurons Filter Everyday Moments for Long-Term Memory | CuriosityFields",
+    excerpt: "Single-neuron recordings across 112 patients show category-selective amygdala neurons filter everyday visual experiences for long-term episodic memory.",
+    metaDescription: "Cedars-Sinai Nature Neuroscience study reveals human amygdala neurons act as a memory filter for everyday experiences, offering new targets for Alzheimer's.",
+    category: "psychology-mind",
+    author: authors[0],
+    coverImage: "/images/articles/amygdala-memory-filter-everyday-experiences.jpg",
+    publishedAt: "2026-12-11",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["amygdala","memory","neuroscience","Cedars-Sinai","Nature Neuroscience"],
+    content: `<p class="lead">Neuroscientists at Cedars-Sinai Health Sciences University have discovered that the human amygdala acts as a biological memory filter for ordinary daily experiences, predicting whether a person will remember an unfamiliar image the very first time they see it, according to a <a href="https://www.sciencedaily.com/releases/2026/12/261202080920.htm" target="_blank" rel="noopener noreferrer">December 8, 2026 Cedars-Sinai report</a> in Nature Neuroscience (DOI: 10.1038/s41593-026-02493-9). Previously linked mostly to fear and intense emotions, the walnut-sized temporal lobe structure turns out to tag routine visual moments for lasting autobiographical storage.</p>
+
+<p>Every waking hour floods the brain with faces, objects, and scenes, yet only a small fraction becomes retrievable later as episodic memory, such as remembering where you parked your car. Understanding how the brain selects which moments survive complements research on <a href="https://www.curiosityfields.com/article/waking-brain-ripples-tag-daytime-experiences-memory-storage">waking brain ripples</a>, <a href="https://www.curiosityfields.com/article/nighttime-memory-waves">nighttime memory waves</a>, and <a href="https://www.curiosityfields.com/article/brain-cortex-generalist-neurons-43-regions">generalist brain neurons</a>.</p>
+
+<h2>Recording Individual Neurons Inside 112 Human Brains</h2>
+
+<p>To observe memory encoding at single-cell resolution, first author Jiayang Xiao, corresponding author Ueli Rutishauser, neurosurgeon Adam Mamelak, and multi-institution collaborators analyzed intracranial recordings from 112 surgical patients who already had electrodes implanted to monitor epileptic seizures. Supported by the NIH BRAIN Initiative, the team replicated its findings across two independent datasets.</p>
+
+<p>During testing, participants viewed unfamiliar images across five visual categories, including faces, animals, landscapes, food, and cars, then took a recognition test 10 to 30 minutes later while rating confidence. Specific category-selective neurons in the amygdala fired more strongly to preferred images that patients later recalled with vivid episodic detail than to images that faded into vague familiarity or forgetting.</p>
+
+<figure>
+  <img src="/images/articles/amygdala-memory-filter-everyday-experiences-inline-1.jpg" alt="Scientific neuroscience diagram of the human temporal lobe highlighting the amygdala and category-selective neurons filtering incoming visual scenes for long-term episodic memory" />
+  <figcaption>How the amygdala filters daily experience: category-selective neurons respond strongly to preferred visual stimuli during first viewing, tagging selected moments for durable episodic storage.</figcaption>
+</figure>
+
+<h2>Why Category-Selective Neurons Matter Beyond Fear</h2>
+
+<p>For decades, textbook models confined the amygdala to emotional salience and threat conditioning, assigning everyday neutral memory to the hippocampus alone. Xiao and Rutishauser's single-neuron data overturn that strict division by showing that neutral autobiographical encoding depends on stimulus-specific amygdala recruitment right at first sight.</p>
+
+<p>Connecting single-cell memory selection with broader neural control aligns with studies of <a href="https://www.curiosityfields.com/article/basal-ganglia-damage-strategic-thinking-brain-study">strategic brain circuits</a> and <a href="https://www.curiosityfields.com/article/brain-strategy-switching-deficits-kids-math-struggles">strategy-switching circuits</a>. As summarized in <a href="https://www.news-medical.net/news/20261027/Study-identifies-the-amygdala-as-target-for-treating-memory-disorders.aspx" target="_blank" rel="noopener noreferrer">News-Medical</a>, stronger firing during initial viewing directly tracked stronger subsequent recall.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Memory Feature</th>
+      <th>Traditional Textbook View</th>
+      <th>2026 Nature Neuroscience Finding</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Primary Amygdala Role</td>
+      <td>Fear, threat, and intense emotion</td>
+      <td>Biological filter for everyday episodic memories</td>
+    </tr>
+    <tr>
+      <td>Neural Selectivity</td>
+      <td>Broad arousal signaling</td>
+      <td>Category-specific neurons (faces, animals, landscapes)</td>
+    </tr>
+    <tr>
+      <td>Clinical Evidence Base</td>
+      <td>Animal models and fMRI averages</td>
+      <td>Single-neuron recordings across 112 human patients</td>
+    </tr>
+    <tr>
+      <td>Disorder Relevance</td>
+      <td>Anxiety and PTSD circuits</td>
+      <td>Potential target in Alzheimer's and temporal lobe epilepsy</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Implications for Alzheimer's Disease and Memory Disorders</h2>
+
+<p>Recognizing the amygdala as a gatekeeper for everyday memory sheds new light on neurological conditions where autobiographical recall breaks down early. Rutishauser noted that disruptions to this amygdala filtering process may contribute directly to memory impairment in Alzheimer's disease and temporal lobe epilepsy, echoing findings on <a href="https://www.curiosityfields.com/article/brain-tau-depression-before-memory-loss">early Alzheimer markers</a> and <a href="https://www.curiosityfields.com/article/psilocybin-rewires-cortical-synapses-separate-non-trip-pathway">cortical synapse rewiring</a>.</p>
+
+<p>At the same time, the researchers emphasize two key caveats: recordings came from epilepsy surgical patients rather than healthy volunteers, and experiments focused solely on visual images. Future studies will test whether the same amygdala neurons filter sounds, smells, and multi-sensory experiences, and whether neuromodulation can safely restore broken filtering.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What did the Cedars-Sinai study discover about the amygdala?</h3>
+<p>Researchers found that category-selective neurons in the human amygdala act as a memory filter, predicting during first viewing whether an unfamiliar everyday image will later be remembered.</p>
+
+<h3>How many patients were involved in the Nature Neuroscience study?</h3>
+<p>The multi-institution team analyzed single-neuron recordings from 112 surgical patients undergoing epilepsy monitoring across two independent datasets, making it one of the largest human single-cell memory studies.</p>
+
+<h3>Does the amygdala only process fear and emotional memories?</h3>
+<p>No. While long associated with fear and emotion, this study shows the amygdala also tags neutral, everyday visual experiences for long-term episodic autobiographical storage.</p>
+
+<h3>How could this finding help people with Alzheimer's disease?</h3>
+<p>If memory loss in Alzheimer's disease or temporal lobe epilepsy partly stems from disrupted amygdala filtering, targeted neuromodulation or cellular therapies aimed at that circuit could become future research avenues.</p>
+
+<h3>Did the experiment test sounds or smells as well as images?</h3>
+<p>No. Participants viewed unfamiliar visual images across categories such as faces, animals, and landscapes, so future studies must determine whether the amygdala filters auditory and olfactory memories similarly.</p>`
+  },
+  {
     id: "ai-scdori-maps-glioblastoma-cell-plasticity",
     slug: "ai-scdori-maps-glioblastoma-cell-plasticity",
     title: "Deep Learning Tool scDORI Maps Rules Driving Brain Cancer Adaptation",
