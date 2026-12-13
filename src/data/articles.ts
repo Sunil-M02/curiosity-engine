@@ -117,6 +117,188 @@ export const authors: Author[] = [
 
 export const articles: Article[] = [
   {
+    id: "nasa-europa-clipper-earth-flyby-ethemis-infrared",
+    slug: "nasa-europa-clipper-earth-flyby-ethemis-infrared",
+    title: "NASA Europa Clipper Uses Earth Flyby to Test Heat-Mapping Ocean Sensors",
+    metaTitle: "NASA Europa Clipper Uses Earth Flyby to Test Heat-Mapping Ocean Sensors | CuriosityFields",
+    excerpt: "During its December 3 Earth gravity assist, NASA's Europa Clipper rehearsed E-THEMIS infrared mapping and tested star trackers ahead of its 2030 Jupiter arrival.",
+    metaDescription: "NASA's Europa Clipper captured thermal infrared portraits and crescent views of Earth during its December 2026 flyby to calibrate sensors for Europa.",
+    category: "astronomy",
+    author: authors[1],
+    coverImage: "/images/articles/nasa-europa-clipper-earth-flyby-ethemis-infrared.jpg",
+    publishedAt: "2026-12-13",
+    readTime: 6,
+    featured: false,
+    editorsPick: false,
+    tags: ["Europa Clipper","NASA JPL","E-THEMIS","Jupiter","Gravity Assist"],
+    content: `<p class="lead">During its December 3, 2026 Earth gravity assist on the way to Jupiter, NASA's Europa Clipper spacecraft captured 16-mile-per-pixel thermal infrared portraits of our planet and repurposed its navigation cameras to snap a crescent Earth, according to a <a href="https://www.jpl.nasa.gov/news/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/" target="_blank" rel="noopener noreferrer">December 9, 2026 NASA Jet Propulsion Laboratory report</a>. Designed primarily to boost speed toward a scheduled April 2030 arrival at Jupiter, the flyby gave scientists a live rehearsal of the heat-seeking instruments that will hunt for liquid water beneath Europa's icy shell.</p>
+
+<p>Launched on October 14, 2024, Europa Clipper must travel across the solar system to conduct dozens of close flybys of Jupiter's fourth-largest moon. Using planetary gravity assists to calibrate instruments in flight echoes how deep-space missions validate hardware en route alongside <a href="https://www.curiosityfields.com/article/parker-solar-probe-magnetic-field-reversals-solar-wind">Parker Solar Probe</a>, <a href="https://www.curiosityfields.com/article/roman-space-telescope-fuel-lifetime-l2-orbit">Roman Space Telescope</a>, and <a href="https://www.curiosityfields.com/article/vera-c-rubin-observatory-discovers-two-milky-way-companions">Rubin Observatory surveys</a>.</p>
+
+<h2>Rehearsing E-THEMIS Thermal Mapping on Earth's Atmosphere</h2>
+
+<p>As Europa Clipper approached Earth, the mission team scanned our planet every eight hours using the Europa Thermal Emission Imaging System (E-THEMIS), compiling dozens of overlapping frames from the final scan into <a href="https://www.jpl.nasa.gov/images/pia26821-nasas-europa-clipper-captures-earth-in-infrared-during-flyby/" target="_blank" rel="noopener noreferrer">NASA JPL's PIA26821 infrared release</a>. At roughly 16 miles (25 kilometers) per pixel, a two-wavelength composite revealed bright, warm land and ocean areas silhouetted beneath dark, cold high-altitude clouds, with cloudless Patagonia and Africa's west coast clearly visible.</p>
+
+<p>A companion longer-wavelength thermal map used red for warmest zones and blue for coldest layers, where Earth's atmosphere blocks surface heat so only cloud-top temperatures register. Once at Europa, E-THEMIS will scan the airless icy crust for unusually warm patches that could mark shallow subsurface liquid water or recent cryovolcanic plumes, as noted in <a href="https://www.sciencedaily.com/releases/2026/12/261209235641.htm" target="_blank" rel="noopener noreferrer">ScienceDaily's December 10 mission summary</a>.</p>
+
+<figure>
+  <img src="/images/articles/nasa-europa-clipper-earth-flyby-ethemis-infrared-inline-1.jpg" alt="Scientific space-mission diagram illustrating NASA Europa Clipper flying past Earth during its December 2026 gravity assist while E-THEMIS scans thermal infrared emission and a star tracker photographs crescent Earth" />
+  <figcaption>December 3, 2026 Earth gravity assist geometry: E-THEMIS scanned thermal emission during approach, then mission navigators rotated Europa Clipper so an opposite-facing star tracker could image the receding crescent Earth.</figcaption>
+</figure>
+
+<h2>Turning Star Trackers Into Backup Science Cameras</h2>
+
+<p>Because Europa Clipper's main high-resolution Europa Imaging System cameras remain capped to shield sensitive optics from sunlight until reaching the outer solar system, navigators tested an unconventional trick after the flyby. They rotated the spacecraft so one of its two stellar reference units, low-resolution star trackers fixed opposite the science deck, could look back at receding Earth.</p>
+
+<p>Using a 2-second exposure at roughly 385 miles (620 kilometers) per pixel, the navigation sensor captured Earth's sunlit crescent limb. Mission engineers compared the test to snapping a sunset with a car's backup camera, confirming that star trackers can supply bonus context images alongside the nine dedicated science instruments at Europa, complementing planetary science from <a href="https://www.curiosityfields.com/article/asteroid-ryugu-samples-all-five-dna-rna-nucleobases">asteroid Ryugu samples</a> and <a href="https://www.curiosityfields.com/article/far-out-solar-system-objects-shared-ancient-history-tnos">outer solar system objects</a>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Flyby Observation</th>
+      <th>Instrument Used</th>
+      <th>Resolution and Purpose</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Two-Wavelength Infrared Earth</td>
+      <td>E-THEMIS Thermal Imager</td>
+      <td>~16 miles (25 km)/pixel; distinguishes warm land/ocean from cold clouds</td>
+    </tr>
+    <tr>
+      <td>Longer-Wavelength Thermal Map</td>
+      <td>E-THEMIS Thermal Imager</td>
+      <td>~16 miles (25 km)/pixel; measures upper-atmosphere temperature bands</td>
+    </tr>
+    <tr>
+      <td>Sunlit Crescent Earth Limb</td>
+      <td>Stellar Reference Unit (Star Tracker)</td>
+      <td>~385 miles (620 km)/pixel; 2-second exposure testing backup imaging</td>
+    </tr>
+    <tr>
+      <td>Outbound Trajectory Tracking</td>
+      <td>Palomar 200-inch Hale Telescope (WaSP)</td>
+      <td>Spotted spacecraft 36 hours post-flyby heading toward Jupiter</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>What Comes Next on the Road to Jupiter</h2>
+
+<p>About 36 hours after closest approach, ground observers on the mission team even spotted Europa Clipper streaking across the night sky using the Wafer-Scale camera for Prime on Caltech's 200-inch Hale Telescope at Palomar Observatory. With its gravity-assist velocity boost complete, the spacecraft is cruising toward Jupiter orbit insertion in April 2030.</p>
+
+<p>Still, Earth's dense atmosphere differs starkly from Europa's near-vacuum icy surface, meaning E-THEMIS's ability to pinpoint subtle thermal anomalies over frozen ridges will face its true test only after arrival. Paired with radar and magnetometer sweeps, those thermal maps will help determine whether Europa's subsurface ocean could support life, alongside broader exoplanet habitability studies like <a href="https://www.curiosityfields.com/article/jupiter-mass-companion-brown-dwarf-first-exomoon-candidate">exomoon candidates</a> and <a href="https://www.curiosityfields.com/article/170-year-planetary-mystery-70-ophiuchi-stellar-wobble">stellar wobble studies</a>.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>Why did NASA's Europa Clipper fly past Earth in December 2026?</h3>
+<p>Europa Clipper performed a December 3, 2026 Earth gravity assist to alter its trajectory and gain speed toward Jupiter, while giving engineers a live rehearsal for its science instruments.</p>
+
+<h3>What did the E-THEMIS instrument see on Earth?</h3>
+<p>E-THEMIS captured infrared portraits at roughly 16 miles (25 kilometers) per pixel, mapping warm surface regions like Patagonia against cold high-altitude clouds and measuring atmospheric temperatures.</p>
+
+<h3>Why did Europa Clipper use a star tracker instead of its main cameras?</h3>
+<p>Its main Europa Imaging System cameras remain covered to protect sensitive optics from sunlight until approaching Jupiter, so engineers rotated the spacecraft to test a navigation star tracker as a bonus imager.</p>
+
+<h3>When will Europa Clipper arrive at Jupiter?</h3>
+<p>NASA's Europa Clipper is scheduled to enter orbit around Jupiter in April 2030 before conducting dozens of close flybys of the icy moon Europa.</p>
+
+<h3>How will E-THEMIS search for water on Europa?</h3>
+<p>At Europa, E-THEMIS will scan the frozen surface for unusually warm ice patches that could indicate liquid water lying close to the crust or erupting through it.</p>`
+  },
+  {
+    id: "dual-atom-catalysts-dual-sabatier-hydrogen-fuel-cells",
+    slug: "dual-atom-catalysts-dual-sabatier-hydrogen-fuel-cells",
+    title: "Dual-Atom Catalysts Break Single-Peak Rule to Cut Hydrogen Fuel Cell Costs",
+    metaTitle: "Dual-Atom Catalysts Break Single-Peak Rule to Cut Hydrogen Fuel Cell Costs | CuriosityFields",
+    excerpt: "Analysis of over 200 dual-atom catalysts reveals a two-peak dual-Sabatier optima rule that could cut platinum reliance in hydrogen fuel cells.",
+    metaDescription: "Tohoku University researchers discover dual-Sabatier optima in paired-atom catalysts, overturning single-peak rules to guide cheaper hydrogen fuel cells.",
+    category: "future-innovation",
+    author: authors[0],
+    coverImage: "/images/articles/dual-atom-catalysts-dual-sabatier-hydrogen-fuel-cells.jpg",
+    publishedAt: "2026-12-13",
+    readTime: 6,
+    featured: false,
+    editorsPick: false,
+    tags: ["Hydrogen Fuel Cells","Dual-Atom Catalysts","Dual-Sabatier Optima","Clean Energy","Tohoku University"],
+    content: `<p class="lead">Chemists led by Tohoku University's Advanced Institute for Materials Research (WPI-AIMR) have overturned a long-standing catalyst design rule by showing that paired metal atoms do not follow the classic single-peak volcano model, according to a <a href="https://www.sciencedaily.com/releases/2026/11/261130075031.htm" target="_blank" rel="noopener noreferrer">December 4, 2026 Tohoku University report</a> in Angewandte Chemie International Edition (DOI: 10.1002/anie.8386838). By analyzing more than 200 dual-atom catalysts with machine learning and microkinetic simulations, the team uncovered a two-peak activity pattern called dual-Sabatier optima that could help replace expensive platinum in hydrogen fuel cells.</p>
+
+<p>Hydrogen fuel cells generate clean electricity with water as their main exhaust, yet commercial stacks still depend heavily on scarce platinum to speed up the oxygen reduction reaction (ORR). Breaking free from precious-metal bottlenecks parallels clean-tech materials advances across <a href="https://www.curiosityfields.com/article/long-duration-energy-storage-grid-resilience-illinois">long-duration energy storage</a>, <a href="https://www.curiosityfields.com/article/bismuth-sulfide-solar-charge-recombination">solar charge physics</a>, and <a href="https://www.curiosityfields.com/article/ultrathin-multiferroic-films-eliminate-dead-layers-ai-chips">ultrathin multiferroic films</a>.</p>
+
+<h2>Why Paired Atoms Defy the Classic Single-Peak Volcano Rule</h2>
+
+<p>For decades, electrochemists relied on the Sabatier principle, which predicts a single "volcano" peak: if a catalyst binds oxygen intermediates too weakly, molecules fail to react; if it binds them too tightly, products clog the surface. Single-atom catalysts generally follow that single-peak map because they drive the oxygen reduction reaction through an associative chemical pathway.</p>
+
+<p>When Hao Li, Jin Liu, Haoxiang Xu, and Daojian Cheng audited experimental data from the Digital Catalysis Platform (DigCat) across over 200 dual-atom catalysts, that neat single peak broke down. Simulations revealed that adjacent metal pairs cooperate to favor a dissociative reaction pathway instead, shifting which chemical step becomes the speed-limiting bottleneck and producing two separate optimal peaks rather than one.</p>
+
+<figure>
+  <img src="/images/articles/dual-atom-catalysts-dual-sabatier-hydrogen-fuel-cells-inline-1.jpg" alt="Scientific electrochemistry diagram comparing a single-atom catalyst with one Sabatier volcano peak against a cooperative dual-atom catalyst exhibiting dual-Sabatier optima for oxygen reduction" />
+  <figcaption>How cooperative atom pairs reshape catalyst activity: switching from an associative single-atom pathway to a dissociative dual-atom mechanism creates two distinct performance peaks.</figcaption>
+</figure>
+
+<h2>Machine Learning Maps Over 200 Dual-Atom Catalysts</h2>
+
+<p>Rather than testing hundreds of alloys by trial and error, the researchers paired microkinetic modeling with interpretable machine learning to see which atomic combinations hit either peak. They found that dual-Sabatier optima hold across transition metals, metalloids, and even non-metal co-catalysts, widening the search space well beyond platinum-group elements.</p>
+
+<p>Three reaction steps trade off as the rate-limiting bottleneck across those two peaks: oxygen dissociation, oxygen protonation, and hydroxyl protonation. Mapping nonlinear multi-pathway chemistry with predictive models echoes breakthroughs in <a href="https://www.curiosityfields.com/article/machine-learning-uncovers-9389-reactions-co2-into-methanol-fuel">AI reaction discovery</a> and <a href="https://www.curiosityfields.com/article/flexible-polymer-links-nanoparticle-crystal-superlattices">nanoparticle crystal assembly</a>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Catalyst Feature</th>
+      <th>Single-Atom Catalysts</th>
+      <th>Dual-Atom Catalysts (2026 Study)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Active Site Structure</td>
+      <td>Isolated single metal atom</td>
+      <td>Cooperative pair of adjacent atoms</td>
+    </tr>
+    <tr>
+      <td>Dominant ORR Pathway</td>
+      <td>Associative mechanism</td>
+      <td>Dissociative mechanism</td>
+    </tr>
+    <tr>
+      <td>Activity Map Shape</td>
+      <td>Single-peak Sabatier volcano</td>
+      <td>Dual-Sabatier optima (two performance peaks)</td>
+    </tr>
+    <tr>
+      <td>Design Search Space</td>
+      <td>Narrow window around one optimum</td>
+      <td>Broader transition metal and non-metal combinations</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>What Dual-Sabatier Optima Mean for Clean Energy</h2>
+
+<p>Discovering a second high-activity regime gives materials engineers fresh freedom to design low-cost oxygen reduction electrodes without relying on rare platinum mines. The same cooperative dual-atom principle could also guide catalysts for water splitting, carbon dioxide conversion, and industrial chemical synthesis.</p>
+
+<p>At the same time, the researchers emphasize that their study maps theoretical and DigCat experimental benchmarks across 200+ structures rather than a finished commercial fuel-cell stack. Engineers still must verify long-term durability, stability under acidic or alkaline operating voltages, and scalable synthesis before automated AI discovery systems deliver factory-ready electrodes, building on lessons from <a href="https://www.curiosityfields.com/article/grain-boundary-engineering-metals-defy-deep-freeze-20-kelvin">engineered resilient metals</a> and <a href="https://www.curiosityfields.com/article/ai-models-hardware-software-co-design-at-the-edge">co-designed hardware</a>.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What are dual-Sabatier optima in fuel cell chemistry?</h3>
+<p>Dual-Sabatier optima describe a two-peak activity pattern discovered in dual-atom catalysts, overturning the long-standing assumption that oxygen reduction catalysts always follow a single-peak volcano curve.</p>
+
+<h3>Why do dual-atom catalysts behave differently from single-atom catalysts?</h3>
+<p>Adjacent pairs of atoms cooperate to drive oxygen reduction primarily through a dissociative pathway rather than an associative pathway, creating two distinct chemical regimes where reaction rates peak.</p>
+
+<h3>Could this discovery reduce platinum use in hydrogen fuel cells?</h3>
+<p>Yes. By explaining how non-precious transition metals, metalloids, and non-metals achieve high activity as paired atoms, the framework helps researchers target cheaper alternatives to platinum.</p>
+
+<h3>How many catalysts did the Tohoku University team analyze?</h3>
+<p>The researchers combined experimental benchmarks from the Digital Catalysis Platform with simulations and machine learning across more than 200 dual-atom catalysts.</p>
+
+<h3>Are dual-atom fuel cell catalysts commercially available now?</h3>
+<p>Not yet. The study establishes the predictive design rule and mechanism, while engineers must still test long-term durability and manufacturing scale inside full fuel-cell stacks.</p>`
+  },
+  {
     id: "photonic-chip-converts-single-laser-three-colors",
     slug: "photonic-chip-converts-single-laser-three-colors",
     title: "Two-Timescale Photonic Chip Turns One Laser Color Into Three New Hues",
