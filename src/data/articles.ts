@@ -117,6 +117,188 @@ export const authors: Author[] = [
 
 export const articles: Article[] = [
   {
+    id: "amygdala-metabolic-stress-lewy-bodies-parkinson-mood",
+    slug: "amygdala-metabolic-stress-lewy-bodies-parkinson-mood",
+    title: "Amygdala Metabolic Stress and Lewy Bodies Drive Parkinson Mood Symptoms",
+    metaTitle: "Amygdala Metabolic Stress and Lewy Bodies Drive Parkinson Mood Symptoms | CuriosityFields",
+    excerpt: "Single-nucleus profiling of human amygdala tissue links depression and anxiety in Parkinson's disease to metabolic stress and Lewy bodies in excitatory neurons.",
+    metaDescription: "A Nature Aging study by UCSF and Genentech reveals metabolic stress and Lewy bodies inside amygdala excitatory neurons driving mood symptoms in Parkinson's.",
+    category: "psychology-mind",
+    author: authors[1],
+    coverImage: "/images/articles/amygdala-metabolic-stress-lewy-bodies-parkinson-mood.jpg",
+    publishedAt: "2026-12-14",
+    readTime: 6,
+    featured: false,
+    editorsPick: false,
+    tags: ["Parkinson's Disease","Amygdala","Lewy Bodies","Neuroscience","Mental Health"],
+    content: `<p class="lead">Single-nucleus RNA sequencing of human brain tissue has revealed that depression and anxiety in Parkinson's disease trace directly to metabolic stress and Lewy body accumulation inside excitatory neurons of the amygdala, according to a <a href="https://www.eurekalert.org/news-releases/1155317" target="_blank" rel="noopener noreferrer">December 10, 2026 UC San Francisco announcement</a> in Nature Aging (DOI: 10.1038/s43587-026-01287-9). Led by UCSF neuropathologist Daniel A. Mordes and Genentech scientist Brad Friedman, the study shows that protein clumps mark actively malfunctioning emotion-circuit cells rather than harmless bystanders.</p>
+
+<p>While tremors and slowed movement define Parkinson's disease in popular awareness, non-motor symptoms including depression, anxiety, and cognitive decline often prove equally disabling for patients and families. Uncovering cellular vulnerability inside the amygdala builds on broader brain research into <a href="https://www.curiosityfields.com/article/amygdala-memory-filter-everyday-experiences">amygdala memory filtering</a>, <a href="https://www.curiosityfields.com/article/basal-ganglia-damage-strategic-thinking-brain-study">basal ganglia circuits</a>, and <a href="https://www.curiosityfields.com/article/mathematical-models-copper-zinc-alzheimer-plaque-growth">neurodegenerative protein buildup</a>.</p>
+
+<h2>Inside Excitatory Amygdala Neurons in Parkinson's Disease</h2>
+
+<p>To look beyond motor regions of the brainstem, Mordes, Friedman, Caspar Glock, Taylor Watanabe, Joel Smith, and Julie Smeyers measured gene expression inside individual cell nuclei from the amygdala of 15 donors with Parkinson's disease and eight older donors without the condition. The amygdala regulates emotional processing, threat appraisal, and mood stability, making it a prime suspect for psychiatric symptoms.</p>
+
+<p>As detailed in <a href="https://neurosciencenews.com/parkinsons-depression-anxiety-amygdala-32475/" target="_blank" rel="noopener noreferrer">Neuroscience News</a>, the sharpest molecular disruptions appeared inside excitatory neurons that stimulate downstream brain circuits. In Parkinson's tissue, those cells showed altered activity across genes governing cellular metabolism and responses to nutrient shortage, signaling chronic energy distress.</p>
+
+<figure>
+  <img src="/images/articles/amygdala-metabolic-stress-lewy-bodies-parkinson-mood-inline-1.jpg" alt="Scientific neurobiology diagram of the human amygdala highlighting excitatory neurons experiencing metabolic gene dysregulation and concentrated intracellular Lewy body protein clumps in Parkinson's disease" />
+  <figcaption>Cellular vulnerability in the Parkinson's amygdala: single-nucleus profiling linked metabolic stress pathways directly to excitatory neurons burdened with Lewy body deposits.</figcaption>
+</figure>
+
+<h2>Why Lewy Bodies Mark Sick Cells Instead of Passive Debris</h2>
+
+<p>When the researchers examined paired amygdala tissue under the microscope, they found dense Lewy bodies, abnormal clumps of misfolded protein and cellular debris, concentrated inside the exact same stressed excitatory neurons. For years, neuroscientists debated whether Lewy bodies protect neurons by sequestering toxic proteins or actively reflect cellular breakdown.</p>
+
+<p>Pairing spatial microscopy with single-nucleus transcriptomics helped settle that question for the limbic system by tying Lewy body buildup directly to metabolic dysfunction. Mapping cell-type-specific vulnerability in human brain tissue mirrors precision discoveries in <a href="https://www.curiosityfields.com/article/brain-tau-depression-before-memory-loss">early Alzheimer markers</a> and <a href="https://www.curiosityfields.com/article/weakened-beta-band-brain-signals-link-schizophrenia-symptoms">neural circuit disruptions</a>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Parkinson's Dimension</th>
+      <th>Motor Circuitry (Classic Focus)</th>
+      <th>Amygdala Limbic Circuit (2026 Study)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Primary Symptoms</td>
+      <td>Tremors, rigidity, slowed movement</td>
+      <td>Depression, anxiety, and emotional shifts</td>
+    </tr>
+    <tr>
+      <td>Vulnerable Cell Type</td>
+      <td>Substantia nigra dopamine neurons</td>
+      <td>Excitatory neurons in the amygdala</td>
+    </tr>
+    <tr>
+      <td>Molecular Signature</td>
+      <td>Dopamine loss and alpha-synuclein pathology</td>
+      <td>Metabolic stress, nutrient-shortage gene shifts, Lewy bodies</td>
+    </tr>
+    <tr>
+      <td>Study Cohort</td>
+      <td>Established in prior clinical literature</td>
+      <td>15 Parkinson's donors vs. 8 older control donors</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Toward Targeted Therapies for Non-Motor Symptoms</h2>
+
+<p>Standard Parkinson's medications replace lost dopamine to ease movement, yet they often leave depression and anxiety poorly controlled. Pinpointing metabolic failure inside amygdala excitatory neurons gives drug developers a concrete biological target for therapies aimed specifically at mood and emotional health.</p>
+
+<p>At the same time, the authors note that post-mortem analysis of 23 human brains captures a snapshot rather than tracking how metabolic stress unfolds over years of living disease. Future work will test whether rescuing cellular energy pathways can protect excitatory neurons early, complementing research on <a href="https://www.curiosityfields.com/article/psilocybin-rewires-cortical-synapses-separate-non-trip-pathway">synaptic remodeling pathways</a> and <a href="https://www.curiosityfields.com/article/gut-to-brain-dopamine-pathway-learn-to-love-bitter-coffee">dopamine signaling</a>.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>Why do people with Parkinson's disease often experience depression and anxiety?</h3>
+<p>A 2026 Nature Aging study found that excitatory neurons in the amygdala, a key emotion-regulating brain region, suffer metabolic stress and accumulate Lewy bodies in Parkinson's disease, helping explain non-motor mood symptoms.</p>
+
+<h3>What did single-nucleus sequencing reveal about the Parkinson's amygdala?</h3>
+<p>Comparing 15 Parkinson's donors and eight older controls, researchers observed altered expression of genes that manage cellular metabolism and respond to nutrient shortages, concentrated in excitatory amygdala neurons.</p>
+
+<h3>Are Lewy bodies harmless bystanders in the amygdala?</h3>
+<p>No. Microscopic examination showed Lewy bodies clustered inside the same excitatory neurons displaying signs of metabolic distress, indicating they mark actively sick and malfunctioning brain cells.</p>
+
+<h3>Do standard Parkinson's movement drugs treat these amygdala changes?</h3>
+<p>Most current Parkinson's treatments target dopamine pathways for motor symptoms like tremors, so identifying amygdala-specific metabolic stress may help guide future therapies tailored to depression and anxiety.</p>
+
+<h3>How many brain samples were analyzed in the UCSF and Genentech study?</h3>
+<p>The team analyzed individual cell nuclei from amygdala tissue donated by 15 people with Parkinson's disease and eight older individuals without the disease.</p>`
+  },
+  {
+    id: "contactless-ai-sleep-sensor-antidepressant-adherence",
+    slug: "contactless-ai-sleep-sensor-antidepressant-adherence",
+    title: "Contactless AI Sleep Sensor Detects Antidepressant Use From Breathing",
+    metaTitle: "Contactless AI Sleep Sensor Detects Antidepressant Use From Breathing | CuriosityFields",
+    excerpt: "An MIT CSAIL AI model detects antidepressant use from a single night of sleep breathing via a contactless radio sensor, reaching up to 95 percent accuracy on SNRIs.",
+    metaDescription: "MIT CSAIL's contactless AI sleep sensor detects antidepressant adherence from overnight breathing patterns across 62,606 nights, offering a passive check for clinicians.",
+    category: "artificial-intelligence",
+    author: authors[0],
+    coverImage: "/images/articles/contactless-ai-sleep-sensor-antidepressant-adherence.jpg",
+    publishedAt: "2026-12-14",
+    readTime: 6,
+    featured: false,
+    editorsPick: false,
+    tags: ["Artificial Intelligence","MIT CSAIL","Sleep Monitoring","Antidepressant Adherence","Healthcare AI"],
+    content: `<p class="lead">Researchers at MIT's Computer Science and Artificial Intelligence Laboratory (CSAIL) have built an artificial intelligence system that detects whether someone is taking an antidepressant solely from a single night of breathing captured by a contactless bedroom radio sensor, according to a <a href="https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209" target="_blank" rel="noopener noreferrer">December 9, 2026 MIT News report</a> on a paper in Nature Biomedical Engineering. Evaluated across 62,606 nights of sleep from 20,552 people in six datasets, the model achieved 84 percent accuracy overall and 87 percent on an unseen cohort without requiring wearables, pill bottles, or patient check-ins.</p>
+
+<p>Roughly half of people prescribed medication for major depression stop taking it as directed within six months, often because fatigue, memory lapses, or side effects disrupt daily routines. Developing passive, non-invasive machine learning tools for clinical care complements advances in <a href="https://www.curiosityfields.com/article/ai-scdori-maps-glioblastoma-cell-plasticity">deep learning biology</a>, <a href="https://www.curiosityfields.com/article/ai-screens-peptides-natural-appetite-suppressing-molecule-brp">AI peptide screening</a>, and <a href="https://www.curiosityfields.com/article/ai-models-hardware-software-co-design-at-the-edge">edge AI hardware</a>.</p>
+
+<h2>How Breathing During Sleep Reveals Brain Chemistry Changes</h2>
+
+<p>Clinicians have known for years that antidepressants alter sleep architecture, shifting brain-wave patterns and delaying or reshaping rapid eye movement (REM) sleep. Measuring those shifts directly normally demands electroencephalography (EEG) electrodes attached to the scalp, which is impractical for nightly monitoring at home.</p>
+
+<p>Led by MIT PhD student Ali Mirzazadeh and senior author Dina Katabi, the CSAIL team bypassed scalp electrodes by training a two-stage neural model. First, the system learned to reconstruct EEG-like brain activity signatures from synchronized breathing traces; second, it analyzed those inferred sleep patterns to detect antidepressant exposure from subtle chest movements tracked by low-power radio waves.</p>
+
+<figure>
+  <img src="/images/articles/contactless-ai-sleep-sensor-antidepressant-adherence-inline-1.jpg" alt="Scientific biomedical AI diagram showing a contactless bedside radio sensor capturing chest-wall breathing cycles during sleep and reconstructing REM sleep brain-wave signatures to track antidepressant exposure" />
+  <figcaption>Two-stage contactless AI pipeline: bedroom radio waves track overnight breathing motion, which the neural model translates into sleep-architecture signatures linked to antidepressant exposure.</figcaption>
+</figure>
+
+<h2>Accuracy Across Drug Classes and Real-World Tracking</h2>
+
+<p>Across roughly 1,800 antidepressant users in the multi-dataset benchmark, the model reached around 90 percent discrimination for selective serotonin reuptake inhibitors (SSRIs) such as sertraline and fluoxetine, and roughly 95 percent for serotonin-norepinephrine reuptake inhibitors (SNRIs) like venlafaxine. Accuracy dropped for older tricyclic antidepressants and atypical drugs such as bupropion, which act through distinct pathways and appeared less often in training data.</p>
+
+<p>In longitudinal home monitoring lasting a year or more, model scores climbed when participants started medication, tapered downward when they stopped, and fluctuated during inconsistent dosing, with four consecutive nights enough to flag a dose change in detailed logs. Control tests confirmed the signal was not fooled by body weight, sleep apnea, depression severity, or other psychiatric drugs, echoing rigorous model validation in <a href="https://www.curiosityfields.com/article/ai-model-safety-reports-disclosure-gap-explained">AI safety evaluations</a> and <a href="https://www.curiosityfields.com/article/fractal-basins-limit-ai-predictability-reproducibility">AI predictability limits</a>.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Antidepressant Class or Benchmark</th>
+      <th>Model Performance</th>
+      <th>Key Clinical Nuance</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Overall Dataset Discrimination (62,606 Nights)</td>
+      <td>84% overall; 87% unseen dataset</td>
+      <td>Evaluated across 20,552 people in six datasets</td>
+    </tr>
+    <tr>
+      <td>SSRIs (e.g., Sertraline, Fluoxetine)</td>
+      <td>~90% accuracy</td>
+      <td>Strong dose-dependent sleep-architecture signature</td>
+    </tr>
+    <tr>
+      <td>SNRIs (e.g., Venlafaxine)</td>
+      <td>~95% accuracy</td>
+      <td>Highest sensitivity among tested drug classes</td>
+    </tr>
+    <tr>
+      <td>Tricyclics and Atypical Drugs (e.g., Bupropion)</td>
+      <td>Lower accuracy</td>
+      <td>Distinct mechanisms and fewer training samples</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Privacy Guardrails and Clinical Limits Ahead</h2>
+
+<p>Because the system infers sensitive psychiatric treatment status from bedroom sensors, Mirzazadeh, Katabi, and independent clinicians at Massachusetts General Hospital emphasize that deployment requires explicit patient consent and strict data protections. The tool is meant to prompt supportive conversations or verify adherence in clinical trials rather than police patients.</p>
+
+<p>The authors also note an important scientific limitation: the Nature Biomedical Engineering study was retrospective, and medication records in those sleep datasets were largely self-reported. Prospective clinical trials will be needed before passive radio sensors enter routine psychiatry, alongside related work on <a href="https://www.curiosityfields.com/article/waking-brain-ripples-tag-daytime-experiences-memory-storage">memory sleep dynamics</a> and <a href="https://www.curiosityfields.com/article/weakened-beta-band-brain-signals-link-schizophrenia-symptoms">psychiatric brain rhythms</a>.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>How can an AI sensor tell if someone takes antidepressants from breathing?</h3>
+<p>Antidepressants alter sleep architecture and REM sleep brain activity. The MIT CSAIL model first learned to infer those brain-activity signatures from breathing patterns, allowing a contactless bedroom radio sensor to detect medication effects overnight.</p>
+
+<h3>How accurate was the MIT CSAIL model across different antidepressants?</h3>
+<p>Across 62,606 nights from 20,552 people, the model distinguished medicated nights 84 percent of the time overall and 87 percent on an unseen dataset, reaching roughly 90 percent for SSRIs and 95 percent for SNRIs.</p>
+
+<h3>Does the system require wearing a smartwatch or scalp electrodes?</h3>
+<p>No. After training on paired EEG and breathing data, the deployed system uses only a contactless bedside sensor that measures tiny chest-wall movements via radio waves without any wearable hardware.</p>
+
+<h3>Can the sensor detect other psychiatric drugs or sleep apnea by mistake?</h3>
+<p>Control checks showed the model was not fooled by sleep apnea, body weight, depression itself, or other psychiatric medications such as benzodiazepines, antipsychotics, and anticonvulsants.</p>
+
+<h3>Is this AI antidepressant monitor ready for everyday medical clinics?</h3>
+<p>Not yet. Because the published study relied on retrospective sleep datasets with mostly self-reported medication logs, researchers say prospective clinical trials and strict informed-consent frameworks are required first.</p>`
+  },
+  {
     id: "nasa-europa-clipper-earth-flyby-ethemis-infrared",
     slug: "nasa-europa-clipper-earth-flyby-ethemis-infrared",
     title: "NASA Europa Clipper Uses Earth Flyby to Test Heat-Mapping Ocean Sensors",
