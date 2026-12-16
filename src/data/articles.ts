@@ -117,6 +117,183 @@ export const authors: Author[] = [
 
 export const articles: Article[] = [
   {
+    id: "mit-laser-fusion-shots-measure-stellar-elements",
+    slug: "mit-laser-fusion-shots-measure-stellar-elements",
+    title: "MIT Adapts Laser Fusion Shots to Measure How Stars Forge Elements",
+    metaTitle: "MIT Adapts Laser Fusion Shots to Measure How Stars Forge Elements | CuriosityFields",
+    excerpt: "MIT Plasma Science and Fusion Center researchers are adapting NIF and OMEGA laser fusion shots to recreate stellar plasmas and measure element-building reactions.",
+    metaDescription: "MIT scientists adapt NIF and OMEGA laser fusion experiments to measure stellar element-building reactions, electron screening, and fusion tritium breeding.",
+    category: "future-innovation",
+    author: authors[1],
+    coverImage: "/images/articles/mit-laser-fusion-shots-measure-stellar-elements.jpg",
+    publishedAt: "2026-12-16",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["Nuclear Fusion","Stellar Nucleosynthesis","MIT PSFC","National Ignition Facility","Clean Energy"],
+    content: `<p class="lead">Researchers at MIT's Plasma Science and Fusion Center are adapting high-powered inertial confinement fusion experiments at the National Ignition Facility and the University of Rochester's OMEGA laser to recreate stellar plasma conditions on Earth and measure how stars build elements. Detailed in a <a href="https://news.mit.edu/2026/from-earth-new-view-of-universe-1211" target="_blank" rel="noopener noreferrer">December 11, 2026 MIT News report</a>, the National Science Foundation-backed program bridges nuclear astrophysics and fusion energy inside laser-driven implosions lasting just billionths of a second.</p>
+
+<p>For decades, nuclear astrophysicists have relied on particle accelerators that fire beams at solid targets to estimate how often atomic nuclei fuse inside stars. Turning extreme laser engineering into a cosmic laboratory aligns with breakthroughs in <a href="https://www.curiosityfields.com/article/autonomous-caltech-robot-assembles-truss-structures-orbit">orbital truss assembly</a>, <a href="https://www.curiosityfields.com/article/networked-metamaterials-absorb-impacts">impact-absorbing metamaterials</a>, and <a href="https://www.curiosityfields.com/article/3d-printed-thermal-cloaks-hide-objects-infrared-cameras">thermal cloak engineering</a>.</p>
+
+<h2>Why Particle Accelerators Miss Stellar Plasma Effects</h2>
+
+<p>Stars are dense, superheated clouds of free electrons and charged nuclei where surrounding plasma particles subtly alter how reactions unfold. Conventional accelerator beams cannot reproduce that hot, dense plasma environment, leaving gaps in models of how our sun and massive stars generate energy.</p>
+
+<p>Led by MIT Plasma Science and Fusion Center assistant director Maria Gatu Johnson, the team uses facilities originally built for fusion energy research. At Lawrence Livermore National Laboratory's National Ignition Facility (NIF) and Rochester's OMEGA laser, powerful pulses compress tiny fuel capsules for 3 to 9 nanoseconds, sparking nuclear reactions that last roughly ten-trillionths of a second yet yield rich diagnostic data.</p>
+
+<figure>
+  <img src="/images/articles/mit-laser-fusion-shots-measure-stellar-elements-inline-1.jpg" alt="Scientific diagram showing high-power laser beams compressing a fuel capsule to create a brief stellar-like plasma alongside neutron moderation through materials relevant to lithium tritium breeding" />
+  <figcaption>Dual-purpose laser fusion diagnostics: brief NIF and OMEGA implosions recreate dense stellar plasmas while testing how materials moderate high-energy neutrons for astrophysics and tritium breeding.</figcaption>
+</figure>
+
+<h2>Probing the Sun, Heavy Stars, and Electron Screening</h2>
+
+<p>PhD student Andrew Lanzrath is using OMEGA and NIF to measure low-energy protons emitted when two helium-3 nuclei fuse, a core step in the proton-proton chain powering the sun. Refining that spectrum helps align theoretical solar models with neutrino detections on Earth and sets up gamma-ray experiments to measure electron screening, where negatively charged plasma electrons partially shield repelling nuclei.</p>
+
+<p>Meanwhile, postdoc Shahina is investigating why earlier OMEGA deuterium and carbon-13 plasma tests produced fewer reactions than expected, a crucial stepping stone toward recreating the carbon-nitrogen-oxygen (CNO) cycle that powers stars larger than our sun. Postdoc Nick Schwartz is testing how layers of material slow down intense NIF neutron pulses so they match the energies at which stars capture neutrons to forge elements heavier than iron.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>MIT Research Track</th>
+      <th>Target Facility</th>
+      <th>Astrophysics &amp; Fusion Payoff</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Helium-3 &amp; Electron Screening (Lanzrath)</td>
+      <td>OMEGA &amp; NIF</td>
+      <td>Refines solar proton-proton chain and neutrino models</td>
+    </tr>
+    <tr>
+      <td>CNO Cycle Plasma Tests (Shahina)</td>
+      <td>OMEGA</td>
+      <td>Resolves reaction-rate discrepancies in massive stars</td>
+    </tr>
+    <tr>
+      <td>Neutron Moderation Studies (Schwartz)</td>
+      <td>OMEGA &amp; NIF</td>
+      <td>Enables stellar element-building tests and tritium breeding</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>How Stellar Neutron Tests Support Fusion Power Plants</h2>
+
+<p>Schwartz's neutron-moderation work also feeds directly into future fusion power plant engineering. In commercial fusion reactors, high-energy neutrons escaping the plasma must be captured by a surrounding molten-salt lithium blanket to breed tritium, a scarce fusion fuel.</p>
+
+<p>Because theoretical estimates of neutron capture under extreme conditions can differ by up to 100 percent from reality, experimental data from OMEGA and NIF could anchor both astrophysics and reactor design. Alongside advances in <a href="https://www.curiosityfields.com/article/flexible-polymer-links-nanoparticle-crystal-superlattices">nanoparticle crystal superlattices</a>, <a href="https://www.curiosityfields.com/article/flux-mediated-ligand-exchange-tunable-metal-organic-framework-glass">tunable framework glass</a>, <a href="https://www.curiosityfields.com/article/mechanical-drumhead-vibrations-working-memory-qubits">mechanical quantum memory</a>, and <a href="https://www.curiosityfields.com/article/bounded-error-learning-quantum-simulators">quantum simulation benchmarks</a>, precision diagnostics continue turning extreme physics into practical engineering.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>Why use laser fusion facilities instead of particle accelerators to study stars?</h3>
+<p>Accelerators fire particle beams at cold targets, whereas laser facilities like NIF and OMEGA compress fuel capsules into hot, dense plasmas that mimic the charged environment inside real stars.</p>
+
+<h3>How long do the stellar-like fusion reactions last inside NIF?</h3>
+<p>Each NIF laser shot lasts between three and nine nanoseconds from start to finish, while the nuclear reactions themselves occur over roughly ten-trillionths of a second.</p>
+
+<h3>What is electron screening in stellar fusion?</h3>
+<p>In a dense plasma, negatively charged electrons surround positively charged atomic nuclei and partially cancel their mutual repulsion, increasing the probability that nuclei fuse together.</p>
+
+<h3>How does MIT's stellar research help future fusion power plants?</h3>
+<p>Experiments that slow down high-energy neutrons to study how stars forge heavy elements also reveal how neutrons interact with lithium blankets designed to breed rare tritium fuel in fusion reactors.</p>
+
+<h3>Which stellar reactions is the MIT team studying first?</h3>
+<p>The researchers are measuring helium-3 fusion in the sun's proton-proton chain, resolving carbon-plasma reaction rates for the CNO cycle in massive stars, and developing moderated neutron-capture diagnostics.</p>`
+  },
+  {
+    id: "niobium-phosphide-nanowires-beat-copper-chip-wiring",
+    slug: "niobium-phosphide-nanowires-beat-copper-chip-wiring",
+    title: "Niobium Phosphide Nanowires Beat Copper as Chip Interconnects Shrink",
+    metaTitle: "Niobium Phosphide Nanowires Beat Copper as Chip Interconnects Shrink | CuriosityFields",
+    excerpt: "Stanford researchers showed that topological niobium phosphide nanoribbons conduct electricity better as they shrink to 5 to 6 nanometers, beating copper at room temperature.",
+    metaDescription: "Stanford Nature study reveals niobium phosphide nanowires outperform copper interconnects as chip wiring shrinks to 5 nanometers via spin-momentum locking.",
+    category: "technology",
+    author: authors[0],
+    coverImage: "/images/articles/niobium-phosphide-nanowires-beat-copper-chip-wiring.jpg",
+    publishedAt: "2026-12-16",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["Semiconductors","Niobium Phosphide","Chip Interconnects","Stanford University","Nanotechnology"],
+    content: `<p class="lead">Electrical engineers, materials scientists, and physicists led by Stanford University have demonstrated that nanoscale wires made from the topological semimetal niobium phosphide (NbP) conduct electricity more efficiently as they get narrower, outperforming conventional copper interconnects at dimensions of just 5 to 6 nanometers wide. Published in Nature (DOI: 10.1038/s41586-026-11288-8) and reported by <a href="https://www.sciencedaily.com/releases/2026/12/261213004654.htm" target="_blank" rel="noopener noreferrer">ScienceDaily on December 14, 2026</a>, the finding offers a room-temperature alternative to copper just as artificial intelligence hardware pushes chip wiring to physical limits.</p>
+
+<p>A modern processor no larger than a postage stamp packs up to 100 kilometers of microscopic copper wiring linking billions of transistors. Finding interconnects that stay conductive at atomic scales complements hardware advances in <a href="https://www.curiosityfields.com/article/ultrathin-multiferroic-films-eliminate-dead-layers-ai-chips">low-power AI chips</a>, <a href="https://www.curiosityfields.com/article/grain-boundary-engineering-metals-defy-deep-freeze-20-kelvin">grain-boundary metal engineering</a>, and <a href="https://www.curiosityfields.com/article/shaped-ultrafast-laser-beams-computer-memory-1000x-faster">ultrafast laser memory</a>.</p>
+
+<h2>Why Copper Loses Efficiency Inside Shrinking Chips</h2>
+
+<p>In ordinary copper wires, electrical current flows mainly through the bulk interior of the metal. When chipmakers shrink interconnects to widths more than 1,000 times thinner than a human hair, electrons constantly collide with the wire's outer boundaries and scatter, driving up electrical resistance and wasting energy as heat.</p>
+
+<p>Senior author Eric Pop, the Pease-Ye Professor of Electrical Engineering at Stanford, compares the effect to pushing water through a pipe. Standard household pipes let water glide smoothly, but shrinking the pipe to the width of a drinking straw makes rough inner walls dominate the flow; in niobium phosphide, Pop notes, those nanoscale surfaces behave in a far more electrically slippery way.</p>
+
+<figure>
+  <img src="/images/articles/niobium-phosphide-nanowires-beat-copper-chip-wiring-inline-1.jpg" alt="Scientific diagram comparing bulk electron scattering inside a narrow copper wire against low-resistance surface and edge conduction via spin-momentum locking in a 5-nanometer niobium phosphide nanoribbon" />
+  <figcaption>Surface-dominated conduction in NbP: whereas narrow copper wires suffer heavy boundary scattering, topological niobium phosphide nanoribbons channel current along edges and surfaces with suppressed backscattering.</figcaption>
+</figure>
+
+<h2>How Spin-Momentum Locking Makes Niobium Phosphide Conduct Better</h2>
+
+<p>To test niobium phosphide at realistic chip dimensions, first author Haotian Su and co-author Sydney Fultz-Waters fabricated flat nanoribbons measuring just 5 to 6 nanometers across and roughly 1.5 nanometers thick. Measurements revealed that the material's electrical resistivity actually dropped as the ribbons became narrower, the exact opposite of copper's behavior.</p>
+
+<p>Unlike copper, NbP is a topological semimetal in which a growing share of current travels along the outer surfaces and edges rather than the core. A quantum property called spin-momentum locking links each electron's spin to its direction of travel, suppressing backscattering even when the nanoribbons carry realistic fabrication roughness and surface oxidation.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Interconnect Property</th>
+      <th>Conventional Copper Wiring</th>
+      <th>Niobium Phosphide Nanoribbons (2026)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Primary Conduction Path</td>
+      <td>Bulk interior of the metal wire</td>
+      <td>Outer surfaces and edges of the nanoribbon</td>
+    </tr>
+    <tr>
+      <td>Effect of Shrinking to 5 to 6 nm</td>
+      <td>Boundary scattering raises resistivity</td>
+      <td>Resistivity decreases as ribbons get narrower</td>
+    </tr>
+    <tr>
+      <td>Operating Temperature</td>
+      <td>Room temperature</td>
+      <td>Room temperature, compatible with chip fab tools</td>
+    </tr>
+    <tr>
+      <td>Tolerance to Surface Roughness</td>
+      <td>Sensitive to grain and edge defects</td>
+      <td>Spin-momentum locking suppresses backscattering</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>What Remains Before Replacing Copper in Factories</h2>
+
+<p>Because niobium phosphide operates at room temperature and works with standard semiconductor fabrication techniques, it avoids the cryogenic cooling required by superconducting interconnects. Collaborators from Stanford, SLAC National Accelerator Laboratory, Penn State University, the Weizmann Institute of Science, and TSMC contributed to the experimental and theoretical analysis.</p>
+
+<p>Even so, Pop emphasizes that NbP is not a drop-in copper replacement overnight. Researchers are still testing long-term durability, temperature stability, and integration into multi-layer chip stacks alongside related nanoscale physics efforts in <a href="https://www.curiosityfields.com/article/oscillating-supercurrents-read-out-qubit-states-accuracy">supercurrent qubit readout</a>, <a href="https://www.curiosityfields.com/article/300-attosecond-hard-x-ray-pulses-focus-power-electron-motion">electron motion imaging</a>, <a href="https://www.curiosityfields.com/article/subcycle-videography-quantum-electron-jumps-graphene">graphene electron dynamics</a>, and <a href="https://www.curiosityfields.com/article/electrically-tunable-microcavities-light-supersolid-room-temp">room-temperature quantum devices</a>.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>Why do copper wires struggle inside modern computer chips?</h3>
+<p>As copper interconnects shrink to a few nanometers wide, electrons traveling through the bulk metal collide frequently with the wire walls. This boundary scattering increases electrical resistance and wastes power as heat.</p>
+
+<h3>How thin were the niobium phosphide nanoribbons tested at Stanford?</h3>
+<p>The Stanford team fabricated and tested niobium phosphide nanoribbons measuring 5 to 6 nanometers wide and approximately 1.5 nanometers thick, showing lower resistivity as the strips became narrower.</p>
+
+<h3>What is spin-momentum locking in niobium phosphide?</h3>
+<p>Spin-momentum locking is a topological quantum property that ties an electron's spin orientation to its direction of motion, reducing backward scattering along surfaces and edges even with minor manufacturing roughness.</p>
+
+<h3>Does niobium phosphide need extreme cooling to beat copper?</h3>
+<p>No. Unlike superconductors that require cryogenic temperatures, niobium phosphide exhibits its low-resistance surface conduction at room temperature and can be patterned using existing semiconductor manufacturing equipment.</p>
+
+<h3>When will niobium phosphide replace copper in commercial processors?</h3>
+<p>Not immediately. Scientists still need to validate long-term reliability, thermal behavior, and wafer-scale integration across complex chip architectures while screening other topological semimetals for even better performance.</p>`
+  },
+  {
     id: "micro-ct-cracks-1583-shipwreck-brass-lock-code",
     slug: "micro-ct-cracks-1583-shipwreck-brass-lock-code",
     title: "Micro-CT Scans Crack the 400-Year-Old Code of a 1583 Shipwreck Padlock",
