@@ -117,6 +117,178 @@ export const authors: Author[] = [
 
 export const articles: Article[] = [
   {
+    id: "satellites-detect-nox-pollution-ai-data-centers",
+    slug: "satellites-detect-nox-pollution-ai-data-centers",
+    title: "Satellites Detect 870 kg/hr NOx Pollution From Hyperscale AI Data Centers",
+    metaTitle: "Satellites Detect 870 kg/hr NOx Pollution From Hyperscale AI Data Centers | CuriosityFields",
+    excerpt: "MIT engineers used NASA's TEMPO satellite to quantify an average of 870 kg/hour of nitrogen oxide pollution from a gigawatt-scale AI data center in Memphis.",
+    metaDescription: "MIT PNAS study uses NASA's TEMPO satellite to measure 870 kg/hr of NOx air pollution from a hyperscale AI data center powered by temporary gas turbines.",
+    category: "artificial-intelligence",
+    author: authors[1],
+    coverImage: "/images/articles/satellites-detect-nox-pollution-ai-data-centers.jpg",
+    publishedAt: "2026-12-17",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["AI Infrastructure","Data Centers","NASA TEMPO","Air Pollution","MIT"],
+    content: `<p class="lead">Aerospace engineers at MIT and researchers at Carbon Mapper have used NASA's TEMPO satellite to measure nitrogen oxide (NOx) air pollution emitted by a gigawatt-scale artificial intelligence data center from space, according to a <a href="https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208" target="_blank" rel="noopener noreferrer">December 9, 2026 MIT News report</a> on a Proceedings of the National Academy of Sciences study. Analyzing hourly satellite scans around the Colossus 2 facility in Memphis, Tennessee from August 2025 through August 2026, the team found an average NOx emissions rate of 870 kilograms per hour, roughly 19 times higher than expected with standard emissions controls.</p>
+
+<p>As AI training clusters demand as much electricity as small cities, operators increasingly turn to behind-the-meter natural gas turbines while waiting for grid hookups. Tracking the physical footprint of large-scale computing complements research into <a href="https://www.curiosityfields.com/article/ultrathin-multiferroic-films-eliminate-dead-layers-ai-chips">low-power AI chips</a>, <a href="https://www.curiosityfields.com/article/machine-learning-uncovers-9389-reactions-co2-into-methanol-fuel">carbon dioxide conversion</a>, and <a href="https://www.curiosityfields.com/article/hard-constrained-ai-chaotic-systems">chaotic weather forecasts</a>.</p>
+
+<h2>How NASA's TEMPO Satellite Quantified Data Center Plumes</h2>
+
+<p>Launched in April 2023, NASA's Tropospheric Emissions: Monitoring Pollution (TEMPO) instrument takes hourly air-quality measurements across North America at a spatial resolution of roughly 4 square kilometers. Individual passes are too noisy to isolate a single facility cleanly, so MIT graduate student Kevin Gauld and assistant professor Daniel Varon aggregated hourly NOx readings into two-week wind-adjusted averages.</p>
+
+<p>To verify accuracy, the researchers calibrated TEMPO's satellite estimates against mandatory smokestack monitoring data from seven independent U.S. power plants. Applying that same calibration to Memphis revealed zero detectable NOx plume before late 2025, followed by a steady climb once Colossus 2 began operating in January 2026, peaking at 1,250 kilograms per hour in August 2026.</p>
+
+<figure>
+  <img src="/images/articles/satellites-detect-nox-pollution-ai-data-centers-inline-1.jpg" alt="Scientific Earth-observation diagram showing NASA's TEMPO geostationary satellite scanning hourly nitrogen oxide plumes rising from gas-turbine generators beside a hyperscale AI data center" />
+  <figcaption>Space-based emissions accounting: hourly TEMPO spectrometer scans averaged across two-week wind-adjusted windows isolate NOx plumes from behind-the-meter gas turbines powering hyperscale AI clusters.</figcaption>
+</figure>
+
+<h2>Why Temporary Gas Turbines Drive Higher Emissions</h2>
+
+<p>Nitrogen oxides contribute directly to photochemical smog, ground-level ozone, acid rain, and fine particulate pollution linked to respiratory and cardiovascular illness. In utility power plants, selective catalytic reduction (SCR) systems typically strip more than 90 percent of NOx from exhaust streams.</p>
+
+<p>At Colossus 2, operations initially relied heavily on temporary trailer-mounted gas turbines lacking full emissions controls. MIT researchers note that as of July 2026, 14 of 69 planned turbines at the site had been equipped with SCR technology, meaning future TEMPO scans can track whether emissions fall as permanent hardware replaces temporary units.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Monitoring Metric (Aug 2025 to Aug 2026)</th>
+      <th>Measured Value</th>
+      <th>Context &amp; Benchmark</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Average NOx Emissions Rate</td>
+      <td>870 kg/hour</td>
+      <td>~19x expected rate with standard permit controls</td>
+    </tr>
+    <tr>
+      <td>Peak Monthly Rate (August 2026)</td>
+      <td>1,250 kg/hour</td>
+      <td>Recorded after full facility ramp-up in 2026</td>
+    </tr>
+    <tr>
+      <td>SCR Emissions Controls (July 2026)</td>
+      <td>14 of 69 turbines</td>
+      <td>SCR removes &gt;90% of NOx when fully installed</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Independent Oversight for Rapidly Growing AI Infrastructure</h2>
+
+<p>With industry projections pointing toward up to 150 gigawatts of behind-the-meter gas turbine capacity to power future U.S. data centers, many temporary installations operate without continuous in-stack monitors. Satellite remote sensing offers regulators and communities an independent, repeatable way to audit air-quality impacts from orbit.</p>
+
+<p>Balancing rapid AI capability gains with energy efficiency and environmental accountability remains central across computational science, alongside work on <a href="https://www.curiosityfields.com/article/worldparticle-ai-unifies-fluid-solid-protein-physics">physics simulation AI</a>, <a href="https://www.curiosityfields.com/article/fractal-basins-limit-ai-predictability-reproducibility">AI predictability limits</a>, <a href="https://www.curiosityfields.com/article/ai-screens-peptides-natural-appetite-suppressing-molecule-brp">AI peptide screening</a>, and <a href="https://www.curiosityfields.com/article/recurrent-neural-networks-nonlinear-laser-simulations">neural network simulations</a>.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>How can satellites detect air pollution from an AI data center?</h3>
+<p>MIT researchers combined hourly nitrogen oxide measurements from NASA's TEMPO satellite into two-week, wind-adjusted averages and calibrated them against smokestack data from seven U.S. power plants.</p>
+
+<h3>How much nitrogen oxide did the Colossus 2 data center emit?</h3>
+<p>Between August 2025 and August 2026, TEMPO observations showed an average NOx emissions rate of 870 kilograms per hour, peaking at 1,250 kilograms per hour in August 2026.</p>
+
+<h3>Why were emissions 19 times higher than expected?</h3>
+<p>The facility initially relied on temporary trailer-mounted natural gas turbines without full selective catalytic reduction (SCR) exhaust controls, which remove more than 90 percent of NOx.</p>
+
+<h3>Are emissions controls being added to the facility?</h3>
+<p>Yes. The researchers noted that by July 2026, 14 of 69 turbines at the site were equipped with SCR technology as the facility transitions toward permanent controlled turbines.</p>
+
+<h3>Why does satellite monitoring matter for future AI infrastructure?</h3>
+<p>Because temporary behind-the-meter gas turbines often lack smokestack monitors, satellites provide independent oversight as gigawatt-scale AI data centers expand rapidly.</p>`
+  },
+  {
+    id: "hubble-maps-milky-way-core-for-roman-telescope",
+    slug: "hubble-maps-milky-way-core-for-roman-telescope",
+    title: "Hubble Maps the Milky Way Core to Prepare Roman's Exoplanet Hunt",
+    metaTitle: "Hubble Maps the Milky Way Core to Prepare Roman's Exoplanet Hunt | CuriosityFields",
+    excerpt: "NASA's Hubble Space Telescope imaged a dense star field in the Milky Way's galactic bulge to build a baseline catalog for the Nancy Grace Roman Space Telescope.",
+    metaDescription: "Hubble Space Telescope program 17776 maps stars in the Milky Way's galactic bulge to prepare the Nancy Grace Roman Telescope's microlensing exoplanet hunt.",
+    category: "astronomy",
+    author: authors[0],
+    coverImage: "/images/articles/hubble-maps-milky-way-core-for-roman-telescope.jpg",
+    publishedAt: "2026-12-17",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["Hubble Space Telescope","Roman Space Telescope","Milky Way","Gravitational Microlensing","Exoplanets"],
+    content: `<p class="lead">NASA's Hubble Space Telescope has captured a dense field of stars near the heart of the Milky Way to establish a baseline catalog for the upcoming Nancy Grace Roman Space Telescope's search for hidden exoplanets, black holes, and neutron stars, according to a <a href="https://www.sciencedaily.com/releases/2026/12/261214013827.htm" target="_blank" rel="noopener noreferrer">December 16, 2026 NASA Hubble Mission Team release</a>. Collected under observing program 17776 led by University of Maryland astronomer S. Terry, the survey targets the Milky Way's galactic bulge, a crowded central region holding nearly a quarter of our galaxy's total stellar mass.</p>
+
+<p>Because individual stars in distant galaxies blur together, our own galactic bulge offers astronomers their sharpest laboratory for studying stellar populations up close. Coordinating space observatories across wavelengths builds on discoveries ranging from <a href="https://www.curiosityfields.com/article/vera-c-rubin-observatory-discovers-two-milky-way-companions">Milky Way companions</a> and <a href="https://www.curiosityfields.com/article/170-year-planetary-mystery-70-ophiuchi-stellar-wobble">stellar wobble noise</a> to <a href="https://www.curiosityfields.com/article/nasa-europa-clipper-earth-flyby-ethemis-infrared">infrared calibration tests</a>.</p>
+
+<h2>Why Hubble Surveyed the Galactic Bulge in Red and Infrared Light</h2>
+
+<p>Hubble normally observes across ultraviolet, visible, and near-infrared wavelengths, whereas the Nancy Grace Roman Space Telescope will focus primarily on near-infrared light with a much wider field of view. To make datasets from the two missions directly comparable, Hubble imaged the galactic bulge using red visible and near-infrared filters that both observatories share.</p>
+
+<p>Measuring each star's brightness, age, chemical makeup, and motion before Roman begins operations gives researchers a pre-event reference map. That groundwork extends decades of Hubble bulge campaigns, including the WFC3 Galactic Bulge Treasury Program and the Sagittarius Window Eclipsing Extrasolar Planet Search (SWEEPS), which monitored roughly 180,000 stars.</p>
+
+<figure>
+  <img src="/images/articles/hubble-maps-milky-way-core-for-roman-telescope-inline-1.jpg" alt="Scientific astronomy diagram illustrating gravitational microlensing in the Milky Way galactic bulge as a foreground star and orbiting planet bend and magnify light from a distant background star for Hubble and Roman" />
+  <figcaption>Gravitational microlensing geometry: when a foreground star passes in front of a distant background star, gravity bends and magnifies the light, revealing hidden planets via brief brightness spikes.</figcaption>
+</figure>
+
+<h2>How Gravitational Microlensing Reveals Unseen Worlds</h2>
+
+<p>One of Roman's primary goals is finding cold, distant exoplanets and isolated black holes through gravitational microlensing. Unlike massive galaxy-cluster lenses that warp background galaxies into giant arcs, microlensing occurs when an individual star or planet passes almost directly in front of a more distant star, temporarily bending and brightening its light.</p>
+
+<p>If that foreground star hosts a planet, the planet's gravity adds a telltale secondary blip to the brightness curve. Having Hubble's high-resolution pre-event measurements lets astronomers separate blended stars in the crowded galactic center and pinpoint the true mass and distance of newly detected worlds.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Survey or Observatory</th>
+      <th>Primary Wavelengths</th>
+      <th>Role in Milky Way Bulge Science</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Hubble SWEEPS &amp; WFC3 Treasury</td>
+      <td>Visible &amp; Near-Infrared</td>
+      <td>Tracked ~180,000 bulge stars, ages, and proper motions</td>
+    </tr>
+    <tr>
+      <td>Hubble Program 17776 (2026)</td>
+      <td>Red Visible &amp; Near-Infrared</td>
+      <td>Creates pre-launch baseline matched to Roman filters</td>
+    </tr>
+    <tr>
+      <td>Nancy Grace Roman Telescope</td>
+      <td>Near-Infrared &amp; Visible</td>
+      <td>Monitors wide bulge fields for microlensing exoplanets</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Combining Two Telescopes to Map Galactic History</h2>
+
+<p>Comparing Hubble's sharp archival snapshots with Roman's future wide-field observations over years will also trace how stars drift through the Milky Way's crowded core. Those proper-motion measurements help test models of how the galactic bulge assembled and evolved over billions of years.</p>
+
+<p>As space missions pair complementary instruments across the solar system and beyond, from <a href="https://www.curiosityfields.com/article/parker-solar-probe-magnetic-field-reversals-solar-wind">solar wind turbulence</a> and <a href="https://www.curiosityfields.com/article/esa-hera-maps-asteroid-didymos">binary asteroid mapping</a> to <a href="https://www.curiosityfields.com/article/asteroid-ryugu-samples-all-five-dna-rna-nucleobases">pristine asteroid samples</a> and <a href="https://www.curiosityfields.com/article/perseverance-rover-confirms-widespread-complex-organic-carbon-mars">Martian organic carbon</a>, cross-mission calibration turns crowded cosmic regions into precision laboratories.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>Why did NASA's Hubble Space Telescope image the Milky Way's galactic bulge?</h3>
+<p>Observing program 17776 captured a detailed baseline catalog of crowded stars near the Milky Way's center so astronomers can accurately interpret future observations from the Nancy Grace Roman Space Telescope.</p>
+
+<h3>How much of the Milky Way's stellar mass sits in the galactic bulge?</h3>
+<p>Nearly one-quarter of the Milky Way's total stellar mass resides in the galactic bulge, making it the closest dense stellar population where telescopes can resolve individual stars.</p>
+
+<h3>What is gravitational microlensing?</h3>
+<p>Gravitational microlensing happens when a foreground star or planet passes in front of a distant star, using gravity to bend and temporarily magnify the background star's light.</p>
+
+<h3>Why did Hubble use red visible and near-infrared filters for this survey?</h3>
+<p>Roman observes primarily in near-infrared light with some visible coverage, so matching those wavelengths lets astronomers compare brightness and star positions directly between both telescopes.</p>
+
+<h3>What can Roman discover by combining its data with Hubble's?</h3>
+<p>Pairing Hubble's pre-event star maps with Roman's microlensing monitoring will help astronomers detect hidden exoplanets, isolated black holes, neutron stars, and long-term stellar motions near the galactic core.</p>`
+  },
+  {
     id: "mit-laser-fusion-shots-measure-stellar-elements",
     slug: "mit-laser-fusion-shots-measure-stellar-elements",
     title: "MIT Adapts Laser Fusion Shots to Measure How Stars Forge Elements",
