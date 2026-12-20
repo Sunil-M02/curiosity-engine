@@ -117,6 +117,188 @@ export const authors: Author[] = [
 
 export const articles: Article[] = [
   {
+    id: "nasa-roman-telescope-captures-300-million-stars-panorama",
+    slug: "nasa-roman-telescope-captures-300-million-stars-panorama",
+    title: "NASA Roman Telescope Captures 300 Million Stars in a Single Sky Panorama",
+    metaTitle: "NASA Roman Telescope Captures 300 Million Stars in a Single Sky Panorama | CuriosityFields",
+    excerpt: "NASA's Nancy Grace Roman Space Telescope captured over 300 million stars in a 10-gigapixel Milky Way mosaic in under a day, previewing a hunt for 100,000 exoplanets.",
+    metaDescription: "NASA's Roman Space Telescope early commissioning panorama reveals 300 million stars across 28 fields of view, preparing for a 100,000-planet survey.",
+    category: "astronomy",
+    author: authors[1],
+    coverImage: "/images/articles/nasa-roman-telescope-captures-300-million-stars-panorama.jpg",
+    publishedAt: "2026-12-20",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["Roman Space Telescope","NASA","Milky Way","Exoplanets","Gravitational Microlensing"],
+    content: `<p class="lead">NASA's Nancy Grace Roman Space Telescope has captured more than 300 million stars in a single 10-gigapixel infrared panorama stitched from 28 fields of view across the crowded heart of the Milky Way, according to a mission update reported by <a href="https://www.sciencedaily.com/releases/2026/12/261212012820.htm" target="_blank" rel="noopener noreferrer">ScienceDaily on December 16, 2026</a>. Collected in under a day during early commissioning following Roman's August 30 launch, the preview reveals the fiery orange center surrounding our galaxy's supermassive black hole before its mirrors were even fully tuned.</p>
+
+<p>Most space telescopes force astronomers to choose between sharp detail and a wide view. Roman combines both, expanding deep-sky discoveries alongside <a href="https://www.curiosityfields.com/article/hubble-maps-milky-way-core-for-roman-telescope">Hubble core mapping</a>, <a href="https://www.curiosityfields.com/article/roman-space-telescope-fuel-lifetime-l2-orbit">Roman L2 orbit</a> planning, and <a href="https://www.curiosityfields.com/article/jwst-lap1-b-pristine-galaxy-reionization">Webb early galaxies</a>.</p>
+
+<h2>An Unplanned Commissioning Bonus Before Final Mirror Focus</h2>
+
+<p>Senior project scientist Julie McEnery at NASA's Goddard Space Flight Center noted that surveying the Milky Way core was not originally planned during early commissioning. Because Roman's detectors performed so smoothly upon activation, engineers saved schedule time and pointed the wide-field observatory toward the galactic center even before final optical alignment.</p>
+
+<p>Displaying the full-scale surveys Roman plans to build over its five-year primary mission would require more than half a million 4K televisions covering 45 city blocks. Across 438 dedicated days, the Galactic Bulge Time-Domain Survey will photograph the central region every 12 minutes, turning static deep-space portraits into time-lapse cosmic movies.</p>
+
+<figure>
+  <img src="/images/articles/nasa-roman-telescope-captures-300-million-stars-panorama-inline-1.jpg" alt="Scientifically accurate infrared astronomical visualization of the densely packed golden-orange Milky Way galactic center glowing with millions of resolved stars, swirling dark dust lanes, and faint nebulae observed by a wide-field space telescope" />
+  <figcaption>Infrared visualization inspired by NASA's Nancy Grace Roman Space Telescope panorama of the Milky Way core, where dust-piercing optics resolve dense starfields, newborn stellar nurseries, and the central black hole environment.</figcaption>
+</figure>
+
+<h2>Hunting 100,000 Transiting Worlds, Rogue Planets, and Black Holes</h2>
+
+<p>By tracking subtle flickers in starlight across hundreds of millions of suns, Roman will detect gravitational microlensing events whenever a foreground star, planet, or black hole briefly bends and magnifies a background star. That geometry excels at finding Mars- to Jupiter-mass worlds at Venus- to Neptune-scale orbits, including habitable-zone planets and starless rogue worlds.</p>
+
+<p>Continuous monitoring will also reveal an estimated 100,000 transiting exoplanets, probe internal vibrations in 300,000 red giant stars through asteroseismology, and search for hundreds or thousands of smaller black holes predicted to swarm around the Milky Way's central supermassive black hole.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Roman Core Survey Target</th>
+      <th>Primary Detection Method</th>
+      <th>Expected Mission Yield</th>
+      <th>Scientific Insight</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Early Preview Panorama</td>
+      <td>28-field infrared mosaic (&lt;24 hours)</td>
+      <td>300+ million stars (10 gigapixels)</td>
+      <td>Demonstrates wide + sharp optics pre-tuning</td>
+    </tr>
+    <tr>
+      <td>Galactic Bulge Exoplanets</td>
+      <td>Gravitational microlensing &amp; transits</td>
+      <td>~100,000 transiting + rogue worlds</td>
+      <td>Maps Mars-to-Jupiter worlds at wide orbits</td>
+    </tr>
+    <tr>
+      <td>Red Giant Interiors</td>
+      <td>Asteroseismology (12-min cadence)</td>
+      <td>~300,000 red giant stars</td>
+      <td>Measures stellar ages, masses, and sizes</td>
+    </tr>
+    <tr>
+      <td>Galactic Center Black Holes</td>
+      <td>Multi-epoch infrared cosmic movies</td>
+      <td>Central SMBH + swarm candidates</td>
+      <td>Tracks flickering accretion and isolated remnants</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>International Science Effort Behind the Wide-Field Observatory</h2>
+
+<p>Managed by NASA Goddard with JPL, Caltech/IPAC, STScI, BAE Systems, L3Harris, Teledyne, ESA, JAXA, CNES, and the Max Planck Institute for Astronomy, Roman builds directly on deep-space missions explored across <a href="https://www.curiosityfields.com/article/nasa-europa-clipper-earth-flyby-ethemis-infrared">Europa Clipper flyby</a>, <a href="https://www.curiosityfields.com/article/vera-c-rubin-observatory-discovers-two-milky-way-companions">Milky Way companions</a>, <a href="https://www.curiosityfields.com/article/far-out-solar-system-objects-shared-ancient-history-tnos">distant solar objects</a>, and <a href="https://www.curiosityfields.com/article/esa-hera-maps-asteroid-didymos">asteroid defense mapping</a>.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>How many stars are in NASA's early Roman Space Telescope panorama?</h3>
+<p>The 10-gigapixel infrared mosaic stitches together 28 fields of view captured in under a day and contains more than 300 million stars near the Milky Way's center.</p>
+
+<h3>Why was this panorama taken before Roman's final mirror alignment?</h3>
+<p>Roman's instruments performed remarkably well right after activation following its August 30 launch, freeing up commissioning time for an early preview of the Galactic Bulge Time-Domain Survey.</p>
+
+<h3>How many exoplanets could the Roman Space Telescope discover?</h3>
+<p>Over its five-year primary mission, continuous monitoring is estimated to uncover around 100,000 transiting planets plus thousands of microlensing worlds, including habitable-zone planets and wandering rogue planets.</p>
+
+<h3>What makes Roman's Galactic Bulge survey different from regular photos?</h3>
+<p>By devoting 438 days to capturing the same crowded region every 12 minutes, Roman will assemble cosmic movies showing how stars, microlensing planets, and black holes flicker and flare over time.</p>
+
+<h3>Which agencies and partners contributed to the Roman mission?</h3>
+<p>NASA Goddard leads the mission alongside JPL, Caltech/IPAC, and STScI, with industrial partners BAE Systems, L3Harris, and Teledyne plus international partners ESA, JAXA, CNES, and the Max Planck Institute for Astronomy.</p>`
+  },
+  {
+    id: "hydrogen-palladium-membranes-destroy-pfas-forever-chemicals",
+    slug: "hydrogen-palladium-membranes-destroy-pfas-forever-chemicals",
+    title: "Hydrogen Palladium Membranes Destroy Over 90% of Six Forever Chemicals",
+    metaTitle: "Hydrogen Palladium Membranes Destroy Over 90% of Six Forever Chemicals | CuriosityFields",
+    excerpt: "An Arizona State University PNAS study shows hollow-fiber hydrogen membranes coated with palladium nanoparticles destroy over 90% of six regulatory PFAS compounds over 58 days.",
+    metaDescription: "Palladium-coated hollow-fiber hydrogen membranes destroy over 90% of six tested PFAS forever chemicals and strip 83% of fluorine in a 58-day PNAS trial.",
+    category: "future-innovation",
+    author: authors[0],
+    coverImage: "/images/articles/hydrogen-palladium-membranes-destroy-pfas-forever-chemicals.jpg",
+    publishedAt: "2026-12-20",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["PFAS Destruction","Forever Chemicals","Water Treatment","Palladium Catalyst","PNAS"],
+    content: `<p class="lead">A reactive membrane coated in microscopic palladium nanoparticles uses hydrogen gas to chemically dismantle more than 90 percent of six regulated "forever chemicals" over 58 days of continuous water treatment, according to research published in the Proceedings of the National Academy of Sciences (DOI: 10.1073/pnas.2613985123) and reported by <a href="https://www.sciencedaily.com/releases/2026/12/261207182504.htm" target="_blank" rel="noopener noreferrer">ScienceDaily on December 7, 2026</a>. Led by Arizona State University's Bruce E. Rittmann alongside collaborators at Rice University, Tongji University, Nanjing University, and the National University of Singapore, the system destroys PFAS bonds instead of trapping contaminated waste in filters.</p>
+
+<p>Per- and polyfluoroalkyl substances (PFAS) resist heat, oil, and water thanks to carbon-fluorine bonds, among the strongest in organic chemistry. Conventional activated carbon and reverse-osmosis filters merely relocate pollutants into spent cartridges or concentrated brines. Advancing chemical destruction complements clean-tech breakthroughs like <a href="https://www.curiosityfields.com/article/dual-atom-catalysts-dual-sabatier-hydrogen-fuel-cells">dual-atom catalysts</a>, <a href="https://www.curiosityfields.com/article/vitamin-b12-catalyst-zinc-air-battery">vitamin B12 batteries</a>, and <a href="https://www.curiosityfields.com/article/mit-laser-fusion-shots-measure-stellar-elements">laser fusion research</a>.</p>
+
+<h2>How Hollow Fibers Deliver Reactive Hydrogen to Break C-F Bonds</h2>
+
+<p>Fluorine atoms wrap around carbon chains like an armor shell, leaving ordinary bacteria and chemical oxidants with nowhere to attack. To pierce that shield, Rittmann's team coated hollow membrane fibers with palladium nanoparticles and pumped hydrogen gas directly through the interior of the fibers to the underside of the metal catalyst.</p>
+
+<p>At the fiber surface, palladium splits hydrogen molecules into highly reactive individual hydrogen atoms while simultaneously attracting dissolved PFAS molecules from the surrounding water. Bringing both reactants together on the same surface accelerates hydrodefluorination, stripping fluorine atoms off all six tested regulatory compounds via a single mechanism.</p>
+
+<figure>
+  <img src="/images/articles/hydrogen-palladium-membranes-destroy-pfas-forever-chemicals-inline-1.jpg" alt="Editorial documentary photograph of a laboratory hollow-fiber water treatment membrane reactor coated with fine palladium catalysts tested inside clear borosilicate glass columns with stainless steel hydrogen gas lines under natural neutral lab lighting" />
+  <figcaption>Reactive hydrogen membrane reactor concept modeled on the Arizona State University study: hollow fibers feed hydrogen gas directly to palladium nanoparticles that break carbon-fluorine bonds in contaminated water.</figcaption>
+</figure>
+
+<h2>58-Day Continuous Trial: 90% Removal and 83% Defluorination</h2>
+
+<p>Over a continuous 58-day run treating water spiked with a mixture of six regulatory PFAS compounds, the catalytic membrane removed more than 90 percent of every compound tested and eliminated roughly 83 percent of the fluorine originally locked inside those molecules. That high fluorine loss confirmed genuine molecular destruction rather than simple surface adsorption.</p>
+
+<p>Still, practical scale-up faces a steep economic hurdle: palladium costs roughly $50,000 per kilogram. Rather than replacing municipal carbon filters outright, the team envisions pairing the two systems so conventional filters concentrate large water volumes first, leaving the palladium reactor to destroy smaller, heavily concentrated waste streams.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>PFAS Treatment Method</th>
+      <th>Primary Action</th>
+      <th>Measured Result / Waste Fate</th>
+      <th>Key Practical Constraint</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Activated Carbon / Ion Exchange</td>
+      <td>Physical adsorption</td>
+      <td>Leaves contaminated spent filters</td>
+      <td>Requires landfilling or incineration</td>
+    </tr>
+    <tr>
+      <td>Reverse Osmosis Membranes</td>
+      <td>Size and charge filtration</td>
+      <td>Produces concentrated PFAS brine</td>
+      <td>Secondary disposal still required</td>
+    </tr>
+    <tr>
+      <td>Hydrogen Palladium Membrane</td>
+      <td>Catalytic hydrodefluorination</td>
+      <td>&gt;90% removal, ~83% fluorine stripped (58 days)</td>
+      <td>High palladium cost (~$50,000/kg)</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Pairing Catalysts With Microbes for Future Water Plants</h2>
+
+<p>Building on earlier hydrogen-delivery membranes that feed pollutant-degrading microbes, the researchers are now testing hybrid reactors combining palladium nanoparticles with live bacteria so chemical and biological pathways reinforce each other. That modular approach echoes emerging engineering across <a href="https://www.curiosityfields.com/article/bismuth-sulfide-solar-charge-recombination">next-gen solar films</a>, <a href="https://www.curiosityfields.com/article/light-controlled-gene-editing-crispr-spatial-precision">light-controlled gene editing</a>, <a href="https://www.curiosityfields.com/article/long-duration-energy-storage-grid-resilience-illinois">long-duration grid storage</a>, and <a href="https://www.curiosityfields.com/article/networked-metamaterials-absorb-impacts">networked metamaterials</a>.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>Why are PFAS called forever chemicals?</h3>
+<p>PFAS rely on carbon-fluorine bonds, among the strongest in organic chemistry. Fluorine atoms form a protective shield around carbon chains, making them extraordinarily resistant to heat, water, bacteria, and standard water treatment.</p>
+
+<h3>How much PFAS did the hydrogen palladium membrane destroy?</h3>
+<p>During a 58-day continuous experiment with six regulatory PFAS compounds, the system removed more than 90 percent of every compound and stripped roughly 83 percent of the original bound fluorine.</p>
+
+<h3>How does this differ from activated carbon or reverse osmosis?</h3>
+<p>Activated carbon and reverse osmosis capture PFAS without breaking their bonds, leaving behind contaminated filters or toxic brines. The palladium membrane chemically dismantles the pollutant molecules into smaller fragments.</p>
+
+<h3>What is the main obstacle to deploying palladium membranes widely?</h3>
+<p>Cost is the biggest barrier. Palladium sells for around $50,000 per kilogram, so researchers are working to reduce metal loadings and use the system on concentrated waste streams rather than raw municipal supplies.</p>
+
+<h3>Could the membrane work alongside existing water filters?</h3>
+<p>Yes. Conventional filtration could concentrate PFAS from huge volumes of water first, allowing smaller palladium membrane reactors to destroy the concentrated byproduct without leaving hazardous waste behind.</p>`
+  },
+  {
     id: "mit-diamond-quantum-sensor-navigation-without-gps",
     slug: "mit-diamond-quantum-sensor-navigation-without-gps",
     title: "MIT Diamond Quantum Sensor Navigates Without GPS Using Earth Magnetism",
