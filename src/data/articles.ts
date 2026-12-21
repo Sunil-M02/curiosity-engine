@@ -117,6 +117,182 @@ export const authors: Author[] = [
 
 export const articles: Article[] = [
   {
+    id: "three-sleep-habits-linked-brain-aging-white-matter",
+    slug: "three-sleep-habits-linked-brain-aging-white-matter",
+    title: "Three Common Sleep Habits Linked to Brain Aging Lesions in 23,000 Adults",
+    metaTitle: "Three Common Sleep Habits Linked to Brain Aging Lesions in 23,000 Adults | CuriosityFields",
+    excerpt: "Tracking 23,000 adults over nine years, researchers linked short sleep, frequent daytime napping, and difficulty sleeping to greater white matter brain lesions.",
+    metaDescription: "University of Arizona Alzheimer's & Dementia study links short sleep, frequent napping, and sleep difficulty to white matter brain aging lesions.",
+    category: "psychology-mind",
+    author: authors[1],
+    coverImage: "/images/articles/three-sleep-habits-linked-brain-aging-white-matter.jpg",
+    publishedAt: "2026-12-21",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["Sleep Science","Brain Aging","White Matter Lesions","Dementia Risk","University of Arizona"],
+    content: `<p class="lead">Sleeping fewer than seven hours a night, napping frequently during the day, and struggling to sleep are each linked to greater volumes of age-related white matter brain lesions nine years later, according to a study of more than 23,000 middle-aged and older adults published in Alzheimer's &amp; Dementia (DOI: 10.1002/alz.71457) and reported by <a href="http://www.sciencedaily.com/releases/2026/12/261220024145.htm" target="_blank" rel="noopener noreferrer">ScienceDaily on December 20, 2026</a>. Led by Madeline Ally and Gene E. Alexander at the University of Arizona alongside David A. Raichlen at the University of Southern California, the study found that snoring and unintentional daytime dozing dropped out once vascular risk factors were controlled.</p>
+
+<p>White matter hyperintensities appear as bright spots on brain MRI scans and signal microscopic tissue damage linked to elevated risk of cognitive decline and dementia. Exploring how daily sleep patterns shape long-term brain health complements research on <a href="https://www.curiosityfields.com/article/consistent-daytime-light-deeper-restorative-sleep">daytime light sleep</a>, <a href="https://www.curiosityfields.com/article/waking-brain-ripples-tag-daytime-experiences-memory-storage">memory replay ripples</a>, and <a href="https://www.curiosityfields.com/article/amygdala-metabolic-stress-lewy-bodies-parkinson-mood">mood and aging</a>.</p>
+
+<h2>Five Sleep Habits Tested Against MRI Brain Scans Nine Years Later</h2>
+
+<p>Rather than collapsing sleep into a single generic score, Ally and colleagues tracked five distinct behaviors reported by more than 23,000 adults between 2006 and 2010: sleep duration, frequency of daytime napping, difficulty sleeping, unintentional daytime dozing, and snoring. Roughly nine years later, participants underwent brain MRI scans measuring total white matter lesion volume.</p>
+
+<p>Before statistical adjustment, all five behaviors appeared tied to heavier lesion burdens. Once the team accounted for blood pressure, smoking, and physical inactivity, only three independent links remained: sleeping outside the recommended seven-to-nine-hour window (driven by sleeping under seven hours), frequent daytime napping, and greater difficulty sleeping.</p>
+
+<figure>
+  <img src="/images/articles/three-sleep-habits-linked-brain-aging-white-matter-inline-1.jpg" alt="Scientifically accurate neuroimaging documentary photograph showing a calm researcher reviewing longitudinal brain MRI scans highlighting white matter hyperintensity regions on a bright clinical workstation under soft neutral daylight" />
+  <figcaption>Longitudinal MRI review concept modeled on the University of Arizona and USC study: tracking white matter hyperintensity volumes roughly nine years after baseline sleep surveys reveals links to three modifiable behaviors.</figcaption>
+</figure>
+
+<h2>Why Frequent Daytime Napping Raised New Questions</h2>
+
+<p>The link between regular daytime napping and higher lesion volume stood out because earlier short-term studies show brief naps can boost alertness. Senior author Gene Alexander cautioned that the baseline survey did not capture nap duration or time of day, leaving open whether short restorative naps carry different long-term brain patterns than long, frequent daytime sleep.</p>
+
+<p>Crucially, the observational design cannot prove direct causation. Still, because all three behaviors are potentially modifiable, improving sleep continuity and protecting seven to nine hours of nightly rest remain practical targets for healthy brain aging research.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Reported Sleep Behavior (2006 to 2010)</th>
+      <th>Initial MRI Link</th>
+      <th>After Adjusting for Blood Pressure, Smoking &amp; Exercise</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Short Sleep (&lt;7 Hours/Night)</td>
+      <td>Higher white matter lesion volume</td>
+      <td>Remained significantly linked</td>
+    </tr>
+    <tr>
+      <td>Frequent Daytime Napping</td>
+      <td>Higher white matter lesion volume</td>
+      <td>Remained significantly linked (duration not recorded)</td>
+    </tr>
+    <tr>
+      <td>Difficulty Sleeping</td>
+      <td>Higher white matter lesion volume</td>
+      <td>Remained significantly linked</td>
+    </tr>
+    <tr>
+      <td>Snoring</td>
+      <td>Higher white matter lesion volume</td>
+      <td>No longer independently significant</td>
+    </tr>
+    <tr>
+      <td>Unintentional Daytime Dozing</td>
+      <td>Higher white matter lesion volume</td>
+      <td>No longer independently significant</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Protecting Cognitive Resilience Across Midlife</h2>
+
+<p>Treating sleep habits as multidimensional behaviors helps researchers separate vascular confounders from genuine neurological wear, echoing broader studies of <a href="https://www.curiosityfields.com/article/basal-ganglia-damage-strategic-thinking-brain-study">strategic decision circuits</a>, <a href="https://www.curiosityfields.com/article/weakened-beta-band-brain-signals-link-schizophrenia-symptoms">brain wave rhythms</a>, <a href="https://www.curiosityfields.com/article/brain-strategy-switching-deficits-kids-math-struggles">cognitive flexibility</a>, and <a href="https://www.curiosityfields.com/article/multitasking-men-ignore-conversation-study">attention under load</a>.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>Which three sleep habits remained linked to brain aging lesions?</h3>
+<p>After accounting for high blood pressure, smoking, and physical inactivity, sleeping fewer than seven hours, frequent daytime napping, and difficulty sleeping remained linked to greater white matter lesion volumes.</p>
+
+<h3>What are white matter hyperintensities on a brain MRI?</h3>
+<p>They are tiny areas of age-related tissue damage visible on MRI scans. Higher lesion volumes are associated with slower brain processing and an elevated risk of dementia, including Alzheimer's disease.</p>
+
+<h3>Did snoring remain linked to white matter lesions after adjustments?</h3>
+<p>No. Both snoring and unintentional daytime dozing appeared linked initially, but neither association remained significant once researchers controlled for vascular and lifestyle risk factors.</p>
+
+<h3>Does this mean every daytime nap harms your brain?</h3>
+<p>No. The study did not record how long or when naps occurred, so researchers note more work is needed to distinguish brief restorative naps from longer, frequent daytime napping.</p>
+
+<h3>Did the study show that long sleep above nine hours caused lesions?</h3>
+<p>No. Greater white matter lesion volumes were observed among adults reporting fewer than seven hours of sleep, with no clear extra burden detected among long sleepers in this sample.</p>`
+  },
+  {
+    id: "ai-predicts-mortality-risk-single-facial-photo",
+    slug: "ai-predicts-mortality-risk-single-facial-photo",
+    title: "AI Spots Hidden Mortality Risk From a Single Facial Photo Better Than ER",
+    metaTitle: "AI Spots Hidden Mortality Risk From a Single Facial Photo Better Than ER | CuriosityFields",
+    excerpt: "Trained on 27,660 Herlev Hospital arrival photos, a University of Copenhagen AI predicts mortality risk 34% better than Early Warning Scores.",
+    metaDescription: "University of Copenhagen Nature Communications study finds AI predicts early mortality risk from one facial photo 34% better than standard ER scores.",
+    category: "artificial-intelligence",
+    author: authors[0],
+    coverImage: "/images/articles/ai-predicts-mortality-risk-single-facial-photo.jpg",
+    publishedAt: "2026-12-21",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["Medical AI","Emergency Triage","Biological Aging","University of Copenhagen","Nature Communications"],
+    content: `<p class="lead">An artificial intelligence model trained on 27,660 routine emergency department photographs can estimate a patient's risk of early death from a single facial image, outperforming standard hospital Early Warning Scores by 34 percent, according to research published in Nature Communications (DOI: 10.1038/s41467-026-79581-8) and reported by <a href="https://www.sciencedaily.com/releases/2026/12/261217201312.htm" target="_blank" rel="noopener noreferrer">ScienceDaily on December 19, 2026</a>. Led by the University of Copenhagen's Indra Heckenbach and Morten Scheibye-Knudsen using records from Herlev Hospital and Danish national health registries, the model identified a subgroup of seemingly low-risk patients facing more than 13 times higher mortality risk.</p>
+
+<p>Experienced clinicians often rely on clinical gestalt, a rapid visual judgment of how sick a patient looks upon arrival. Quantifying those subtle physical cues digitally extends a broader shift in medical AI alongside <a href="https://www.curiosityfields.com/article/ai-ekg-biomarker-sudden-cardiac-death">AI EKG biomarkers</a>, <a href="https://www.curiosityfields.com/article/contactless-ai-sleep-sensor-antidepressant-adherence">sleep sensor monitoring</a>, and <a href="https://www.curiosityfields.com/article/ai-model-safety-reports-disclosure-gap-explained">AI safety reports</a>.</p>
+
+<h2>Beating the Emergency Room Early Warning Score by 34 Percent</h2>
+
+<p>Emergency departments routinely take patient photos to prevent identification mix-ups. The Copenhagen team linked 27,660 of those admission photographs to Danish national death registries, tracking 14,127 deaths over follow-up. They tested whether a single snapshot taken at arrival could predict mortality within one day, one week, or one month.</p>
+
+<p>Standard ER triage relies on the Early Warning Score (EWS), a 1-to-7 numerical scale combining breathing rate, heart rate, blood oxygen saturation, blood pressure, and level of consciousness. The facial AI model improved classification of early-death risk by 34 percent compared with EWS alone, and held up on an independent validation dataset of public Wikipedia celebrity photos with known image and death dates.</p>
+
+<figure>
+  <img src="/images/articles/ai-predicts-mortality-risk-single-facial-photo-inline-1.jpg" alt="Realistic clinical documentary illustration of a calm hospital triage station monitor showing an anonymized facial heat-map focus around the eyes, nose, mouth, and skin complexion beside vital-sign charts under natural neutral daylight" />
+  <figcaption>Conceptual clinical triage view modeled on the University of Copenhagen study: the AI model weights subtle patterns across the central face, including eyes, nose, mouth, and complexion, rather than any single isolated feature.</figcaption>
+</figure>
+
+<h2>Which Facial Regions Carry Signals of Biological Aging?</h2>
+
+<p>Analysis of the neural network's attention showed it focused heavily on the central region of the face, particularly around the eyes, nose, and mouth, alongside skin tone and complexion. Those combined cues tracked chronic burdens linked to heart disease, chronic obstructive pulmonary disease (COPD), diabetes, chronic kidney disease, and overall physical frailty.</p>
+
+<p>Importantly, the researchers stress the model is not yet cleared for live clinical decisions. In future hospitals, telemedicine appointments, or after-hours clinics, a rapid smartphone image could serve strictly as an extra triage cue prompting closer human follow-up rather than replacing doctors' judgment.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Triage Assessment Method</th>
+      <th>Data Required</th>
+      <th>Validation Cohort</th>
+      <th>Key Mortality Finding</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Early Warning Score (EWS)</td>
+      <td>Breathing, heart rate, SpO2, BP, consciousness</td>
+      <td>Standard ER triage protocol</td>
+      <td>1-to-7 clinical baseline score</td>
+    </tr>
+    <tr>
+      <td>Copenhagen Facial AI Model</td>
+      <td>Single routine arrival photograph</td>
+      <td>27,660 Herlev ER photos (14,127 deaths) + Wikipedia set</td>
+      <td>+34% early-death classification; flags 13x risk inside low-risk group</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Implications Beyond Triage: Measuring Biological Age</h2>
+
+<p>Researchers studying aging need noninvasive markers that reflect functional health rather than calendar years alone. Extracting multi-disease frailty signals from a seconds-long photograph aligns with growing computational infrastructure across <a href="https://www.curiosityfields.com/article/ai-models-hardware-software-co-design-at-the-edge">edge AI hardware</a>, <a href="https://www.curiosityfields.com/article/fractal-basins-limit-ai-predictability-reproducibility">AI predictability limits</a>, <a href="https://www.curiosityfields.com/article/satellites-detect-nox-pollution-ai-data-centers">AI energy tracking</a>, and <a href="https://www.curiosityfields.com/article/ai-screens-peptides-natural-appetite-suppressing-molecule-brp">AI medical screening</a>.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>How accurate was the facial AI compared with hospital Early Warning Scores?</h3>
+<p>In University of Copenhagen testing tracked against Danish health registries, the facial-photo AI improved classification of patients at risk of early death by 34 percent over standard Early Warning Scores.</p>
+
+<h3>How many photographs were used to train the Copenhagen model?</h3>
+<p>The researchers trained the model on 27,660 routinely collected admission photographs from Herlev Hospital's emergency department, linked to follow-up data covering 14,127 patient deaths.</p>
+
+<h3>Which parts of the face did the AI focus on most?</h3>
+<p>The model drew heavily from the central region of the face, including the eyes, nose, and mouth, as well as subtle patterns in skin tone and overall complexion linked to disease burden.</p>
+
+<h3>Is this facial mortality AI ready for hospitals to use today?</h3>
+<p>No. The authors emphasize that prospective clinical trials are required before real-world use, and note that any future tool would supplement rather than replace clinicians' judgment.</p>
+
+<h3>How did the team test whether the model generalized outside Herlev Hospital?</h3>
+<p>They validated the algorithm on an independent set of Wikipedia celebrity photographs containing both the date each photo was taken and the individual's date of death, where it still predicted mortality risk.</p>`
+  },
+  {
     id: "nasa-roman-telescope-captures-300-million-stars-panorama",
     slug: "nasa-roman-telescope-captures-300-million-stars-panorama",
     title: "NASA Roman Telescope Captures 300 Million Stars in a Single Sky Panorama",
