@@ -117,6 +117,176 @@ export const authors: Author[] = [
 
 export const articles: Article[] = [
   {
+    id: "glowing-mechanoluminescent-fibers-soft-robot-skin",
+    slug: "glowing-mechanoluminescent-fibers-soft-robot-skin",
+    title: "Stretchy Glowing Fibers Let Soft Robots Track Every Move Without Batteries",
+    metaTitle: "Stretchy Glowing Fibers Let Soft Robots Track Every Move Without Batteries | CuriosityFields",
+    excerpt: "DGIST engineers wove zinc-sulfide silicone tubes into soft-robot meshes that glow green upon bending, stretching 200% over 1,000 cycles with zero batteries.",
+    metaDescription: "Small Structures cover study showcases battery-free mechanoluminescent tubular fibers that stretch 200% and let soft robots visually display motion.",
+    category: "future-innovation",
+    author: authors[1],
+    coverImage: "/images/articles/glowing-mechanoluminescent-fibers-soft-robot-skin.jpg",
+    publishedAt: "2026-12-23",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["Soft Robotics","Mechanoluminescence","Smart Materials","DGIST","Wearable Sensors"],
+    content: `<p class="lead">Soft robots can now glow green wherever they bend or stretch, visually reporting their own movement without batteries, onboard chips, or rigid wires, according to research featured on the cover of Small Structures (DOI: 10.1002/sstr.70607) and reported by <a href="https://www.sciencedaily.com/releases/2026/12/261211205618.htm" target="_blank" rel="noopener noreferrer">ScienceDaily on December 15, 2026</a>. Developed by Minseok Lee, Seongkyu Song, and Professor Soon Moon Jeong at DGIST (Daegu Gyeongbuk Institute of Science and Technology), the flexible tubular fibers stretch beyond twice their original length while converting mechanical motion directly into visible light.</p>
+
+<p>Unlike rigid metal industrial arms, soft robots made from silicone and rubber mimic human muscles or octopus tentacles, making them promising candidates for delicate surgical tools and tight disaster-rescue gaps. Adding battery-free optical self-sensing complements bio-inspired engineering across <a href="https://www.curiosityfields.com/article/paper-thin-biohybrid-robots-swim-light-driven-muscle-cells">biohybrid swimming robots</a>, <a href="https://www.curiosityfields.com/article/networked-metamaterials-absorb-impacts">networked metamaterials</a>, and <a href="https://www.curiosityfields.com/article/flexible-polymer-links-nanoparticle-crystal-superlattices">polymer crystal links</a>.</p>
+
+<h2>Why Rigid Sensors Undermine Soft Robotics</h2>
+
+<p>Tracking how a soft body twists, compresses, or grips usually requires gluing rigid electronic strain gauges and running bundles of electrical wires across flexible joints. Those stiff attachments restrict natural motion, add weight, introduce wiring failures, and drain battery power continuously during operation.</p>
+
+<p>To eliminate wired sensing altogether, Jeong's group turned to mechanoluminescence, a physical effect in which certain materials emit light directly when pushed, bent, or stretched. Packing zinc sulfide light-emitting particles mixed with a flexible polymer inside thin elastic silicone tubes produced durable, self-visualizing fibers.</p>
+
+<figure>
+  <img src="/images/articles/glowing-mechanoluminescent-fibers-soft-robot-skin-inline-1.jpg" alt="Editorial documentary macro photograph of thin translucent elastic silicone tubular fibers woven in a delicate flexible mesh grid resting on a clean neutral laboratory surface with soft natural green mechanoluminescence appearing only along a stretched bent fold" />
+  <figcaption>Tubular mechanoluminescent fiber mesh modeled on the DGIST Small Structures cover study: elastic silicone tubes packed with zinc sulfide particles emit green light directly where bending or stretching occurs.</figcaption>
+</figure>
+
+<h2>200% Stretch and Over 1,000 Durability Cycles</h2>
+
+<p>In laboratory mechanical tests, the tubular fibers stretched to more than twice their original length (200 percent strain) without rupturing. After more than 1,000 repeated cycles of stretching and relaxation, the fibers retained their original light-emitting brightness.</p>
+
+<p>When woven into a mesh skin draped over a soft robotic actuator, every flexing section immediately lit up green, acting as a battery-free optical sensor that cameras or human operators can read at a glance.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Soft-Robot Sensing Approach</th>
+      <th>Power Requirement</th>
+      <th>Mechanical Flexibility</th>
+      <th>Primary Output Signal</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Wired Electronic Strain Gauges</td>
+      <td>Continuous battery or tether</td>
+      <td>Rigid components restrict bending</td>
+      <td>Analog/digital electrical readout</td>
+    </tr>
+    <tr>
+      <td>DGIST Mechanoluminescent Fibers</td>
+      <td>None (motion-driven light)</td>
+      <td>&gt;200% stretch; elastic silicone mesh</td>
+      <td>Immediate green visible light along bend</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>From Rescue Robots to Wearable Artificial Skin</h2>
+
+<p>Funded by South Korea's Ministry of Science and ICT and the National Research Foundation of Korea, the team now plans to boost fiber brightness and long-term durability further. Beyond rescue and surgical robotics, passive glowing meshes point toward responsive wearable fabrics, prosthetics, and human-robot interfaces that communicate physical strain visually alongside clean-energy and sensing breakthroughs in <a href="https://www.curiosityfields.com/article/hydrogen-palladium-membranes-destroy-pfas-forever-chemicals">PFAS catalytic membranes</a>, <a href="https://www.curiosityfields.com/article/vitamin-b12-catalyst-zinc-air-battery">vitamin B12 batteries</a>, <a href="https://www.curiosityfields.com/article/bismuth-sulfide-solar-charge-recombination">next-gen solar films</a>, and <a href="https://www.curiosityfields.com/article/light-controlled-gene-editing-crispr-spatial-precision">light-controlled gene editing</a>.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>How do DGIST's soft-robot fibers glow without batteries?</h3>
+<p>The fibers rely on mechanoluminescence, a physical property where mechanical stretching, bending, or pressure stimulates embedded zinc sulfide particles to emit visible green light directly with no external power source.</p>
+
+<h3>What materials are inside the flexible glowing tubes?</h3>
+<p>Researchers blended light-emitting zinc sulfide particles with a flexible polymer and sealed the mixture inside thin, elastic silicone tubing designed to deform smoothly alongside soft robotic bodies.</p>
+
+<h3>How durable were the fibers during laboratory stretching tests?</h3>
+<p>In testing, the tubular fibers stretched to more than 200 percent of their original length and kept their original light-emitting performance after more than 1,000 stretch-and-relaxation cycles.</p>
+
+<h3>Why is battery-free optical sensing useful for soft robots?</h3>
+<p>Conventional sensors require rigid electronic parts, wires, and batteries that stiffen flexible robots and can break under bending. Glowing fibers let operators visually map deformation without restricting movement.</p>
+
+<h3>Where could mechanoluminescent fibers be used outside robotics?</h3>
+<p>The research team plans to enhance brightness and durability for applications including wearable motion-monitoring fabrics, artificial skin, human-robot interaction surfaces, and delicate medical or disaster-rescue devices.</p>`
+  },
+  {
+    id: "kyoto-silicon-carbide-transistor-600c-heat",
+    slug: "kyoto-silicon-carbide-transistor-600c-heat",
+    title: "Kyoto Silicon Carbide Transistor Keeps Working at a Blistering 1,112°F",
+    metaTitle: "Kyoto Silicon Carbide Transistor Keeps Working at a Blistering 1,112°F | CuriosityFields",
+    excerpt: "Kyoto University's ion-implanted bottom-gate silicon carbide JFET switches reliably at 600°C (1,112°F) with leakage near the material's theoretical minimum.",
+    metaDescription: "APL Electronic Devices study demonstrates a bottom-gate silicon carbide JFET transistor operating up to 600°C (1,112°F) using mature ion-implantation tools.",
+    category: "technology",
+    author: authors[0],
+    coverImage: "/images/articles/kyoto-silicon-carbide-transistor-600c-heat.jpg",
+    publishedAt: "2026-12-23",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["Silicon Carbide","Transistors","High-Temperature Electronics","Kyoto University","Semiconductors"],
+    content: `<p class="lead">Engineers at Kyoto University have built a silicon carbide transistor that continues switching reliably at 600°C (1,112°F), solving two stubborn design flaws that held back extreme-temperature electronics for more than two decades, according to research published in APL Electronic Devices (DOI: 10.1063/5.0346734) and reported by <a href="https://www.sciencedaily.com/releases/2026/12/261211205705.htm" target="_blank" rel="noopener noreferrer">ScienceDaily on December 15, 2026</a>. Led by Mitsuaki Kaneko, Shunya Shibata, and Tsunenobu Kimoto, the team replaced conventional top-gate layouts with an ion-implanted bottom-gate junction field-effect transistor (JFET) architecture that drove leakage current down toward silicon carbide's theoretical minimum.</p>
+
+<p>Conventional silicon microchips break down well before temperatures reach industrial furnaces, jet engine cores, or deep geothermal wells. Rethinking semiconductor geometry rather than forcing silicon habits onto wide-bandgap crystals complements advances in <a href="https://www.curiosityfields.com/article/ultrawide-bandgap-semiconductor-7-ev-aluminum-gallium-oxide">ultrawide bandgap chips</a>, <a href="https://www.curiosityfields.com/article/wafer-scale-2d-semiconductors-moving-beyond-laboratory-samples">wafer-scale 2D semiconductors</a>, and <a href="https://www.curiosityfields.com/article/niobium-phosphide-nanowires-beat-copper-chip-wiring">topological chip wiring</a>.</p>
+
+<h2>Why Top-Gate Silicon Carbide Designs Leaked Current at High Heat</h2>
+
+<p>For over 20 years, silicon carbide (SiC) has looked ideal on paper for harsh thermal environments because its wide atomic bandgap tolerates intense heat without turning into an uncontrolled conductor. Yet earlier experimental complementary JFETs built with traditional top-gate electrodes on semi-insulating SiC substrates struggled with two practical failures: inconsistent threshold-voltage control and excessive electrical leakage at high operating temperatures.</p>
+
+<p>As Kaneko explained, researchers kept applying silicon-era transistor layouts to a fundamentally different crystal. Instead of inventing exotic fabrication steps, the Kyoto group relied on established industrial ion-implantation methods while flipping the architecture upside down.</p>
+
+<figure>
+  <img src="/images/articles/kyoto-silicon-carbide-transistor-600c-heat-inline-1.jpg" alt="Clean scientific engineering schematic illustration on a crisp white-and-slate background comparing a conventional top-gate silicon carbide transistor on a semi-insulating substrate with a bottom-gate JFET featuring well-based electrical isolation to minimize high-temperature leakage" />
+  <figcaption>Conceptual cross-section comparison modeled on Kyoto University's APL Electronic Devices paper: shifting from a top-gate semi-insulating substrate to a bottom-gate design with well-based isolation stabilizes switching up to 600°C (1,112°F).</figcaption>
+</figure>
+
+<h2>Bottom-Gate Control and Well-Based Isolation Worked on the First Try</h2>
+
+<p>The redesigned SiC JFET uses a bottom-gate structure that gives engineers tighter control over threshold voltage, the exact electrical trigger separating on and off states. Simultaneously, replacing the semi-insulating substrate with well-based electrical isolation shut down unwanted leakage pathways that typically bleed current as temperatures climb.</p>
+
+<p>In laboratory testing, the prototype operated successfully on the team's first attempt across room temperature up to 600°C (1,112°F), achieving leakage currents close to the fundamental theoretical limit predicted by silicon carbide physics. Because it builds directly on mature SiC power-device manufacturing tools, the layout offers a realistic path toward high-temperature integrated circuits.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Transistor Design</th>
+      <th>Gate &amp; Isolation Layout</th>
+      <th>High-Temperature Behavior</th>
+      <th>Manufacturing Readiness</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Conventional Silicon Chip</td>
+      <td>MOSFET on silicon substrate</td>
+      <td>Fails far below industrial furnace temperatures</td>
+      <td>Mature global standard for ambient electronics</td>
+    </tr>
+    <tr>
+      <td>Prior Top-Gate SiC JFET</td>
+      <td>Top gate on semi-insulating SiC</td>
+      <td>Poor threshold control and excess heat leakage</td>
+      <td>Limited to early experimental lab samples</td>
+    </tr>
+    <tr>
+      <td>Kyoto Bottom-Gate SiC JFET</td>
+      <td>Bottom gate with well-based isolation</td>
+      <td>Stable up to 600°C (1,112°F); near-minimum leakage</td>
+      <td>Uses established SiC ion-implantation tools</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>What Remains Before Jet-Engine and Space Chips Arrive</h2>
+
+<p>Single-transistor success does not equal a finished processor. Next, the Kyoto University group plans to connect individual bottom-gate JFETs into complex logic circuits, scale fabrication up to full wafers, and engineer external chip packaging capable of surviving relentless heat, vibration, and corrosion alongside hardware advances in <a href="https://www.curiosityfields.com/article/mit-diamond-quantum-sensor-navigation-without-gps">GPS-free quantum sensors</a>, <a href="https://www.curiosityfields.com/article/harvard-lithium-niobate-uv-light-chip">integrated UV photonics</a>, <a href="https://www.curiosityfields.com/article/photonic-chip-converts-single-laser-three-colors">multi-color photonic chips</a>, and <a href="https://www.curiosityfields.com/article/ai-models-hardware-software-co-design-at-the-edge">edge AI hardware</a>.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>How hot can Kyoto University's silicon carbide transistor run?</h3>
+<p>Laboratory experiments demonstrated reliable switching from room temperature all the way up to 600°C (1,112°F), well beyond the thermal ceiling of standard silicon electronics.</p>
+
+<h3>What is a bottom-gate JFET architecture?</h3>
+<p>Unlike traditional top-gate transistors where the control electrode sits above the channel, Kyoto's junction field-effect transistor positions the gate beneath it, improving control over the switching threshold voltage.</p>
+
+<h3>How did engineers cut electrical leakage at extreme temperatures?</h3>
+<p>The team replaced semi-insulating silicon carbide substrates with well-based electrical isolation, driving high-temperature leakage current close to the theoretical minimum predicted by silicon carbide physics.</p>
+
+<h3>Does this chip require brand-new factory equipment to manufacture?</h3>
+<p>No. The researchers deliberately built the bottom-gate transistor using established industrial ion-implantation techniques already common in silicon carbide power-device production.</p>
+
+<h3>Is the 600°C transistor ready for commercial jet engines today?</h3>
+<p>Not yet. Engineers still need to link individual transistors into complex integrated circuits, expand manufacturing to full wafers, and develop heat-resistant packaging for the complete device.</p>`
+  },
+  {
     id: "lead-ink-x-rays-read-herculaneum-roman-scrolls",
     slug: "lead-ink-x-rays-read-herculaneum-roman-scrolls",
     title: "Traces of Lead Ink Help X-Rays Read Carbonized Roman Herculaneum Scrolls",
