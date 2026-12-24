@@ -117,6 +117,182 @@ export const authors: Author[] = [
 
 export const articles: Article[] = [
   {
+    id: "agentic-ai-speech-screening-early-dementia-alzheimers",
+    slug: "agentic-ai-speech-screening-early-dementia-alzheimers",
+    title: "Agentic AI Screens Everyday Speech to Spot Early Dementia in Under a Minute",
+    metaTitle: "Agentic AI Screens Everyday Speech to Spot Early Dementia in Under a Minute | CuriosityFields",
+    excerpt: "Penn State and University of Louisville researchers pair character-level speech biomarkers with adaptive agentic AI to flag early dementia in under a minute.",
+    metaDescription: "Penn State agentic AI speech-screening framework analyzes subtle linguistic transitions to flag early Alzheimer's and dementia in under 60 seconds.",
+    category: "artificial-intelligence",
+    author: authors[1],
+    coverImage: "/images/articles/agentic-ai-speech-screening-early-dementia-alzheimers.jpg",
+    publishedAt: "2026-12-24",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["Agentic AI","Alzheimer's Screening","Speech Biomarkers","Dementia","Medical AI"],
+    content: `<p class="lead">An adaptive "agentic" AI screening framework can analyze subtle transitions in everyday speech to flag early signs of Alzheimer's disease and dementia in under a minute, potentially years before conventional paper exams, according to Penn State and University of Louisville research reported by <a href="https://www.sciencedaily.com/releases/2026/12/261215225746.htm" target="_blank" rel="noopener noreferrer">ScienceDaily on December 18, 2026</a>. Published across Frontiers in Aging Neuroscience (DOI: 10.3389/fnagi.2025.1681124) and the Journal of Alzheimer's Disease Reports (DOI: 10.1177/25424823251407989), the system pairs character-level linguistic biomarkers with AI agents that adjust screening prompts to each individual patient.</p>
+
+<p>More than 7 million Americans aged 65 and older live with Alzheimer's disease, yet the United States has roughly one geriatrician for every 10,000 geriatric patients. Scaling objective cognitive screening complements medical AI breakthroughs across <a href="https://www.curiosityfields.com/article/ai-predicts-mortality-risk-single-facial-photo">facial mortality AI</a>, <a href="https://www.curiosityfields.com/article/ai-ekg-biomarker-sudden-cardiac-death">AI EKG biomarkers</a>, and <a href="https://www.curiosityfields.com/article/contactless-ai-sleep-sensor-antidepressant-adherence">sleep sensor monitoring</a>.</p>
+
+<h2>Why Conventional Paper Screening Misses Subtle Cognitive Shifts</h2>
+
+<p>Standard paper-based dementia screenings require 10 to 15 minutes of staff time, vary depending on who administers them, and often overlook subtle early changes. Senior care and assisted living facilities also face high staff turnover, making consistent large-scale monitoring difficult.</p>
+
+<p>Speaking requires coordinating memory, attention, language, executive function, and motor planning all at once. Because neurodegenerative conditions subtly disrupt those systems early, Penn State chair Hui Yang and doctoral candidate Kevin Mekulu analyze natural speech transcripts for word-selection shifts, repetition frequency, fluency, and language organization using symbolic recurrence methods.</p>
+
+<figure>
+  <img src="/images/articles/agentic-ai-speech-screening-early-dementia-alzheimers-inline-1.jpg" alt="Editorial documentary illustration on a clean off-white clinical tablet screen showing abstract grayscale speech waveform bars transitioning into neat geometric linguistic-pattern node lines beside a small tabletop condenser microphone under soft natural daylight, zero text overlays" />
+  <figcaption>Conceptual speech-biomarker workflow modeled on the Penn State framework: subtle linguistic transitions and fluency cues in short natural conversations can be quantified objectively in under a minute.</figcaption>
+</figure>
+
+<h2>From Static Scoring Models to Adaptive Agentic AI</h2>
+
+<p>Unlike static medical algorithms that return a single rigid score from fixed inputs, Mekulu and Yang's agentic AI roadmap designs systems that guide a short interactive screening, adapt follow-up prompts based on a person's responses, and integrate additional context such as eye movement, physical motion, or task engagement over time.</p>
+
+<p>Both researchers emphasize that the technology is intended to cut administrative burden and alert clinicians to subtle patterns, shifting cognitive care from reactive to preventive rather than replacing doctors.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Screening Approach</th>
+      <th>Typical Time Needed</th>
+      <th>Adaptability</th>
+      <th>Primary Signals Analyzed</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Paper-Based Clinical Screen</td>
+      <td>10 to 15 minutes of staff time</td>
+      <td>Fixed script; administrator variability</td>
+      <td>Manual test answers and observations</td>
+    </tr>
+    <tr>
+      <td>Static Speech ML Model</td>
+      <td>Short fixed recording</td>
+      <td>One-size-fits-all static scoring</td>
+      <td>Fixed acoustic or transcript features</td>
+    </tr>
+    <tr>
+      <td>Penn State Agentic AI Framework</td>
+      <td>Under 1 minute</td>
+      <td>Adapts prompts and tracks longitudinal change</td>
+      <td>Character-level linguistic transitions + context</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Real-World Validation in Assisted Living and Memory Care</h2>
+
+<p>Supported by the U.S. National Science Foundation alongside co-author Faisal Aqlan at the University of Louisville, the team is now partnering with Penn State communication-sciences researcher Nicole Etter and neuropsychologist Tim Brearly to test fairness and reliability across diverse populations and real-world senior care settings. Deploying interpretable clinical tools responsibly mirrors wider AI governance work across <a href="https://www.curiosityfields.com/article/ai-model-safety-reports-disclosure-gap-explained">AI safety reports</a>, <a href="https://www.curiosityfields.com/article/ai-models-hardware-software-co-design-at-the-edge">edge AI hardware</a>, <a href="https://www.curiosityfields.com/article/fractal-basins-limit-ai-predictability-reproducibility">AI predictability limits</a>, and <a href="https://www.curiosityfields.com/article/ai-screens-peptides-natural-appetite-suppressing-molecule-brp">AI medical screening</a>.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>How fast can Penn State's AI speech framework screen for cognitive decline?</h3>
+<p>Researchers report that the interpretable speech-based biomarker framework can capture subtle linguistic changes linked to early cognitive decline in under one minute.</p>
+
+<h3>What makes agentic AI different from ordinary medical AI models?</h3>
+<p>Static models produce a single output from fixed input data, whereas agentic AI actively guides a screening conversation, adapts prompts to individual answers, and integrates multiple signals over time.</p>
+
+<h3>Which speech clues does the system examine?</h3>
+<p>Using symbolic recurrence on transcripts, the framework analyzes subtle transitions in word choice, repetition frequency, speaking fluency, and how people organize language during natural speech.</p>
+
+<h3>Does this AI tool replace neurologists or geriatricians?</h3>
+<p>No. The authors stress that agentic screening systems are built to reduce administrative load, surface objective patterns earlier, and support clinicians rather than replace human medical judgment.</p>
+
+<h3>Where are researchers testing the framework next?</h3>
+<p>The Penn State team is collaborating with speech-science specialists and neuropsychologists to evaluate fairness, reliability, and practical integration inside real-world assisted living and memory care facilities.</p>`
+  },
+  {
+    id: "jwst-confirms-oldest-little-red-dot-cw-lrd-z10",
+    slug: "jwst-confirms-oldest-little-red-dot-cw-lrd-z10",
+    title: "James Webb Confirms the Oldest Little Red Dot Just 450 Million Years In",
+    metaTitle: "James Webb Confirms the Oldest Little Red Dot Just 450 Million Years In | CuriosityFields",
+    excerpt: "Webb spectroscopy confirms CW-LRD-z10 at redshift z = 10.36, pushing Little Red Dots back to 400 to 500 million years after the Big Bang.",
+    metaDescription: "Kavli IPMU Astrophysical Journal Letters study confirms CW-LRD-z10 as the oldest known Little Red Dot at 400 to 500 million years post-Big Bang.",
+    category: "astronomy",
+    author: authors[0],
+    coverImage: "/images/articles/jwst-confirms-oldest-little-red-dot-cw-lrd-z10.jpg",
+    publishedAt: "2026-12-24",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["James Webb Space Telescope","Little Red Dots","Supermassive Black Holes","Early Universe","Cosmology"],
+    content: `<p class="lead">Astronomers using the James Webb Space Telescope have spectroscopically confirmed the most distant "Little Red Dot" ever discovered, an ultra-compact object named CW-LRD-z10 shining when the universe was only 400 to 500 million years old, according to research published in The Astrophysical Journal Letters (DOI: 10.3847/2041-8213/aebc8d) and reported by <a href="https://www.sciencedaily.com/releases/2026/12/261214013820.htm" target="_blank" rel="noopener noreferrer">ScienceDaily on December 23, 2026</a>. Led by Takumi S. Tanaka and Professor John D. Silverman at the University of Tokyo's Kavli Institute for the Physics and Mathematics of the Universe (Kavli IPMU), the confirmation pushes these enigmatic seed-black-hole candidates into an earlier chapter of cosmic history than ever observed before.</p>
+
+<p>Supermassive black holes already existed when the cosmos was just 700 to 800 million years old, posing one of modern astronomy's sharpest growth puzzles. Tracing infant-universe objects complements discoveries across <a href="https://www.curiosityfields.com/article/jwst-lap1-b-pristine-galaxy-reionization">pristine early galaxies</a>, <a href="https://www.curiosityfields.com/article/nasa-roman-telescope-captures-300-million-stars-panorama">Roman Space Telescope</a>, and <a href="https://www.curiosityfields.com/article/vera-c-rubin-observatory-discovers-two-milky-way-companions">Milky Way companions</a>.</p>
+
+<h2>Combining NIRCam and MIRI to Break the Redshift Barrier</h2>
+
+<p>First noticed in Webb images in 2022, previously confirmed Little Red Dots all fell between 600 million and 1.5 billion years after the Big Bang. Finding older examples required overcoming cosmological redshift, which stretches ultraviolet and visible light out beyond the 0.6-to-5-micrometer window covered by Webb's near-infrared camera alone.</p>
+
+<p>Examining data from the COSMOS-Web survey, the Kavli IPMU team paired observations from both NIRCam (near-infrared) and MIRI (mid-infrared). That dual-instrument strategy isolated CW-LRD-z10, first flagged as a candidate in December 2025, and follow-up spectroscopy confirmed its redshift at z = 10.36 with the distinctive spectral signature shared by other Little Red Dots.</p>
+
+<figure>
+  <img src="/images/articles/jwst-confirms-oldest-little-red-dot-cw-lrd-z10-inline-1.jpg" alt="Scientifically accurate infrared astronomical visualization illustrating a tiny intensely compact crimson-orange luminous dot representing CW-LRD-z10 standing out amidst faint dusty early galaxies in deep black space, zero text labels" />
+  <figcaption>Astronomical visualization inspired by Webb COSMOS-Web observations of CW-LRD-z10 at redshift z = 10.36, an ultra-compact red source dating to roughly 400 to 500 million years after the Big Bang.</figcaption>
+</figure>
+
+<h2>Why Little Red Dots May Be Seed Supermassive Black Holes</h2>
+
+<p>Unlike ordinary black holes born from dying massive stars, supermassive black holes weighing millions to billions of suns appear astonishingly early in cosmic history. Many theorists suspect Little Red Dots represent an obscured, rapidly feeding phase in the birth of those cosmic giants.</p>
+
+<p>Next, the team plans deeper observations of CW-LRD-z10 to map how its light is distributed and measure hydrogen emission lines that can directly diagnose active black hole accretion.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Cosmic Benchmark</th>
+      <th>Cosmic Age Post-Big Bang</th>
+      <th>Observation Method</th>
+      <th>Significance</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Previous Little Red Dots</td>
+      <td>600 Myr to 1.5 Gyr</td>
+      <td>JWST NIRCam / spectroscopy</td>
+      <td>Established compact red population</td>
+    </tr>
+    <tr>
+      <td>CW-LRD-z10 (z = 10.36)</td>
+      <td>400 to 500 Myr</td>
+      <td>JWST NIRCam + MIRI + spectroscopy</td>
+      <td>Oldest, most distant confirmed LRD</td>
+    </tr>
+    <tr>
+      <td>Known Early Quasars</td>
+      <td>700 to 800 Myr</td>
+      <td>Deep infrared &amp; radio surveys</td>
+      <td>Fully grown supermassive black holes</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Mapping the Dawn of Galaxy and Black Hole Evolution</h2>
+
+<p>Finding additional objects inside the 400-to-500-million-year window could reveal whether Little Red Dots ignited before the first massive galaxies or grew alongside them, building on deep-space missions explored across <a href="https://www.curiosityfields.com/article/hubble-maps-milky-way-core-for-roman-telescope">Hubble core mapping</a>, <a href="https://www.curiosityfields.com/article/roman-space-telescope-fuel-lifetime-l2-orbit">Roman L2 orbit</a>, <a href="https://www.curiosityfields.com/article/far-out-solar-system-objects-shared-ancient-history-tnos">distant solar objects</a>, and <a href="https://www.curiosityfields.com/article/esa-hera-maps-asteroid-didymos">asteroid defense mapping</a>.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What is the most distant Little Red Dot discovered so far?</h3>
+<p>CW-LRD-z10 is the oldest and most distant confirmed Little Red Dot, measured spectroscopically at redshift z = 10.36, corresponding to just 400 to 500 million years after the Big Bang.</p>
+
+<h3>How did astronomers spot CW-LRD-z10 when it was shifted so far into the infrared?</h3>
+<p>The Kavli IPMU team combined James Webb's near-infrared NIRCam and mid-infrared MIRI instruments inside the COSMOS-Web survey, capturing stretched wavelengths beyond NIRCam's 5-micrometer ceiling.</p>
+
+<h3>Why do scientists think Little Red Dots matter for supermassive black holes?</h3>
+<p>Astronomers have already seen supermassive black holes at 700 to 800 million years post-Big Bang. Compact Little Red Dots at 400 to 500 million years may capture their earliest rapidly growing seed phase.</p>
+
+<h3>When were Little Red Dots first discovered?</h3>
+<p>James Webb Space Telescope surveys first revealed these mysterious compact red objects in the distant early universe in 2022, prompting intense debate over whether they are dense galaxies or black hole precursors.</p>
+
+<h3>What will astronomers measure next on CW-LRD-z10?</h3>
+<p>Researchers plan to examine its spatial light distribution and study hydrogen emission lines in greater detail to test directly for active black hole feeding signatures.</p>`
+  },
+  {
     id: "glowing-mechanoluminescent-fibers-soft-robot-skin",
     slug: "glowing-mechanoluminescent-fibers-soft-robot-skin",
     title: "Stretchy Glowing Fibers Let Soft Robots Track Every Move Without Batteries",
