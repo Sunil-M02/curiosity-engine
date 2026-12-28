@@ -117,6 +117,178 @@ export const authors: Author[] = [
 
 export const articles: Article[] = [
   {
+    id: "ultra-processed-preschool-diets-child-behavior-anxiety",
+    slug: "ultra-processed-preschool-diets-child-behavior-anxiety",
+    title: "Ultra-Processed Preschool Diets Linked to Higher Anxiety and Aggression",
+    metaTitle: "Ultra-Processed Preschool Diets Linked to Higher Anxiety and Aggression | CuriosityFields",
+    excerpt: "A University of Toronto JAMA Network Open study of 2,000+ children links higher ultra-processed food intake at age 3 to anxiety, aggression, and hyperactivity at age 5.",
+    metaDescription: "JAMA Network Open study tracks 2,000+ preschoolers, linking higher ultra-processed food calories at age 3 to anxiety, aggression, and hyperactivity by age 5.",
+    category: "psychology-mind",
+    author: authors[1],
+    coverImage: "/images/articles/ultra-processed-preschool-diets-child-behavior-anxiety.jpg",
+    publishedAt: "2026-12-28",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["Child Psychology","Ultra-Processed Foods","Anxiety","Child Behavior","JAMA Network Open"],
+    content: `<p class="lead">Preschoolers who consume a larger share of their daily calories from ultra-processed foods at age three are more likely to show anxiety, fearfulness, aggression, and hyperactivity by age five, according to a prospective study of more than 2,000 children published in JAMA Network Open (DOI: 10.1001/jamanetworkopen.2026.0434) and reported by <a href="https://www.sciencedaily.com/releases/2026/12/261208005155.htm" target="_blank" rel="noopener noreferrer">ScienceDaily on December 10, 2026</a>. Led by University of Toronto assistant professor Kozeta Miliku with first authors Meaghan E. Kavanagh and Zheng Hao Chen, the study analyzed data from the long-running Canadian CHILD Cohort Study.</p>
+
+<p>In Canada, nearly half of all calories eaten by preschoolers come from ultra-processed foods built mainly from refined ingredients and industrial additives. Examining how everyday early-life habits shape emotional regulation builds on developmental and aging brain science across <a href="https://www.curiosityfields.com/article/aging-gut-bacteria-vagus-nerve-memory-loss">gut-brain signaling</a>, <a href="https://www.curiosityfields.com/article/three-sleep-habits-linked-brain-aging-white-matter">sleep brain aging</a>, and <a href="https://www.curiosityfields.com/article/brain-strategy-switching-deficits-kids-math-struggles">cognitive flexibility</a>.</p>
+
+<h2>Tracking 2,000+ Children From Age Three to Age Five</h2>
+
+<p>Drawing on the population-based CHILD Cohort Study across four Canadian research sites, investigators recorded detailed dietary intake at age three and evaluated emotional and behavioral outcomes at age five using the standardized Child Behavior Checklist.</p>
+
+<p>For every 10-percentage-point increase in calories coming from ultra-processed foods, children logged higher scores across internalizing difficulties (such as anxiety and fearfulness), externalizing behaviors (such as aggression and hyperactivity), and total behavioral challenges.</p>
+
+<figure>
+  <img src="/images/articles/ultra-processed-preschool-diets-child-behavior-anxiety-inline-1.jpg" alt="Editorial documentary photograph of a warm sunlit family kitchen wooden table showing a modest child-friendly snack swap of sliced fresh apples, berries, and a clear glass of water beside an unbranded small bowl of packaged puffed snack crackers, authentic lifestyle photography, zero text labels" />
+  <figcaption>Small realistic dietary shifts highlighted by the University of Toronto team: statistical modeling showed replacing 10% of ultra-processed calories with minimally processed fruits, vegetables, and whole foods was associated with lower behavioral difficulty scores.</figcaption>
+</figure>
+
+<h2>Sugary Drinks, Convenience Meals, and Modest Whole-Food Swaps</h2>
+
+<p>Specific categories stood out with the strongest associations: beverages containing added sugar or artificial sweeteners, plus ready-to-eat and ready-to-heat convenience items such as French fries and boxed macaroni and cheese.</p>
+
+<p>Importantly, the observational study cannot prove direct causation. Still, statistical substitution modeling found that swapping just 10 percent of total calories from ultra-processed items to minimally processed fruits, vegetables, and whole foods aligned with lower behavioral difficulty scores.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Dietary Measurement / Model</th>
+      <th>Food Category Focus</th>
+      <th>Observed Age-5 Behavior Pattern</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>+10% Calories from Ultra-Processed Foods</td>
+      <td>Overall refined/additive packaged diet</td>
+      <td>Higher anxiety, fearfulness, aggression &amp; hyperactivity scores</td>
+    </tr>
+    <tr>
+      <td>Strongest Category Links</td>
+      <td>Sugar/sweetener drinks, fries, mac &amp; cheese</td>
+      <td>Consistently higher behavioral difficulty scores</td>
+    </tr>
+    <tr>
+      <td>10% Whole-Food Substitution Model</td>
+      <td>Replacing UPFs with fruits &amp; vegetables</td>
+      <td>Lower internalizing &amp; externalizing scores</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Practical Steps Without Blaming Busy Parents</h2>
+
+<p>Miliku stressed that ultra-processed foods are widely available, affordable, and convenient, and not every family has equal access to fresh single-ingredient groceries or cooking time. Small realistic swaps, like serving whole fruit or water instead of a sweetened drink, offer manageable starting points alongside childcare nutrition standards and food reformulation. Studying everyday behavioral influences complements research on <a href="https://www.curiosityfields.com/article/consistent-daytime-light-deeper-restorative-sleep">daytime light sleep</a>, <a href="https://www.curiosityfields.com/article/basal-ganglia-damage-strategic-thinking-brain-study">strategic decision circuits</a>, <a href="https://www.curiosityfields.com/article/weakened-beta-band-brain-signals-link-schizophrenia-symptoms">brain wave rhythms</a>, and <a href="https://www.curiosityfields.com/article/multitasking-men-ignore-conversation-study">attention under load</a>.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What behavioral outcomes were linked to ultra-processed preschool diets?</h3>
+<p>Higher intake at age three correlated with elevated age-five scores on the Child Behavior Checklist for internalizing issues (anxiety and fearfulness), externalizing behaviors (aggression and hyperactivity), and total behavioral difficulties.</p>
+
+<h3>How many children did the University of Toronto study follow?</h3>
+<p>Researchers analyzed prospective dietary data from more than 2,000 children enrolled in the Canadian CHILD Cohort Study across four sites, tracking outcomes from age three to age five.</p>
+
+<h3>Which foods showed the strongest links to behavioral difficulties?</h3>
+<p>Beverages containing added sugar or artificial sweeteners, along with ready-to-eat and ready-to-heat convenience items like French fries and macaroni and cheese, showed especially strong associations.</p>
+
+<h3>Does this study prove ultra-processed foods directly cause anxiety or hyperactivity?</h3>
+<p>No. Because the research is observational, it identifies a robust longitudinal association rather than proving direct causation, though it adjusts prospectively and supports larger interventional trials.</p>
+
+<h3>What small dietary shift did statistical modeling associate with better scores?</h3>
+<p>Replacing just 10 percent of total calories from ultra-processed products with minimally processed foods such as whole fruits and vegetables was linked to lower behavioral difficulty scores.</p>`
+  },
+  {
+    id: "ai-chatbot-persuasion-human-expert-source-cue",
+    slug: "ai-chatbot-persuasion-human-expert-source-cue",
+    title: "Five Minutes With GPT-4o Changed 29% of Minds Most When Thought Human",
+    metaTitle: "Five Minutes With GPT-4o Changed 29% of Minds Most When Thought Human | CuriosityFields",
+    excerpt: "A PNAS Nexus study of 1,730 Americans finds five minutes with GPT-4o persuaded 29% to drop a false belief, working best when labeled as a human expert.",
+    metaDescription: "PNAS Nexus study tests GPT-4o persuasion on 1,730 participants, revealing identical AI arguments change 29% of minds most when thought to come from a human expert.",
+    category: "artificial-intelligence",
+    author: authors[0],
+    coverImage: "/images/articles/ai-chatbot-persuasion-human-expert-source-cue.jpg",
+    publishedAt: "2026-12-28",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["AI Persuasion","GPT-4o","Misinformation","Trust in AI","PNAS Nexus"],
+    content: `<p class="lead">A five-minute conversation with an AI chatbot powered by GPT-4o persuaded 29 percent of participants to abandon a false belief, yet the exact same messages worked best when people thought they were chatting with a human expert, according to research published in PNAS Nexus (DOI: 10.1093/pnasnexus/pgag399) and reported by <a href="https://www.sciencedaily.com/releases/2026/12/261223070758.htm" target="_blank" rel="noopener noreferrer">ScienceDaily on December 24, 2026</a>. Led by Natasha Goel, Eric Merkley, and colleagues across 1,730 American citizens, the experiment shows how perceived identity shapes credibility even when the underlying AI text is identical.</p>
+
+<p>Large language models can generate tailored, calm counterarguments in seconds. Understanding how human trust interacts with machine persuasion sits alongside broader AI evaluations across <a href="https://www.curiosityfields.com/article/ai-model-safety-reports-disclosure-gap-explained">AI safety reports</a>, <a href="https://www.curiosityfields.com/article/agentic-ai-speech-screening-early-dementia-alzheimers">speech screening AI</a>, and <a href="https://www.curiosityfields.com/article/ai-predicts-mortality-risk-single-facial-photo">facial mortality AI</a>.</p>
+
+<h2>1,730 Participants, One AI Model, Three Different Labels</h2>
+
+<p>To isolate the power of source cues from argument quality, Goel's team recruited 1,730 U.S. citizens for a brief online discussion about a false belief each participant held. Topics spanned contentious issues ranging from claims of widespread 2020 U.S. election voter fraud to the belief that nuclear power is a dangerous energy source.</p>
+
+<p>Every participant actually spoke for five minutes with OpenAI's GPT-4o, instructed to challenge the misconception persuasively. Only the label varied: some were told they were chatting with ChatGPT, others believed they were talking to a subject-matter human expert, and another group thought they were speaking with a disagreeing fellow survey participant.</p>
+
+<figure>
+  <img src="/images/articles/ai-chatbot-persuasion-human-expert-source-cue-inline-1.jpg" alt="Clean scientific editorial illustration on a pale off-white background showing three parallel minimalist chat-window icons converging toward a single subtle neutral neural-circuit emblem, depicting how identical AI-generated messages carry different persuasiveness depending on the perceived label above each conversation, zero text labels, no neon glow" />
+  <figcaption>Experimental design modeled on the PNAS Nexus study: 1,730 participants spoke with the exact same GPT-4o model for five minutes, yet changing only the perceived identity (AI chatbot, peer participant, or human expert) shifted how convincing identical arguments felt.</figcaption>
+</figure>
+
+<h2>Why Perceived Credibility Limits AI Fact-Checking</h2>
+
+<p>Across all conditions, participants left less confident in their initial claims, and nearly one in three (29 percent) abandoned the false belief entirely. Yet the strongest shifts occurred when people believed a human expert sat on the other end of the keyboard.</p>
+
+<p>That gap exposes a practical paradox for deploying chatbots against misinformation: the model itself can already reason effectively enough to soften stubborn beliefs in minutes, yet skepticism toward an AI label reduces how much weight readers grant its answers.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Perceived Chat Partner</th>
+      <th>Actual Engine Used</th>
+      <th>Conversation Length</th>
+      <th>Relative Persuasion Outcome</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Labeled as ChatGPT (AI)</td>
+      <td>OpenAI GPT-4o</td>
+      <td>5 minutes</td>
+      <td>Reduced certainty; lowest credibility boost</td>
+    </tr>
+    <tr>
+      <td>Labeled as Fellow Participant</td>
+      <td>OpenAI GPT-4o</td>
+      <td>5 minutes</td>
+      <td>Intermediate certainty reduction</td>
+    </tr>
+    <tr>
+      <td>Labeled as Human Expert</td>
+      <td>OpenAI GPT-4o</td>
+      <td>5 minutes</td>
+      <td>Strongest persuasion (part of 29% overall flip)</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Implications for Trust, Transparency, and Digital Literacy</h2>
+
+<p>The authors note that transparency matters: disguising chatbots as human experts would undermine public trust and ethics, yet clearly labeled AI fact-checkers face built-in credibility hurdles that researchers and platforms must design around thoughtfully. Exploring how AI shapes real-world human decisions connects with studies of <a href="https://www.curiosityfields.com/article/ai-ekg-biomarker-sudden-cardiac-death">AI EKG biomarkers</a>, <a href="https://www.curiosityfields.com/article/contactless-ai-sleep-sensor-antidepressant-adherence">sleep sensor monitoring</a>, <a href="https://www.curiosityfields.com/article/ai-models-hardware-software-co-design-at-the-edge">edge AI hardware</a>, and <a href="https://www.curiosityfields.com/article/fractal-basins-limit-ai-predictability-reproducibility">AI predictability limits</a>.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What share of participants changed their minds after chatting with GPT-4o?</h3>
+<p>By the end of the five-minute conversation, participants generally felt less certain about their original claims, and 29 percent (nearly one in three) abandoned the false belief entirely.</p>
+
+<h3>How many people took part in the PNAS Nexus study?</h3>
+<p>Natasha Goel and colleagues recruited 1,730 American citizens for the online experiment, assigning each participant to discuss a false belief they held across topics such as election claims and nuclear energy.</p>
+
+<h3>Which chat partner label was most persuasive?</h3>
+<p>Participants were most convinced when they believed they were conversing with a human expert, even though OpenAI's GPT-4o powered every single conversation across all label conditions.</p>
+
+<h3>Does this mean AI fact-checking cannot work if disclosed honestly?</h3>
+<p>No. Overall belief certainty declined even when participants knew they were talking to AI, though the credibility gap suggests transparent AI tools may be less persuasive than identically worded human experts.</p>
+
+<h3>Are the researchers recommending disguising AI chatbots as humans?</h3>
+<p>No. The study highlights an obstacle facing public fact-checking systems and shows why source credibility matters when evaluating how societies deploy large language models responsibly.</p>`
+  },
+  {
     id: "euclid-jwst-confirm-most-distant-quasar-z-8-13",
     slug: "euclid-jwst-confirm-most-distant-quasar-z-8-13",
     title: "Euclid and Webb Confirm Most Distant Quasar at Redshift 8.13 Post-Big Bang",
