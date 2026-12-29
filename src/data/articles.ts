@@ -5862,6 +5862,8 @@ export const articles: Article[] = [
 
 <p>Still, the researchers note clear methodological boundaries. Airborne pollen reflects regional vegetation around a shipyard or tar kiln rather than pinpointing an exact harbor quay, and only ten samples from surviving hull sections could be tested. Even with those limits, pairing organic chemistry with palynology gives maritime historians a repeatable tool to trace how ancient merchant fleets stayed afloat across centuries of Mediterranean trade.</p>
 
+
+<p>Just as forensic archaeology reconstructs ancient hull maintenance from shipwrecks, modern metallurgical investigations continue to refine <a href="/article/titanic-sinking-causes-beyond-iceberg">why the Titanic sank beyond the iceberg</a>.</p>
 <h2>Frequently Asked Questions</h2>
 
 <h3>What is zopissa in ancient Roman shipbuilding?</h3>
@@ -10842,6 +10844,8 @@ export const articles: Article[] = [
 
 <p>Second, liquid-hydrogen tanks require thick-section welds, where heat-affected zones can coarsen grains and alter boundary chemistry, a threshold sensitivity comparable to the thermal limits tracked in <a href="https://www.curiosityfields.com/article/coral-reef-extinction-risk-iucn-red-list-44-percent">coral extinction assessments</a>. Engineers must still qualify cryogenic fatigue, high-pressure hydrogen embrittlement, and multi-ton melting scalability.</p>
 
+
+<p>Preventing cold-induced brittle fracture in structural alloys remains a classic engineering lesson, famously examined in <a href="/article/titanic-sinking-causes-beyond-iceberg">NIST metallurgical analyses of the Titanic</a>.</p>
 <h2>Frequently Asked Questions</h2>
 <h3>Why do most body-centered cubic metals become brittle at cryogenic temperatures?</h3>
 <p>In body-centered cubic metals such as iron, tungsten, and chromium, plastic deformation relies on screw dislocations gliding across atomic planes. When temperatures drop toward 20 kelvin (minus 424 degrees Fahrenheit), thermal vibrations fade and lattice friction locks those dislocations in place, causing stress to cleave the crystal instead of bending it.</p>
@@ -15613,7 +15617,9 @@ export const articles: Article[] = [
  
       <p>The result is that the Sushruta Samhita survived as a text and as a living surgical tradition among specific practitioner communities, but did not generate the cumulative, iterative improvement that would have required institutional support and broader knowledge-sharing. The trajectory is similar in important ways to how ancient mechanical knowledge, including the tradition that produced the <a href="/article/ancient-computers-antikythera-mechanism">Antikythera Mechanism</a>, existed and then failed to accumulate because the institutional structures supporting it collapsed or stagnated.</p>
  
-      <h2>Frequently Asked Questions</h2>
+      
+<p>Classical medical texts like the Sushruta Samhita later formed part of the multidisciplinary curriculum taught at <a href="/article/nalanda-university-ancient-library-history-oxford">ancient Nalanda University</a>.</p>
+<h2>Frequently Asked Questions</h2>
  
       <h3>Is Sushruta considered the father of surgery?</h3>
       <p>Often, yes. The title reflects his systematic early documentation of surgical procedures, and recognition of his contributions has expanded beyond Western histories.</p>
@@ -16101,7 +16107,9 @@ export const articles: Article[] = [
 
       <p>The real lesson is not about trees touching power lines. It is about the danger of monitoring systems that fail quietly, and the institutional tendency to treat infrastructure reliability as a voluntary commitment until a catastrophe makes it mandatory. The grid today is better. But complex systems do not fail loudly. They fail in the gaps between assumptions, in the race conditions nobody tested, in the alarm that nobody heard because the alarm itself had already stopped working.</p>
 
-      <h2>Frequently Asked Questions</h2>
+      
+<p>Like cascading grid failures, major maritime disasters rarely stem from one isolated fault—a pattern detailed in <a href="/article/titanic-sinking-causes-beyond-iceberg">the structural and human causes of the Titanic sinking</a>.</p>
+<h2>Frequently Asked Questions</h2>
       <h3>What caused the 2003 Northeast blackout?</h3>
       <p>A race condition crashed FirstEnergy's alarm system and left operators blind to grid failures. With no warning, sagging lines triggered a cascade across eight US states and Ontario.</p>
 
@@ -16833,7 +16841,9 @@ export const articles: Article[] = [
     <p>The answer is layered systems, redundancy at every level, and extraordinarily precise materials and controls engineering. The pressure hull resists the ocean. The reactor ignores the need for atmosphere. The life support closes the loop on every metabolic byproduct. The navigation runs without satellites.</p>
     <p>Each system would be impressive in isolation. Together, they make something genuinely extraordinary: a machine that turns the deep ocean into inhabitable space.</p>
     <p>For readers interested in how other extreme engineering challenges are approached, including the infrastructure challenges of <a href="https://www.curiosityfields.com/article/sustainable-cities-2050-urban-innovation">building sustainable cities</a> or the computational demands of <a href="https://www.curiosityfields.com/article/how-google-indexes-130-trillion-pages-crawling-architecture">systems that index the web</a> -- the underlying principles of managing complexity through layered, redundant systems appear repeatedly across fields.</p>
-    <h2>Frequently Asked Questions</h2>
+    
+<p>Modern watertight compartmentalization and hull metallurgy draw directly on historical marine failure analyses, including <a href="/article/titanic-sinking-causes-beyond-iceberg">forensic studies of the Titanic sinking</a>.</p>
+<h2>Frequently Asked Questions</h2>
     <h3>How deep can a modern submarine go?</h3>
     <p>US Navy attack submarines have operational depths generally reported as exceeding 240 meters, with test depths and crush depths classified. Most are built to withstand significantly more pressure than their operational maximum.</p>
     <h3>How do submarines generate oxygen?</h3>
@@ -18468,8 +18478,8 @@ export const articles: Article[] = [
     id: "real-reason-titanic-sank-not-just-iceberg",
     title: "The Real Reason the Titanic Sank Wasn't Just the Iceberg",
     slug: "titanic-sinking-causes-beyond-iceberg",
-    metaTitle: "Why the Titanic Really Sank: Beyond the Iceberg",
-    metaDescription: "The iceberg was only the trigger. Discover the design flaws, human errors, and overlooked details that actually sank the Titanic in under three hours.",
+    metaTitle: "Why the Titanic Really Sank: Metallurgy, Rivets & Fire",
+    metaDescription: "Iceberg damage was only the trigger. See what NIST rivet metallurgy, cold-water brittle fracture, bulkhead height, and the coal fire really caused.",
     excerpt: "A 1909 design decision, a missing pair of binoculars, and a fire smoldering in the coal bunkers all played a role in why the Titanic sank in under three hours.",   
     content: `
 <p class="lead">The iceberg only opened a 92-meter gash across six compartments. What actually sank the Titanic was a chain of decisions made years, hours, and minutes before impact, including a watertight bulkhead design that did not extend high enough, a lookout crew without binoculars, and a coal fire burning unnoticed for days before departure.</p>
@@ -18539,6 +18549,21 @@ export const articles: Article[] = [
 
 <p>The iceberg was simply the moment all of these separate threads, each individually survivable, converged into a single unrecoverable event.</p>
 
+
+<h2>Forensic Metallurgy and Structural Factors Compared</h2>
+<p>Modern materials testing by the <a href="https://www.nist.gov/publications/metallurgical-analysis-wrought-iron-rms-titanic" target="_blank" rel="noopener noreferrer">National Institute of Standards and Technology (NIST)</a> and the Marine Forensics Panel of the Society of Naval Architects and Marine Engineers (SNAME) has clarified which physical flaws mattered most. Rather than a single catastrophic hull defect, the evidence points to how ship design, wrought-iron rivet microstructure, and impact dynamics interacted in freezing North Atlantic water.</p>
+<table>
+  <thead>
+    <tr><th>Factor</th><th>Forensic Evidence</th><th>Role in Sinking</th><th>Scientific Consensus</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Wrought-Iron Rivets (Bow &amp; Stern)</td><td>NIST analysis by Tim Foecke and Jennifer Hooper McCarty found higher slag concentrations in No. 3 wrought-iron rivets used where hydraulic riveters could not reach</td><td>Slag-rich rivets sheared more easily under glancing load, popping seams open across six compartments</td><td>Supported contributing factor alongside impact geometry</td></tr>
+    <tr><td>Hull Mild Steel &amp; Cold-Water Brittle Fracture</td><td>1911 open-hearth mild steel had higher sulfur/phosphorus than modern steel and lower ductility near -2°C, yet NIST testing confirmed it was state of the art for 1911</td><td>Reduced fracture toughness in freezing water, though plate seams opened primarily via rivet failure</td><td>Normal for 1911 metallurgy, not an abnormal manufacturing defect</td></tr>
+    <tr><td>Starboard Coal Bunker Fire</td><td>A smoldering fire burned in Coal Bunker 10 (Boiler Room 6) for days before departure and was extinguished shortly before the collision</td><td>Localized heating may have weakened adjacent watertight Bulkhead E, though hull plating remained intact until iceberg impact</td><td>Plausible secondary factor; not considered the primary cause of sinking</td></tr>
+    <tr><td>Watertight Bulkhead Height</td><td>Transverse bulkheads terminated at E Deck (only ~10 feet above the waterline) rather than extending to a sealed upper deck</td><td>Once six forward compartments flooded, water spilled sequentially over bulkhead tops, sealing the ship's fate</td><td>Primary design limitation turning bow damage into total loss</td></tr>
+  </tbody>
+</table>
+<p>Understanding how extreme cold alters metallic failure remains a major focus of modern materials science, from <a href="/article/grain-boundary-engineering-metals-defy-deep-freeze-20-kelvin">cryogenic metal engineering</a> and <a href="/article/engineering-inside-modern-submarine-pressure-navigation-life-support">modern submarine hull engineering</a> to archaeological studies of <a href="/article/roman-shipwreck-pollen-mediterranean-repairs">ancient shipwreck repairs</a>.</p>
 <h2>Frequently Asked Questions</h2>
 
 <h3>What really caused the Titanic to sink?</h3>
@@ -21867,9 +21892,9 @@ category: "artificial-intelligence",
   id: "auto-7",
   slug: "floating-cities-engineering-explained",
   title: "Floating Cities Could Become Humanity's Next Coastal Solution",
-  metaTitle: "How Floating Cities Really Work, Engineering Explained",
+  metaTitle: "Floating Cities Engineering: VLFS, Anchoring & Limits",
   excerpt: "Two floating cities are already under construction. Here's the real engineering, tension anchors and flexible joints, that keeps them from drifting or cracking apart.",
-  metaDescription: "Floating cities aren't boats. Maldives Floating City and Oceanix Busan use tension-leg anchors and flexible concrete joints to stay fixed against waves.",
+  metaDescription: "Compare semi-submersible platforms, modular pontoons, and Tokyo Bay's Mega-Float VLFS—covering wave loads, mooring, structural limits, and costs.",
   content: `
 <p>Floating cities are no longer a concept sketch. The Maldives Floating City and South Korea's Oceanix Busan are both under active construction, designed to house tens of thousands of people directly on the ocean.</p>
 
@@ -21941,6 +21966,20 @@ category: "artificial-intelligence",
 
 <p>Whether they scale beyond sheltered lagoons into open-ocean housing depends less on architecture and more on cost, law, and how they survive the first major storm nobody has simulated yet.</p>
 
+
+<h2>Engineering Feasibility: Semi-Submersibles, Pontoons, and VLFS</h2>
+<p>Marine engineers divide large offshore habitats into three primary structural archetypes. As documented in <a href="https://www.researchgate.net/publication/251716800_Very_Large_Floating_Structures_Applications_Research_and_Development" target="_blank" rel="noopener noreferrer">Very Large Floating Structures (VLFS) research (Wang et al.)</a> and <a href="https://ebooks.asmedigitalcollection.asme.org/OMAE/proceedings-pdf/OMAE2007/42681/597/4580143/597_1.pdf" target="_blank" rel="noopener noreferrer">ASME offshore mechanics proceedings</a>, choosing a hull type trades open-ocean wave resilience against deck area, connector complexity, and capital cost.</p>
+<table>
+  <thead>
+    <tr><th>Platform Archetype</th><th>Wave &amp; Structural Load Behavior</th><th>Mooring &amp; Anchoring</th><th>Primary Engineering Limits &amp; Cost Reality</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Semi-Submersible Platforms</td><td>Submerged pontoons support vertical columns that elevate the deck above wave crests, minimizing wave-induced heave in open seas</td><td>Catenary chains or taut tension-leg tethers anchored to seabed piles</td><td>High steel/ballast cost per square meter of deck; proven in offshore oil/gas, expensive for dense housing</td></tr>
+    <tr><td>Modular Pontoon Structures</td><td>Shallow-draft reinforced concrete or steel modules float directly on the surface; hinged or flexible connectors absorb differential motion (e.g., UN-Habitat/OCEANIX Busan design)</td><td>Seabed anchors paired with compliant moorings or Biorock-assisted pilings in sheltered bays</td><td>Restricted to calm harbors or breakwater-protected waters; connector fatigue under storm surges</td></tr>
+    <tr><td>Very Large Floating Structures (VLFS)</td><td>Mat-like welded steel plates (e.g., Japan's 1 km × 120 m Tokyo Bay Mega-Float, 1998–1999) behave hydroelastically rather than as rigid hulls</td><td>Rubber-fender-dolphin mooring systems designed to absorb horizontal drift without rigid seabed piles</td><td>Requires protective breakwaters in rough seas; 50–100 year corrosion maintenance; no standardized commercial city-scale cost benchmark exists</td></tr>
+  </tbody>
+</table>
+<p>Transparent cost comparisons remain difficult because no full-scale floating city has completed commercial construction; final capital expenditure depends heavily on water depth, breakwater construction, marine-grade anti-corrosion maintenance, and self-contained utilities. Any offshore community must pair desalination and closed-loop water systems—critical amid <a href="/article/is-water-more-valuable-than-oil-2040-scarcity">2040 global water scarcity</a>—with microgrid resilience similar to <a href="/article/long-duration-energy-storage-grid-resilience-blackouts">long-duration grid energy storage</a>.</p>
 <h2>Frequently Asked Questions</h2>
 
 <h3>Are floating cities actually being built right now?</h3>
@@ -24180,8 +24219,8 @@ category: "artificial-intelligence",
   category: "technology", // TODO: verify casing against live array
   tags: ["GPS", "Relativity", "Einstein", "Satellites", "Physics"], // TODO: verify casing against live array
   excerpt: "GPS satellites carry clocks deliberately mistuned before launch, because Einstein's relativity speeds them up once they reach orbit.",
-  metaTitle: "GPS Relativity Explained: How Satellites Stay Accurate",
-  metaDescription: "Without Einstein's relativity, GPS would drift 10 km a day. See how atomic clocks aboard satellites correct for time dilation to keep your maps accurate.",
+  metaTitle: "GPS Relativity: Why Satellite Clocks Gain 38 µs a Day",
+  metaDescription: "GPS satellite clocks gain +45 µs/day from weaker gravity and lose -7 µs/day from speed—a +38 µs/day net drift that would skew maps ~11 km daily.",
   coverImage: "/images/articles/gps-relativity-einstein-atomic-clock-explained.jpg", // TODO: confirm slug-based filename exists in /public/images
   publishedAt: "2026-08-05", // TODO: set actual publish date
   author: authors[0],  
@@ -24227,6 +24266,21 @@ category: "artificial-intelligence",
 <p>GPS is often described as a marvel of engineering, and it is, but its precision rests on a century-old theory most people never expect to encounter while checking directions on a phone.</p>
 <p>Every accurate map location is a small, continuous confirmation that Einstein's relativity is correct, applied automatically, billions of times a day, without most users ever knowing the physics running underneath their commute.</p>
 
+
+<h2>How Relativistic Clock Corrections Keep GPS Accurate</h2>
+<p>GPS satellites orbit roughly 20,200 kilometers (12,550 miles) above Earth's surface at speeds near 14,000 kilometers per hour (8,700 mph). As documented by physicist Neil Ashby in <a href="https://link.springer.com/article/10.12942/lrr-2003-1" target="_blank" rel="noopener noreferrer"><em>Living Reviews in Relativity</em> (2003)</a> and NIST timekeeping analyses, two opposing relativistic effects act on every onboard atomic clock at once: weaker gravity at orbital altitude causes satellite clocks to tick faster (General Relativity), while high orbital velocity causes them to tick slower (Special Relativity).</p>
+<table>
+  <thead>
+    <tr><th>Relativistic Effect</th><th>Physical Cause</th><th>Daily Clock Offset</th><th>Direction vs. Ground Clocks</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>General Relativity (Gravitational)</td><td>Weaker gravitational potential at ~20,200 km altitude</td><td>~+45.7 microseconds/day (+45 µs/day)</td><td>Runs faster than Earth-surface clocks</td></tr>
+    <tr><td>Special Relativity (Velocity)</td><td>Orbital speed of ~3.87 km/s (~14,000 km/h)</td><td>~-7.2 microseconds/day (-7 µs/day)</td><td>Runs slower than Earth-surface clocks</td></tr>
+    <tr><td>Net Relativistic Effect</td><td>Combined gravitational and kinematic dilation</td><td>~+38.5 microseconds/day (+38 µs/day)</td><td>Net faster; requires factory frequency offset</td></tr>
+    <tr><td>Uncorrected Navigation Error</td><td>Light travels ~30 cm per nanosecond (~300 m per µs)</td><td>~11.4 kilometers/day (~7.1 miles/day)</td><td>Accumulative positioning drift if uncorrected</td></tr>
+  </tbody>
+</table>
+<p>To neutralize that +38.5 microsecond daily gain before launch, engineers intentionally tune each satellite's nominal 10.23 MHz atomic oscillator down to 10.22999999543 MHz on the ground so that orbital relativity pulls it into lockstep with Earth receivers. Even finer timing precision is now driving <a href="/article/optical-atomic-clock-redefine-the-second-cgpm-2030">optical atomic clocks</a> and <a href="/article/entangled-atomic-clocks-quantum-time">entangled quantum clocks</a>, while the same physics explains <a href="/article/why-astronauts-age-slower-time-dilation-explained">why astronauts age slower</a> in low Earth orbit.</p>
 <h2>Frequently Asked Questions</h2>
 
 <h3>Why do GPS satellite clocks run faster than clocks on Earth?</h3>
@@ -26322,12 +26376,12 @@ content: `
   id: "auto-54",
   slug: "nalanda-university-ancient-library-history-oxford",
   title: "The Library of Nalanda Held Scholars From Across Asia Centuries Before Oxford Existed",
-  metaTitle: "Nalanda University History: India's Ancient Library", // 51 chars
+  metaTitle: "Nalanda University: Ancient Library Before Oxford", // 51 chars
   excerpt: "Nalanda drew 10,000 students from China to Java centuries before Oxford's first lecture. Its library's fabled nine million manuscripts is almost certainly a myth.",
-  metaDescription: "Long before Oxford, Nalanda University hosted 10,000 scholars from across Asia. Discover what its ancient library really held, and how it was destroyed.", // 152 chars
+  metaDescription: "Founded around 427 CE—600+ years before Oxford—Nalanda hosted thousands of scholars from across Asia. Compare Nalanda, Oxford, and Alexandria.", // 152 chars
   content: `
 
-<p>Centuries before Oxford held its first lecture, a monastic campus in eastern India was already teaching thousands of students from a dozen countries. Nalanda, founded around 427 CE under the Gupta king Kumaragupta I, operated for roughly 750 years and drew scholars from China, Tibet, Korea, Japan, Persia, and the islands of Java and Sumatra.</p>
+<p class="lead">Founded around 427 CE under the Gupta emperor Kumaragupta I—more than six centuries before teaching began at Oxford—Nalanda Mahavihara in present-day Bihar, India operated for roughly 750 years as a residential monastic university. At its seventh-century peak, Chinese pilgrims Xuanzang and Yijing documented thousands of resident scholars studying Buddhist philosophy, logic, grammar, astronomy, and medicine across a multi-monastery campus centered on the Dharmaganja library complex, until raids led by Bakhtiyar Khilji around 1193 CE accelerated its final decline.</p>
 <p>At its peak the campus housed close to 10,000 students and 2,000 teachers, funded by land grants from more than a hundred villages. Long before international university was a phrase anyone used, Nalanda was already living it, entrance exams and all.</p>
 
 <h2>A University Before Oxford Existed</h2>
@@ -26372,6 +26426,20 @@ content: `
 <p>Nalanda was never mythical, and it did not need to be. Real students crossed deserts and mountain passes to study there for over 700 years, in subjects a modern university would recognize immediately.</p>
 <p>The manuscript count that made the fire famous was almost certainly invented long after the fact, but the fire itself was real, and so was what it interrupted: an intellectual network stretching from Bihar to Japan, built centuries before Europe's first universities opened their doors.</p>
 
+
+<h2>Nalanda, Oxford, and Alexandria: Institutional Comparison</h2>
+<p>Popular comparisons often group Nalanda with the University of Oxford and the Library of Alexandria, yet the three institutions differed sharply in governance, mission, and surviving historical documentation. Distinguishing those structures clarifies what made Nalanda unique in ancient Asia.</p>
+<table>
+  <thead>
+    <tr><th>Institution</th><th>Active Period</th><th>Institutional Structure</th><th>Primary Historical Evidence</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Nalanda Mahavihara (Bihar, India)</td><td>~427 CE to ~1193 CE (UNESCO site; modern university reopened 2014)</td><td>State-endowed residential monastic university funded by royal land grants (Gupta, Harsha, and Pala dynasties) with oral entrance examinations</td><td>Excavated brick monasteries/stupas (identified 1861), copperplate inscriptions, and eyewitness accounts by Xuanzang and Yijing</td></tr>
+    <tr><td>University of Oxford (England)</td><td>Teaching recorded from ~1096 CE to present</td><td>Medieval European guild of masters and autonomous residential colleges evolving into a degree-granting research university</td><td>Continuous institutional charters, papal/royal statutes, and surviving archival records</td></tr>
+    <tr><td>Library of Alexandria (Egypt)</td><td>~3rd century BCE to ~3rd century CE</td><td>Hellenistic royal research institute (Mouseion) and scroll archive patronized by the Ptolemaic dynasty, not a student-enrolled residential university</td><td>Indirect classical literary accounts (Strabo, Galen, Plutarch); no confirmed archaeological remains of the main library building</td></tr>
+  </tbody>
+</table>
+<p>Nalanda's scholarship built directly on centuries of earlier Indian institutional and scientific traditions, including <a href="/article/mauryan-empire-administration-system-explained">Mauryan imperial administration</a>, clinical treatises preserved in <a href="/article/ancient-india-surgery-sushruta-samhita-2600-years">ancient Indian surgery (Sushruta Samhita)</a>, and hydraulic planning seen in <a href="/article/dholavira-flash-flood-reservoirs-ancient-water-engineering">Dholavira's water engineering</a>.</p>
 <h2>Frequently Asked Questions</h2>
 
 <h3>When was Nalanda University founded?</h3>
@@ -27835,7 +27903,9 @@ content: `
   <p>Water is not on track to trade like oil on a global exchange, and treating the comparison too literally misses what is actually happening. The real story is that scarcity is becoming embedded in food prices, energy infrastructure, and technology supply chains in ways that are much harder to hedge than a single commodity.</p>
   <p>By the 2040s, the countries and companies that manage water efficiently, from energy production choices to irrigation methods, will hold a structural advantage that no futures contract can fully price in.</p>
   
-  <h2>Frequently Asked Questions</h2>
+  
+<p>Closed-loop desalination and water recycling are equally central to coastal adaptation proposals explored in <a href="/article/floating-cities-engineering-explained">floating cities engineering</a>.</p>
+<h2>Frequently Asked Questions</h2>
   
   <h3>Will water actually become more valuable than oil by the 2040s?</h3>
   <p>Not in the sense of a single global trading price. Its value will show up as economic and political leverage tied to scarcity, not a tradeable commodity price like oil.</p>
@@ -29646,6 +29716,8 @@ content: `
 <p>Dholavira's builders never had a permanent river, so they engineered around the one resource they could count on: brief, violent seasonal rain. Sixteen reservoirs, check dams unique among Harappan sites, and a city graded specifically to move water by gravity kept tens of thousands of people supplied for well over a millennium.</p>
 <p>UNESCO inscribed the site as a World Heritage Site in 2021, but the more striking recognition is practical. Engineers studying drought-prone cities today are still learning from a water system designed before the wheel reached much of the ancient world.</p>
 
+
+<p>India's long tradition of large-scale institutional planning extended from Harappan hydraulic cities to later scholarly centers like <a href="/article/nalanda-university-ancient-library-history-oxford">Nalanda Mahavihara</a>.</p>
 <h2>Frequently Asked Questions</h2>
 
 <h3>How many reservoirs did Dholavira have?</h3>
@@ -31988,6 +32060,8 @@ content: `
 <h2>Conclusion</h2>
 <p>The Mauryan administration was real, wide and layered, but it reaches us through uneven evidence, and that uncertainty is part of the story. Ashoka's edicts show governors and inspectors, Megasthenes shows a capital run by boards, and two inscriptions hint at state storehouses. The Arthashastra adds a richer picture that may belong to later centuries. The better question is not how big the bureaucracy was, but which parts of it can actually be documented.</p>
 
+
+<p>The administrative networks and patronage systems pioneered under the Mauryas laid institutional groundwork in Bihar that later supported <a href="/article/nalanda-university-ancient-library-history-oxford">Nalanda University and its ancient library</a>.</p>
 <h2>Frequently Asked Questions</h2>
 
 <h3>Who founded the Mauryan Empire?</h3>
@@ -32147,9 +32221,9 @@ content: `
   id: "ai-scientist-self-driving-lab-experiments-explained",
   slug: "ai-scientist-self-driving-lab-experiments-explained",
   title: "AI Labs Are Starting to Run the Experiments They Invent",
-  metaTitle: "Autonomous AI Labs: How AI Designs and Runs Experiments", // 55 chars
+  metaTitle: "Self-Driving AI Labs: Autonomous Systems & Limits", // 55 chars
   excerpt: "GPT-5 ran 36,000 reactions in a robotic cloud lab, and a Swedish AI scientist tested its own yeast hypotheses. Here is how the loop works, and why one famous autonomous lab needed a correction.", // distinct from metaDescription
-  metaDescription: "AI labs now design, run and learn from their own experiments. See what GPT-5's 36,000-test run and a yeast AI scientist proved, and where it fell short.", // distinct from excerpt
+  metaDescription: "Compare real autonomous AI labs—A-Lab, Coscientist, Ginkgo GPT-5, and the 2026 Nature correction—to see what self-driving labs actually achieve.", // distinct from excerpt
   category: "artificial-intelligence",
   author: authors[0], // TODO CONFIRM: needs verified author from live authors[] array
   coverImage: "/images/articles/ai-scientist-self-driving-lab-experiments.jpg", // TODO: create and upload, slug-based filename convention
@@ -32191,6 +32265,21 @@ content: `
 <h2>Conclusion</h2>
 <p>The experiment is no longer always the human part. Models can now propose, run, and revise tests in narrow loops, and one run lowered a real production cost. What has not moved is the need to trust the readout. The milestone worth watching is independent replication: another lab, running a different system, reproducing a result an AI loop reported. Until then, treat an autonomous result as a strong lead rather than a settled finding.</p>
  
+
+<h2>Real-World Self-Driving Laboratories Compared</h2>
+<p>Published demonstrations show that closed-loop autonomous laboratories already accelerate narrow, well-instrumented experimental loops—but also highlight why human verification remains mandatory. In January 2026, for example, <em>Nature</em> published an author correction on Berkeley Lab's A-Lab clarifying that its reported compound novelty was relative to its prediction platform rather than all prior literature.</p>
+<table>
+  <thead>
+    <tr><th>Autonomous Lab System</th><th>Institution &amp; Publication</th><th>Domain &amp; Demonstrated Output</th><th>Documented Boundary / Caveat</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Mobile Robotic Chemist</td><td>University of Liverpool (<em>Nature</em>, 2020)</td><td>Operated 172 of 192 hours over 8 days, running 688 experiments to find photocatalyst mixtures 6x more active than baseline</td><td>Pre-defined chemical search space; human-configured instruments</td></tr>
+    <tr><td>Coscientist</td><td>Carnegie Mellon University (<em>Nature</em>, 2023)</td><td>GPT-4-driven agent planned and executed palladium-catalyzed cross-coupling optimization across 6 demonstration tasks</td><td>Semi-autonomous; relied on existing liquid-handling hardware</td></tr>
+    <tr><td>A-Lab</td><td>Lawrence Berkeley National Lab (<em>Nature</em>, 2023; Author Correction, Jan 2026)</td><td>Autonomous inorganic solid-state synthesis ran 17 days targeting 58 predicted compounds</td><td>Jan 2026 <em>Nature</em> correction clarified phase-identification and novelty scrutiny</td></tr>
+    <tr><td>GPT-5 + Cloud Lab</td><td>OpenAI &amp; Ginkgo Bioworks (Feb 2026 report)</td><td>Closed-loop design-make-test execution across 36,000 cell-free protein synthesis reactions</td><td>Scoped to structured biological assay protocols with human oversight</td></tr>
+  </tbody>
+</table>
+<p>Smaller benchtop platforms are applying similar closed-loop automation to diagnostics, including <a href="/article/ai-lab-on-a-chip-droplet-robots-colorimetric-testing">AI lab-on-a-chip droplet robots</a>, alongside simulation engines like <a href="/article/worldparticle-ai-unifies-fluid-solid-protein-physics">WorldParticle physics AI</a> that aim to ease the <a href="/article/ai-biology-data-bottleneck-virtual-cell-models-explained">AI biology data bottleneck</a>.</p>
 <h2>Frequently Asked Questions</h2>
  
 <h3>Can AI really run its own experiments?</h3>
@@ -33729,6 +33818,8 @@ content: `
 <h2>What Long-Duration Storage Changes for Grid Resilience</h2>
 <p>The study's point combines duration with physics. Short batteries handle daily swings, but a multi-day shortage empties them before it ends, and storage the network cannot physically route helps little. In this simulation, longer storage kept a stressed grid feasible where the base network failed. Whether that holds on real grids, at real costs, is the open question. Peer-reviewed replication on actual networks would settle more than another headline number.</p>
  
+
+<p>Self-contained microgrid storage is also a core prerequisite for coastal resilience concepts such as <a href="/article/floating-cities-engineering-explained">modular floating cities</a>.</p>
 <h2>Frequently Asked Questions</h2>
  
 <h3>What is the difference between short-duration and long-duration energy storage?</h3>
