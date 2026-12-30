@@ -1,0 +1,168 @@
+{
+  "release": "Dec 12, 2026 Indexing Recovery & CF-30–CF-33 Content Upgrades",
+  "generatedAt": "2026-12-30",
+  "p0BrokenLinkReplacements": [
+    {
+      "id": "P0-LDES-BROKEN-LINK",
+      "find": "long-duration-energy-storage-grid-resilience-illinois",
+      "replace": "long-duration-energy-storage-grid-resilience-blackouts",
+      "expectedArticles": [
+        "skin-inspired-waterproof-flame-retardant-coating",
+        "hydrogen-palladium-membranes-destroy-pfas-forever-chemicals",
+        "dual-atom-catalysts-dual-sabatier-hydrogen-fuel-cells",
+        "lunar-regolith-vermicompost-moon-potatoes",
+        "vitamin-b12-catalyst-zinc-air-battery",
+        "active-nonreciprocal-materials-crawl-dig"
+      ],
+      "reason": "Fixes 6 confirmed broken internal links pointing to non-existent slug ending in -illinois; redirects to live canonical slug ending in -blackouts."
+    }
+  ],
+  "p2Targets": [
+    {
+      "id": "CF-30",
+      "slug": "why-paper-cuts-hurt-more-than-larger-wounds-nerve-density",
+      "metaTitle": "Why Paper Cuts Hurt So Much: Nerve & Brain Science",
+      "metaDescription": "Fingertips have a pain fovea in the brain, not just dense nerves. Learn how A-delta fibers, shallow depth, and constant flexing make paper cuts sting.",
+      "replaceFirstP": "<p class=\"lead\">A tiny cut from a sheet of paper hurts far more than many larger wounds, and the explanation involves both your skin and your brain. Contrary to a popular myth, fingertips do not actually have the highest density of pain nerve endings on the body; instead, they combine densely packed touch receptors with an unusually sharp cortical \"pain fovea\" in the primary somatosensory cortex (S1), while a shallow paper slice exposes fast-firing A-delta and C pain fibers without triggering deep-wound clotting or strong analgesic suppression.</p>",
+      "insertHtml": "\n<h2>Paper Cut vs. Deeper Skin Wound: Why Shallow Hurts More</h2>\n<p>Pain research published in <em>Annals of Neurology</em> (Mancini et al., NIH/PMC) demonstrated that fingertip spatial pain acuity is far higher than on the back of the hand even though intraepidermal nerve fiber density is actually lower at the fingertips—pointing to fine-grained cortical mapping in the brain as a major amplifier. Combined with the firing profile of myelinated A-delta fibers (sharp, immediate sting) and unmyelinated C-fibers (lingering ache, per NIH StatPearls), a shallow fingertip slice punches well above its physical size.</p>\n<table>\n<thead>\n<tr><th>Factor</th><th>Fingertip Paper Cut</th><th>Deeper Cut (e.g., Forearm or Thigh)</th></tr>\n</thead>\n<tbody>\n<tr><td><strong>Cortical Representation</strong></td><td>High-resolution \"pain fovea\" in primary somatosensory cortex (S1)</td><td>Lower spatial acuity and smaller cortical territory per cm²</td></tr>\n<tr><td><strong>Primary Pain Fibers</strong></td><td>Fast myelinated A-delta fibers (sharp sting) + slow C-fibers (lingering burn)</td><td>Mixed nociceptors; deeper injury more strongly engages descending pain modulation</td></tr>\n<tr><td><strong>Clotting &amp; Wound Closure</strong></td><td>Minimal bleeding; shallow slit often stays open to air, soap, and friction</td><td>Stronger bleeding forms a protective fibrin clot faster</td></tr>\n<tr><td><strong>Mechanical Re-irritation</strong></td><td>Constant flexing and gripping repeatedly pulls wound edges apart</td><td>Lower mechanical movement allows steadier initial sealing</td></tr>\n</tbody>\n</table>\n<p>This gap between physical tissue damage and perceived pain shows how heavily the brain shapes sensory experience—a principle also seen in the <a href=\"/article/rubber-hand-illusion-explained-body-ownership-brain\">rubber hand illusion and body-ownership perception</a> and in how the body manages fluid and tissue mechanics so <a href=\"/article/body-water-does-not-slosh-explained\">water inside the human body does not slosh</a>.</p>\n"
+    },
+    {
+      "id": "CF-31",
+      "slug": "why-satellites-dont-fall-earth",
+      "metaTitle": "Why Don't Satellites Fall? Free Fall & Orbital Physics",
+      "metaDescription": "Satellites stay in orbit through constant free fall, not zero gravity. Compare LEO, MEO, and GEO speeds and see how sideways velocity balances gravity.",
+      "replaceFirstP": null,
+      "insertHtml": "\n<h2>LEO vs. MEO vs. GEO: How Altitude Sets Orbital Speed</h2>\n<p>Because Earth's gravitational pull weakens with the square of distance, higher satellites need less sideways velocity to stay in continuous free fall—and take far longer to complete a single loop. NASA Earthdata classifies Earth-observing and communications spacecraft into three primary orbital regimes:</p>\n<table>\n<thead>\n<tr><th>Orbital Regime</th><th>Typical Altitude</th><th>Approximate Speed</th><th>Orbital Period</th><th>Notable Examples</th></tr>\n</thead>\n<tbody>\n<tr><td><strong>Low Earth Orbit (LEO)</strong></td><td>~160–2,000 km (ISS ~407–420 km)</td><td>~7.8 km/s (~28,000 km/h)</td><td>~90 minutes</td><td>ISS, Hubble, Earth-observation satellites</td></tr>\n<tr><td><strong>Medium Earth Orbit (MEO)</strong></td><td>~2,000–35,786 km (GPS ~20,200 km)</td><td>~3.87 km/s (~13,900 km/h)</td><td>~12 hours</td><td>GPS, Galileo, navigation constellations</td></tr>\n<tr><td><strong>Geostationary Orbit (GEO)</strong></td><td>35,786 km above equator</td><td>~3.07 km/s (~11,050 km/h)</td><td>23 h 56 m 4 s</td><td>GOES weather satellites, broadcast relays</td></tr>\n</tbody>\n</table>\n<p>At these speeds and altitudes, orbital motion also connects directly to relativity and deep-space navigation: high orbital velocity and weaker gravity subtly shift onboard clocks, the same physics behind <a href=\"/article/why-astronauts-age-slower-time-dilation-explained\">why astronauts age slightly slower in orbit</a>. Beyond Earth orbit, spacecraft trajectories face vastly longer signal round-trips, from <a href=\"/article/mars-earth-communication-delay-explained\">Mars-to-Earth communication delays</a> to <a href=\"/article/voyager-1-one-light-day-interstellar-space\">Voyager 1 reaching one light-day into interstellar space</a>.</p>\n"
+    },
+    {
+      "id": "CF-32",
+      "slug": "alphafold-protein-folding-explained",
+      "metaTitle": "AlphaFold Explained: Protein Folding, AF3 & Limitations",
+      "metaDescription": "How AlphaFold 2 solved 50-year protein folding and earned the 2024 Chemistry Nobel—plus how AlphaFold 3 models DNA and drugs and where its limits remain.",
+      "replaceFirstP": null,
+      "insertHtml": "\n<h2>AlphaFold 2 vs. AlphaFold 3: Architecture, Scope, and Known Limitations</h2>\n<p>While AlphaFold 2 transformed single-protein and multimer structure prediction, AlphaFold 3 (published in <em>Nature</em> in 2024) redesigned the pipeline around a diffusion-based all-atom architecture capable of predicting joint complexes containing proteins, DNA, RNA, small-molecule ligands, and ions. At the same time, peer-reviewed benchmarks and follow-up evaluations document important scientific boundaries that keep wet-lab structural biology essential.</p>\n<table>\n<thead>\n<tr><th>Dimension</th><th>AlphaFold 2 (2020 / 2021)</th><th>AlphaFold 3 (2024)</th></tr>\n</thead>\n<tbody>\n<tr><td><strong>Core Architecture</strong></td><td>Evoformer transformer + invariant Structure Module</td><td>Streamlined Pairformer + generative all-atom Diffusion Module</td></tr>\n<tr><td><strong>Molecules Modeled</strong></td><td>Single protein chains and protein–protein complexes (Multimer)</td><td>Proteins, DNA, RNA, small-molecule ligands, ions, post-translational modifications</td></tr>\n<tr><td><strong>Primary Breakthrough</strong></td><td>Atomic-accuracy prediction from amino acid sequence (2024 Chemistry Nobel)</td><td>Joint biomolecular interaction modeling for drug discovery</td></tr>\n<tr><td><strong>Documented Limitations</strong></td><td>Static single-conformation bias; lower confidence on intrinsically disordered regions</td><td>Static snapshots rather than dynamic ensembles; hallucinations in disordered regions; ~4.4% chirality violations on PoseBusters; occasional atomic clashes in protein–nucleic acid complexes</td></tr>\n</tbody>\n</table>\n<p>Closing the gap between static structure predictions and living cellular dynamics is now a central frontier in computational biology, closely linked to the <a href=\"/article/ai-biology-data-bottleneck-virtual-cell-models-explained\">AI biology data bottleneck in virtual cell models</a>, <a href=\"/article/cell-free-protein-synthesis-drug-manufacturing\">cell-free protein synthesis for rapid drug manufacturing</a>, and <a href=\"/article/ai-scientist-self-driving-lab-experiments-explained\">self-driving AI labs running autonomous experiments</a>.</p>\n"
+    },
+    {
+      "id": "CF-33",
+      "slug": "carbon-capture-industrial-manufacturing-decarbonization",
+      "metaTitle": "Industrial Carbon Capture: Cement, Steel & CCUS Costs",
+      "metaDescription": "Why clean electricity alone cannot decarbonize cement or steel—compare industrial carbon capture rates, IEA cost ranges, and commercial CCUS retrofits.",
+      "replaceFirstP": null,
+      "insertHtml": "\n<h2>Industrial Carbon Capture by Sector: CO2 Concentration and Cost Trade-Offs</h2>\n<p>Capture economics depend heavily on how concentrated the CO2 stream is before it reaches the scrubbing unit. International Energy Agency (IEA) and European Commission Joint Research Centre (JRC) analyses show that high-purity industrial streams can be captured for roughly $15–$25 per tonne of CO2, whereas diluted flue gases from cement kilns, steel blast furnaces, and power plants require significantly more energy and capital. Modern chemical-absorption designs can reach 90%–99% capture rates with roughly 4%–10% incremental cost above 90%, while IEA estimates indicate over half of onshore U.S. geological storage potential sits below $10 per tonne of CO2.</p>\n<table>\n<thead>\n<tr><th>Industrial Sector</th><th>Primary Emissions Driver</th><th>CO2 Stream Profile</th><th>Indicative Cost &amp; Decarbonization Context (IEA / EU JRC)</th></tr>\n</thead>\n<tbody>\n<tr><td><strong>Natural Gas Processing &amp; Bioethanol</strong></td><td>Process separation</td><td>High purity (&gt;90% CO2)</td><td>Lowest capture cost (~$15–$25/t CO2); largest share of existing commercial CCUS</td></tr>\n<tr><td><strong>Ammonia &amp; Chemicals</strong></td><td>Steam methane reforming / synthesis</td><td>High-to-medium purity</td><td>CCUS-equipped ammonia/methanol typically adds ~20%–40% to unabated production cost</td></tr>\n<tr><td><strong>Cement Manufacturing</strong></td><td>~60% limestone calcination (process) + kiln heat</td><td>Medium concentration (~14%–33% CO2)</td><td>Clean power alone cannot eliminate calcination CO2; amine and oxy-fuel retrofits required</td></tr>\n<tr><td><strong>Iron &amp; Steel</strong></td><td>Coking coal reduction + furnace heat</td><td>Diluted, multi-stack flue gases</td><td>Higher capture cost due to multiple exhaust points; competes with green-hydrogen DRI</td></tr>\n</tbody>\n</table>\n<p>Scaling industrial CCUS also depends on reliable low-carbon baseload power and grid storage to offset the solvent-regeneration energy penalty—connecting factory decarbonization directly to <a href=\"/article/long-duration-energy-storage-grid-resilience-blackouts\">long-duration energy storage for grid resilience</a>, <a href=\"/article/enhanced-geothermal-systems-supercritical-heat-explained\">enhanced geothermal systems for firm clean heat and power</a>, and <a href=\"/article/ev-battery-recycling-critical-minerals-lithium-cobalt-supply\">critical mineral recycling across clean-tech supply chains</a>.</p>\n"
+    }
+  ],
+  "p1InboundLinks": [
+    {
+      "id": "P1-01",
+      "donorSlug": "rubber-hand-illusion-explained-body-ownership-brain",
+      "targetSlug": "why-paper-cuts-hurt-more-than-larger-wounds-nerve-density",
+      "targetGscStatus": "Crawled - currently not indexed (CF-30)",
+      "snippet": "<p>The same cortical maps that let the brain misattribute a rubber hand also govern spatial pain acuity—explaining <a href=\"/article/why-paper-cuts-hurt-more-than-larger-wounds-nerve-density\">why tiny fingertip paper cuts hurt more than larger wounds</a>.</p>"
+    },
+    {
+      "id": "P1-02",
+      "donorSlug": "blindsight-explained-cortically-blind-vision-science",
+      "targetSlug": "ai-bionic-eye-visual-cortex-implant",
+      "targetGscStatus": "Discovered - currently not indexed",
+      "snippet": "<p>Understanding how the primary visual cortex processes fragmented signals is also guiding next-generation prosthetics, including <a href=\"/article/ai-bionic-eye-visual-cortex-implant\">AI-powered bionic eye implants targeting the visual cortex</a>.</p>"
+    },
+    {
+      "id": "P1-03",
+      "donorSlug": "ai-biology-data-bottleneck-virtual-cell-models-explained",
+      "targetSlug": "alphafold-protein-folding-explained",
+      "targetGscStatus": "Crawled - currently not indexed (CF-32)",
+      "snippet": "<p>A major benchmark for what standardized biological datasets can unlock remains <a href=\"/article/alphafold-protein-folding-explained\">AlphaFold's breakthrough in protein folding prediction</a>, which built on decades of curated Protein Data Bank structures.</p>"
+    },
+    {
+      "id": "P1-04",
+      "donorSlug": "ai-scientist-self-driving-lab-experiments-explained",
+      "targetSlug": "cell-free-protein-synthesis-drug-manufacturing",
+      "targetGscStatus": "Discovered - currently not indexed",
+      "snippet": "<p>In biotechnology, pairing autonomous experimental loops with rapid biochemical platforms is accelerating <a href=\"/article/cell-free-protein-synthesis-drug-manufacturing\">cell-free protein synthesis for faster drug manufacturing</a>.</p>"
+    },
+    {
+      "id": "P1-05",
+      "donorSlug": "mars-earth-communication-delay-explained",
+      "targetSlug": "voyager-1-one-light-day-interstellar-space",
+      "targetGscStatus": "Discovered - currently not indexed",
+      "snippet": "<p>That signal lag grows dramatically beyond the inner solar system, reaching a historic milestone as <a href=\"/article/voyager-1-one-light-day-interstellar-space\">Voyager 1 approaches one full light-day from Earth</a>.</p>"
+    },
+    {
+      "id": "P1-06",
+      "donorSlug": "asteroid-belt-mostly-empty-space-explained",
+      "targetSlug": "esa-hera-maps-asteroid-didymos",
+      "targetGscStatus": "Discovered - currently not indexed",
+      "snippet": "<p>Direct spacecraft reconnaissance is now revealing how loosely bound rubble-pile asteroids actually behave, led by <a href=\"/article/esa-hera-maps-asteroid-didymos\">ESA's Hera mission mapping the Didymos asteroid system</a>.</p>"
+    },
+    {
+      "id": "P1-07",
+      "donorSlug": "nasa-baby-planet-elias-2-24-b-protoplanetary-disk-born",
+      "targetSlug": "asteroid-ryugu-samples-all-five-dna-rna-nucleobases",
+      "targetGscStatus": "Discovered - currently not indexed",
+      "snippet": "<p>Primitive bodies left over from those early disks also preserve organic chemistry, as confirmed when <a href=\"/article/asteroid-ryugu-samples-all-five-dna-rna-nucleobases\">asteroid Ryugu samples revealed all five DNA and RNA nucleobases</a>.</p>"
+    },
+    {
+      "id": "P1-08",
+      "donorSlug": "optical-atomic-clock-redefine-the-second-cgpm-2030",
+      "targetSlug": "entangled-atomic-clocks-quantum-time",
+      "targetGscStatus": "Discovered - currently not indexed",
+      "snippet": "<p>Pushing precision beyond standard optical lattices, physicists are now linking quantum sensors through <a href=\"/article/entangled-atomic-clocks-quantum-time\">entangled atomic clocks to measure quantum time</a>.</p>"
+    },
+    {
+      "id": "P1-09",
+      "donorSlug": "ai-model-safety-reports-disclosure-gap-explained",
+      "targetSlug": "conversation-order-multi-turn-ai-safety-jailbreak-explained",
+      "targetGscStatus": "Discovered - currently not indexed",
+      "snippet": "<p>One growing evaluation blind spot is sequential dialogue manipulation, where <a href=\"/article/conversation-order-multi-turn-ai-safety-jailbreak-explained\">conversation order enables multi-turn AI safety jailbreaks</a> that single-prompt benchmarks miss.</p>"
+    },
+    {
+      "id": "P1-10",
+      "donorSlug": "waking-brain-ripples-tag-daytime-experiences-memory-storage",
+      "targetSlug": "brain-tau-depression-before-memory-loss",
+      "targetGscStatus": "Discovered - currently not indexed",
+      "snippet": "<p>Disruptions in memory-linked brain circuits can also show up as mood shifts years before cognitive decline, as seen in research on <a href=\"/article/brain-tau-depression-before-memory-loss\">brain tau buildup and depression before memory loss</a>.</p>"
+    },
+    {
+      "id": "P1-11",
+      "donorSlug": "antarctica-sea-ice-hole-atmospheric-rivers-polynya",
+      "targetSlug": "barnes-ice-cap-next-glacial-cycle",
+      "targetGscStatus": "Discovered - currently not indexed",
+      "snippet": "<p>Polar ice dynamics at the opposite end of the planet offer equally stark climate clues, including what the <a href=\"/article/barnes-ice-cap-next-glacial-cycle\">retreating Barnes Ice Cap reveals about the next glacial cycle</a>.</p>"
+    },
+    {
+      "id": "P1-12",
+      "donorSlug": "photonic-materials-control-light-scale-of-atoms-picocavities",
+      "targetSlug": "300-attosecond-hard-x-ray-pulses-focus-power-electron-motion",
+      "targetGscStatus": "Discovered - currently not indexed",
+      "snippet": "<p>Complementing atomic-scale light confinement in space, ultrafast lasers are now pushing temporal resolution with <a href=\"/article/300-attosecond-hard-x-ray-pulses-focus-power-electron-motion\">300-attosecond hard X-ray pulses that track electron motion</a>.</p>"
+    },
+    {
+      "id": "P1-13",
+      "donorSlug": "deadline-stress-brain-survival-response",
+      "targetSlug": "choice-overload-effect-psychology-explained",
+      "targetGscStatus": "Discovered - currently not indexed",
+      "snippet": "<p>Cognitive load spikes even further when time pressure collides with too many options, a dynamic explored in the <a href=\"/article/choice-overload-effect-psychology-explained\">psychology of the choice overload effect</a>.</p>"
+    },
+    {
+      "id": "P1-14",
+      "donorSlug": "enhanced-geothermal-systems-supercritical-heat-explained",
+      "targetSlug": "fusion-reactor-net-energy-gain",
+      "targetGscStatus": "Crawled - currently not indexed",
+      "snippet": "<p>While geothermal taps Earth's existing thermal reservoir for near-term firm power, longer-horizon baseload research continues to advance toward <a href=\"/article/fusion-reactor-net-energy-gain\">fusion reactor net energy gain</a>.</p>"
+    },
+    {
+      "id": "P1-15",
+      "donorSlug": "nasa-moon-rover-lunar-south-pole-darkness-long-range-tests",
+      "targetSlug": "artemis-iii-update-nasa-2026-moon-landing",
+      "targetGscStatus": "Crawled - currently not indexed",
+      "snippet": "<p>These long-range surface mobility trials directly support NASA's revised crewed lunar roadmap outlined in our <a href=\"/article/artemis-iii-update-nasa-2026-moon-landing\">Artemis III Moon landing schedule update</a>.</p>"
+    },
+    {
+      "id": "P1-16",
+      "donorSlug": "why-astronauts-age-slower-time-dilation-explained",
+      "targetSlug": "why-satellites-dont-fall-earth",
+      "targetGscStatus": "Indexed (CF-31 cluster reinforcement)",
+      "snippet": "<p>That high orbital velocity exists in the first place because spacecraft remain in continuous free fall—the core principle behind <a href=\"/article/why-satellites-dont-fall-earth\">why satellites do not fall to Earth</a>.</p>"
+    }
+  ]
+}

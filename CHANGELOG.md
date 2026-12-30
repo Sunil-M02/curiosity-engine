@@ -1,33 +1,27 @@
-# Changelog — CuriosityFields SEO Round 4 (Approved Dec 5 Batch: CF-24 to CF-28)
+# Changelog — Dec 12, 2026 Indexing Recovery & CF-30–CF-33
 
-## [2026-12-29] — Round 4 Content & Internal-Linking Optimization (`CF-24`–`CF-28`)
+## [2026-12-30] — Dec 12 Indexing Recovery Package (`CuriosityFields_SEO_Dec12_Indexing_Recovery.zip`)
 
-### Modified Files
-- `src/data/articles.ts` (only repository source file modified; all 333 article IDs, slugs, canonical URLs, `publishedAt` dates, and image paths preserved verbatim)
+### Fixed (P0 — Broken Internal Links)
+- Repaired all 6 confirmed broken internal links pointing to `/article/long-duration-energy-storage-grid-resilience-illinois` → `/article/long-duration-energy-storage-grid-resilience-blackouts` in:
+  - `skin-inspired-waterproof-flame-retardant-coating`
+  - `hydrogen-palladium-membranes-destroy-pfas-forever-chemicals`
+  - `dual-atom-catalysts-dual-sabatier-hydrogen-fuel-cells`
+  - `lunar-regolith-vermicompost-moon-potatoes`
+  - `vitamin-b12-catalyst-zinc-air-battery`
+  - `active-nonreciprocal-materials-crawl-dig`
+- Added a global safety assertion in `scripts/apply-dec12-indexing-recovery.mjs` confirming zero remaining occurrences of the broken `-illinois` slug across `src/data/articles.ts`.
 
-### Optimized Target Articles (`CF-24` through `CF-28`)
-- **CF-24 (`titanic-sinking-causes-beyond-iceberg`)**:
-  - Updated `metaTitle` (`47` → `54` chars) and `metaDescription` (`150` → `147` chars) for US forensic/metallurgy search intent.
-  - Added H2 **Forensic Metallurgy and Structural Factors Compared** with a 4-row scientific comparison table covering NIST wrought-iron rivet slag analysis (Foecke & Hooper McCarty), 1911 mild steel cold-water fracture toughness, the starboard coal bunker fire (noting secondary-contributor consensus), and E-deck watertight bulkhead height.
-  - Added 3 outbound contextual links and 4 inbound contextual links from maritime history and engineering articles.
-- **CF-25 (`nalanda-university-ancient-library-history-oxford`)**:
-  - Rewrote opening paragraph with a concise, answer-first lead covering 427 CE founding under Kumaragupta I, Xuanzang/Yijing eyewitness scale, the Dharmaganja library complex, and ~1193 CE destruction under Bakhtiyar Khilji.
-  - Updated `metaTitle` (`51` → `49` chars) and `metaDescription` (`152` → `142` chars).
-  - Added H2 **Nalanda, Oxford, and Alexandria: Institutional Comparison** with a historically accurate comparison table distinguishing institutional structures, active periods, and surviving primary evidence.
-  - Added 3 outbound and 3 inbound contextual links across ancient India articles (Mauryan administration, Sushruta Samhita surgery, Dholavira water engineering).
-- **CF-26 (`gps-relativity-einstein-atomic-clock-explained`)**:
-  - Updated `metaTitle` (`54` → `53` chars) and `metaDescription` (`153` → `144` chars) to surface the `+38 µs/day` figure directly in SERPs.
-  - Added H2 **How Relativistic Clock Corrections Keep GPS Accurate** explaining both General Relativity (`~+45.7 µs/day` at ~20,200 km altitude) and Special Relativity (`~-7.2 µs/day` at ~3.87 km/s), net `+38.5 µs/day` (`~11.4 km/day` drift), and the `10.22999999543 MHz` factory frequency offset (citing Neil Ashby, *Living Reviews in Relativity* 2003, and NIST).
-  - Added bidirectional contextual links with `optical-atomic-clock-redefine-the-second-cgpm-2030` plus outbound links to `entangled-atomic-clocks-quantum-time` and `why-astronauts-age-slower-time-dilation-explained`.
-- **CF-27 (`ai-scientist-self-driving-lab-experiments-explained`)**:
-  - Updated `metaTitle` (`55` → `49` chars) and `metaDescription` (`152` → `144` chars).
-  - Added H2 **Real-World Self-Driving Laboratories Compared** with a verifiable comparison table covering University of Liverpool's Mobile Robotic Chemist (*Nature* 2020), Carnegie Mellon's Coscientist (*Nature* 2023), Berkeley Lab's A-Lab (*Nature* 2023 + **January 2026 *Nature* Author Correction**), and OpenAI + Ginkgo Bioworks Cloud Lab (Feb 2026, 36,000 protein reactions).
-  - Added bidirectional contextual links with `ai-lab-on-a-chip-droplet-robots-colorimetric-testing` plus outbound links to `worldparticle-ai-unifies-fluid-solid-protein-physics` and `ai-biology-data-bottleneck-virtual-cell-models-explained`.
-- **CF-28 (`floating-cities-engineering-explained`)**:
-  - Updated `metaTitle` (`54` → `53` chars) and `metaDescription` (`152` → `145` chars).
-  - Added H2 **Engineering Feasibility: Semi-Submersibles, Pontoons, and VLFS** with a technical comparison table covering wave loads, mooring/anchoring, hydroelastic response (Japan's 1 km × 120 m Tokyo Bay Mega-Float), modular pontoons (UN-Habitat/OCEANIX Busan), and transparent cost caveats without inventing speculative figures.
-  - Added bidirectional contextual links with `long-duration-energy-storage-grid-resilience-blackouts` and `is-water-more-valuable-than-oil-2040-scarcity`.
+### Added (P1 — Indexing Discovery & Internal Linking)
+- Created `CuriosityFields_Indexing_Audit_Dec12.csv` auditing all **295** deduplicated GSC URLs (`206` Discovered + `89` Crawled) across 18 mandatory columns.
+- Created `Indexing_Root_Cause_Summary.md` reconciling the 44-URL prompt count transposition (`260` vs. actual `206`) and documenting the `83/89` (`93.3%`) pre-SSG CSR crawl legacy.
+- Added up to **16** contextual internal links from verified indexed donor articles into prioritized `Discovered`/`Crawled` articles (automatically skipping any link already present on `main`).
 
-### Preserved Unchanged (Explicit Safeguard Confirmation)
-- All GitHub Actions workflows (`.github/workflows/*`), Drive sync scripts, `READY_FOR_SYNC` payload handling, `vercel.json`, `vite.config.ts`, `package.json`, `public/sitemap.xml`, `scripts/prerender-meta.mjs`, `src/pages/ArticlePage.tsx`, `src/components/seo/SEO.tsx`, and `src/data/topicClusters.ts`.
-- All `CF-01`–`CF-23` (PR #35, PR #36, PR #39), `CF-13`, `CF-14`, `CF-15`–`CF-18`, and `CF-29` onwards.
+### Changed (P2 — CF-30 to CF-33 Content & Metadata Upgrades)
+- **CF-30 (`why-paper-cuts-hurt-more-than-larger-wounds-nerve-density`)**: Corrected opening factual error regarding fingertip nociceptor density using NIH/PMC (`PMC3778751`) cortical pain-fovea research and NIH StatPearls (`NBK470255`) A-delta/C-fiber mechanisms; added structured Paper Cut vs. Deeper Cut table; tightened `metaTitle` (50c) and `metaDescription` (150c); added 2 new contextual internal links.
+- **CF-31 (`why-satellites-dont-fall-earth`)**: Added NASA Earthdata-verified LEO vs. MEO vs. GEO orbital comparison table; tightened `metaTitle` (54c) and `metaDescription` (151c); added 3 contextual internal links to relativity and deep-space articles.
+- **CF-32 (`alphafold-protein-folding-explained`)**: Added AlphaFold 2 vs. AlphaFold 3 architecture & documented limitations comparison table (2024 *Nature* / PoseBusters findings); tightened `metaTitle` (55c) and `metaDescription` (153c); added 3 contextual internal links.
+- **CF-33 (`carbon-capture-industrial-manufacturing-decarbonization`)**: Added IEA / EU JRC sector-by-sector industrial carbon capture comparison table (Natural Gas Processing, Ammonia/Chemicals, Cement, Iron & Steel); tightened `metaTitle` (53c) and `metaDescription` (151c); added 3 contextual internal links.
+
+### Preserved
+- Delivered as a slug-based Node.js patch applicator (`scripts/apply-dec12-indexing-recovery.mjs`) rather than a full `src/data/articles.ts` replacement, preserving all ~397+ live articles, daily GitHub Actions auto-sync, `public/sitemap.xml`, `vercel.json`, and all existing images.
