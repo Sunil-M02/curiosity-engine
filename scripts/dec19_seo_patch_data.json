@@ -1,0 +1,154 @@
+{
+  "release": "December 19, 2026 SEO Optimization Batch (CF-34 through CF-38) — Rev 2",
+  "generatedAt": "2026-12-31",
+  "intendedBranch": "feat/seo-dec19-cf34-cf38",
+  "targets": [
+    {
+      "id": "CF-34",
+      "slug": "dark-energy-weakening-desi-evidence-explained",
+      "metaTitle": "Is Dark Energy Weakening? DESI BAO Evidence Explained",
+      "metaDescription": "DESI DR2 BAO data with supernovae and CMB hints at evolving dark energy, not proof. Compare datasets, sigma tensions, and systematic limits.",
+      "replaceFirstP": "<p class=\"lead\">The Dark Energy Spectroscopic Instrument (DESI) has measured baryon acoustic oscillations across more than 14 million galaxies and quasars in its <a href=\"https://data.desi.lbl.gov/doc/papers/dr2/\" target=\"_blank\" rel=\"noopener noreferrer\">Data Release 2 (DR2)</a>, revealing a statistical preference for a time-varying dark-energy equation of state when combined with cosmic microwave background (CMB) and Type Ia supernova datasets. However, DESI has <strong>not</strong> conclusively proved that dark energy is physically weakening: DESI DR2 BAO measurements alone are underconstrained for <em>w</em><sub>0</sub><em>w</em><sub>a</sub> parameters and show tracer-specific tensions (notably in LRG1 and LRG3+ELG1 bins), while combined 2.8&sigma; to 4.2&sigma; deviations depend on dataset pairing, parameterization, and low-redshift systematics.</p>",
+      "insertBeforeHeading": "<h2>Conclusion</h2>",
+      "insertHtml": "\n<h2>DESI BAO Evidence Timeline and Dataset Sensitivity</h2>\n<p>Evaluating whether dark energy evolves requires combining three independent cosmic probes: <strong>Baryon Acoustic Oscillations (BAO)</strong> from DESI (a geometric standard ruler across redshifts that is underconstrained on its own for two-parameter <em>w</em><sub>0</sub><em>w</em><sub>a</sub> models and exhibits tracer-specific scatter in LRG1 and LRG3+ELG1 bins), <strong>Type Ia supernovae</strong> (Pantheon+, Union3, DES-SN5YR, and the recalibrated DES-Dovekie sample), and <strong>CMB observations</strong> (such as Planck, anchoring the early-universe sound horizon). As examined in the <a href=\"https://iopscience.iop.org/article/10.1088/1674-4527/ae8429\" target=\"_blank\" rel=\"noopener noreferrer\">2026 Research in Astronomy and Astrophysics review</a>, <a href=\"https://journals.aps.org/prd/abstract/10.1103/tr6y-kpc6\" target=\"_blank\" rel=\"noopener noreferrer\">DESI DR2 BAO constraints</a>, and <a href=\"https://academic.oup.com/mnras/article/552/4/stag1868/8855714\" target=\"_blank\" rel=\"noopener noreferrer\">2026 low-redshift supernova truncation analyses</a>, favoring a phenomenological <em>w</em><sub>0</sub><em>w</em><sub>a</sub> curve is not proof of weakening dark energy—nor can all of the signal be dismissed solely as calibration error, because Pantheon+ remains flat near ~2&sigma; and DES-SN5YR retains a ~1.4&sigma;&ndash;2&sigma; high-redshift component even after low-<em>z</em> excision.</p>\n<table>\n<thead>\n<tr><th>Release / Analysis</th><th>Primary Probes Combined</th><th>Key Cosmological Finding</th><th>Why Conclusions Remain Tentative</th></tr>\n</thead>\n<tbody>\n<tr><td><strong>DESI DR1 BAO (2024)</strong></td><td>Year-1 DESI BAO + CMB + Pantheon+ / Union3 / DES-SN5YR</td><td>First major hint favoring evolving <em>w</em><sub>0</sub><em>w</em><sub>a</sub>CDM over &Lambda;CDM (~2.5&sigma;&ndash;3.9&sigma; depending on SN Ia set)</td><td>DESI BAO alone was underconstrained for <em>w</em><sub>0</sub><em>w</em><sub>a</sub>; strongest deviation came from DES-SN5YR</td></tr>\n<tr><td><strong>DESI DR2 BAO (2025)</strong></td><td>3-year DESI BAO (&gt;14M extragalactic tracers) + CMB + SNe Ia</td><td>Preference for <em>w</em><sub>0</sub> &gt; &minus;1, <em>w</em><sub>a</sub> &lt; 0 (~2.8&sigma; Pantheon+, ~3.8&sigma; Union3, ~4.2&sigma; DES-SN5YR); BAO-only remains underconstrained</td><td>Tracer-specific tensions (e.g., LRG1, LRG3+ELG1) and choice of SN compilation drive wide significance spread</td></tr>\n<tr><td><strong>Supernova Truncation Tests (2026)</strong></td><td>DESI DR2 + Pantheon+ vs. DES-SN5YR vs. recalibrated DES-Dovekie</td><td>Excising low-<em>z</em> SNe collapses the DES-Dovekie signal, but Pantheon+ stays flat (~2&sigma;) and DES-SN5YR keeps a persistent high-<em>z</em> deviation</td><td>Shows calibration systematics strongly affect some compilations without fully explaining every residual deviation</td></tr>\n</tbody>\n</table>\n"
+    },
+    {
+      "id": "CF-35",
+      "slug": "how-ancient-engineers-moved-massive-stone-blocks",
+      "metaTitle": "How Ancient Engineers Moved Massive Stone Blocks",
+      "metaDescription": "Compare sledges, wet-sand friction reduction, ramps, and timber rollers. See what archaeology proves versus experimental reconstructions.",
+      "replaceFirstP": null,
+      "insertBeforeHeading": "<h2>The Bottom Line</h2>",
+      "insertHtml": "\n<h2>Ancient Stone Transport Methods: Physics vs. Archaeological Evidence</h2>\n<p>No single transport technique explains every monument across Egypt, the Levant, and Polynesia. Archaeologists and physicists separate <strong>direct archaeological evidence</strong> (such as surviving wooden sledges, quarry tracks, and tomb reliefs like Djehutihotep) from <strong>experimental demonstrations</strong>—including the <a href=\"https://iop.uva.nl/news/2014/prl-egyptian-pyramids\" target=\"_blank\" rel=\"noopener noreferrer\">2014 University of Amsterdam wet-sand friction study</a> and follow-up 2020 granular-physics experiments by <a href=\"https://www.researchgate.net/publication/341599449_Sliding_on_wet_sand\" target=\"_blank\" rel=\"noopener noreferrer\">Liefferink et al. in <em>Granular Matter</em></a> showing that penetration hardness peaks and sliding friction drops near ~2&ndash;5% water by volume (~4 vol% in their test sand, though the exact optimum varies with grain-size distribution, normal load, and test setup)—and <strong>modern engineering reconstructions</strong> (discussed in <a href=\"https://www.cambridge.org/core/journals/antiquity/article/abs/immutable-laws-of-friction-preparing-and-fitting-stone-blocks-into-the-great-pyramid-of-giza/CD874146AF40155D37CE7CF9417B0755\" target=\"_blank\" rel=\"noopener noreferrer\">Cambridge Antiquity friction analyses</a> and <a href=\"https://gizamedia.rc.fas.harvard.edu/documents/lehner_treasures_032-045.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Harvard Giza Plateau research</a>).</p>\n<table>\n<thead>\n<tr><th>Transport Method</th><th>Core Physical Principle</th><th>Evidence Category</th><th>Where Supported &amp; Key Uncertainties</th></tr>\n</thead>\n<tbody>\n<tr><td><strong>Wooden Sledges</strong></td><td>Distributes multi-ton load over broad runners to prevent sinking into soft ground</td><td>Direct archaeological evidence (surviving sledges, tomb depictions, quarry roads)</td><td>Strongly attested across Pharaonic Egypt; exact crew sizing and lubrication mixes vary by site</td></tr>\n<tr><td><strong>Wet-Sand Friction Reduction</strong></td><td>Small water fraction (~2&ndash;5% vol; ~4% in 2020 test sand) forms capillary bridges that raise penetration hardness and stop ploughing</td><td>Iconographic clue (Djehutihotep relief) + lab physics (UvA 2014 PRL; Liefferink et al. 2020)</td><td>Optimum moisture varies with sand grain size, load, and conditions; over-wetting worsens drag, and quarry-wide use remains debated</td></tr>\n<tr><td><strong>Ramps &amp; Inclined Planes</strong></td><td>Trades vertical lifting force for longer horizontal distance at manageable grades</td><td>Partial archaeological remnants (quarry ramps, mudbrick embankments at Giza/Karnak)</td><td>Supported for lower courses and quarry haulage; exact upper-level geometry (straight, wrap-around, or internal) remains unconfirmed</td></tr>\n<tr><td><strong>Timber Rollers &amp; Rocking Tracks</strong></td><td>Converts sliding friction into lower rolling resistance or shifts center of mass incrementally</td><td>Limited direct evidence; mostly experimental and modern engineering reconstructions</td><td>Plausible on prepared hard tracks for select megaliths (e.g., Roman Baalbek); not proven as a universal pyramid-building method</td></tr>\n</tbody>\n</table>\n"
+    },
+    {
+      "id": "CF-36",
+      "slug": "anthrobots-human-cells-self-assembling-living-machines",
+      "metaTitle": "Anthrobots vs. Xenobots: Human Living Biobots",
+      "metaDescription": "Anthrobots self-assemble from adult human airway cells without gene editing. Compare anthrobots vs. xenobots, lab neuron repair, and limits.",
+      "replaceFirstP": "<p><strong>Anthrobots</strong> are microscopic, multicellular biological constructs self-assembled in the laboratory from adult human lung-derived tracheal epithelial cells without genetic editing, first reported by <a href=\"https://pubmed.ncbi.nlm.nih.gov/38032125/\" target=\"_blank\" rel=\"noopener noreferrer\">Gumuskaya et al. in <em>Advanced Science</em> (2023)</a>. Ranging from roughly 30 to 500 micrometers across, they grow outward-facing cilia that propel them through liquid media and have been observed encouraging neural gap bridging in laboratory cell cultures. Importantly, anthrobots remain early-stage <em>in vitro</em> research tools—not approved medical treatments or clinically validated human therapies.</p>",
+      "insertBeforeHeading": "<h2>What Still Stands Between the Lab and a Clinic</h2>",
+      "insertHtml": "\n<h2>Anthrobots vs. Xenobots: How the Two Living Biobots Compare</h2>\n<p>While both systems emerged from Michael Levin's research group and collaborators, anthrobots differ fundamentally from both the original manually sculpted <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC6994979/\" target=\"_blank\" rel=\"noopener noreferrer\">Xenobots (Kriegman et al., <em>PNAS</em> 2020)</a> and subsequent ciliated frog-cell constructs tested for <a href=\"https://www.pnas.org/doi/10.1073/pnas.2112672118\" target=\"_blank\" rel=\"noopener noreferrer\">kinematic self-replication (Kriegman et al., <em>PNAS</em> 2021)</a>:</p>\n<table>\n<thead>\n<tr><th>Comparison Dimension</th><th>Anthrobots (2023&ndash;2025)</th><th>Xenobots (2020 Construction vs. 2021 Replication Studies)</th></tr>\n</thead>\n<tbody>\n<tr><td><strong>Cell Source</strong></td><td>Adult human tracheal epithelial (lung airway) progenitor cells; no embryonic tissue required</td><td>Embryonic skin and heart progenitor cells (2020) or embryonic epidermal/blastula stem cells (2021) from African clawed frogs (<em>Xenopus laevis</em>)</td></tr>\n<tr><td><strong>Formation Process</strong></td><td>Self-assemble autonomously from single seed cells in extracellular matrix culture without tweezers or gene editing</td><td><strong>2020 v1:</strong> Manually sculpted with micro-forceps and microcautery; <strong>2021 follow-ups:</strong> Self-assembled ciliated spheroids or AI-optimized semi-toroidal shapes</td></tr>\n<tr><td><strong>Structure &amp; Movement</strong></td><td>30&ndash;500 &mu;m spheroids covered in beating cilia; move in linear, circular, or wiggling patterns</td><td>Sub-millimeter to millimeter clusters powered by contracting cardiac cells (2020 v1) or surface cilia (2021 studies)</td></tr>\n<tr><td><strong>Observed Experimental Behavior</strong></td><td>In-vitro motility for ~45&ndash;60 days; superbot clusters bridged scratched human neuron layers in lab dishes</td><td><strong>2020 v1:</strong> Pushed micro-pellets and healed cuts; <strong>2021 PNAS:</strong> Kinematic self-replication by sweeping loose frog stem cells into piles that matured into motile offspring in vitro</td></tr>\n<tr><td><strong>Research Applications Explored</strong></td><td>Patient-specific regenerative biology models, in-vitro tissue repair studies, targeted drug-delivery concepts</td><td>Morphogenesis research, evolutionary design modeling, and controlled in-vitro swarm mechanics</td></tr>\n<tr><td><strong>Current Limitations &amp; Stage</strong></td><td>Strictly in-vitro; no in-vivo human safety, delivery, dosing, or clinical efficacy trials completed</td><td>Amphibian-cell origin limits direct human clinical use; kinematic replication requires dishes supplied with loose stem cells and halts without them</td></tr>\n</tbody>\n</table>\n"
+    },
+    {
+      "id": "CF-37",
+      "slug": "spider-silk-stronger-than-steel-molecular-bond",
+      "metaTitle": "Is Spider Silk Stronger Than Steel or Kevlar?",
+      "metaDescription": "Compare spider dragline silk, high-strength steel, and Kevlar by tensile strength, toughness, density, and stretch using compatible units.",
+      "replaceFirstP": null,
+      "insertBeforeHeading": "<h2>Conclusion</h2>",
+      "insertHtml": "\n<h2>Spider Dragline Silk vs. High-Strength Steel vs. Kevlar: Compatible Metrics</h2>\n<p>Saying \"spider silk is stronger than steel\" without specifying the metric, species, or material grade is misleading. In materials science, <strong>tensile strength</strong> measures maximum stress before breaking (GPa), <strong>strength-to-weight ratio</strong> divides strength by density, and <strong>toughness</strong> measures total energy absorbed before fracture (MJ/m&sup3;). Traceable benchmark datasets cited in <a href=\"https://www.nature.com/articles/35069000\" target=\"_blank\" rel=\"noopener noreferrer\">Vollrath &amp; Knight (<em>Nature</em>, 2001)</a> and the <a href=\"https://onlinelibrary.wiley.com/doi/10.1002/advs.202103965\" target=\"_blank\" rel=\"noopener noreferrer\">2022 <em>Advanced Science</em> spider-silk artificial fiber review</a> show that major ampullate (dragline) silk trails Kevlar 49 in raw tensile strength and does not universally beat specialty high-tensile steel in absolute stress; its signature advantage is combining low density with extreme extensibility and fracture toughness.</p>\n<table>\n<thead>\n<tr><th>Material (Specified Species / Grade)</th><th>Tensile Strength (GPa)</th><th>Extensibility / Strain at Break (%)</th><th>Toughness (MJ/m&sup3;)</th><th>Density (g/cm&sup3;)</th><th>Key Limitation / Test Caveat</th></tr>\n</thead>\n<tbody>\n<tr><td><strong><em>Araneus diadematus</em> Dragline Silk</strong> (major ampullate benchmark)</td><td>1.1 GPa</td><td>27%</td><td>160 MJ/m&sup3;</td><td>~1.3 g/cm&sup3;</td><td>Varies with reeling speed, temperature, humidity, and water-induced supercontraction</td></tr>\n<tr><td><strong><em>Caerostris darwini</em> Dragline Silk</strong> (Darwin's bark spider)</td><td>~1.65 GPa</td><td>~52%</td><td>~350 MJ/m&sup3; (up to ~520 MJ/m&sup3; max)</td><td>~1.3 g/cm&sup3;</td><td>Upper-end biological outlier; not representative of all spider species or non-dragline silks</td></tr>\n<tr><td><strong>High-Tensile Steel</strong> (benchmark grade)</td><td>1.5 GPa</td><td>0.8%</td><td>6 MJ/m&sup3;</td><td>~7.8 g/cm&sup3;</td><td>~6&times; denser than silk (lower specific strength); far stiffer (Young's modulus ~200 GPa)</td></tr>\n<tr><td><strong>Kevlar 49</strong> (commercial para-aramid benchmark)</td><td>3.6 GPa</td><td>2.7%</td><td>50 MJ/m&sup3;</td><td>~1.44 g/cm&sup3;</td><td>Exceeds dragline silk in raw tensile strength and stiffness (~112 GPa), but breaks at much lower stretch</td></tr>\n</tbody>\n</table>\n"
+    },
+    {
+      "id": "CF-38",
+      "slug": "why-astronauts-age-slower-time-dilation-explained",
+      "metaTitle": "Why Astronauts Age Slower: ISS, Moon & Mars Clocks",
+      "metaDescription": "Compare relativistic clock rates on the ISS, Moon, and Mars in ms/year using NIST and NASA physics, separating velocity from gravity effects.",
+      "replaceFirstP": null,
+      "insertBeforeHeading": "<h2>Conclusion</h2>",
+      "insertHtml": "\n<h2>ISS vs. Moon vs. Mars: Relativistic Clock-Rate Comparison</h2>\n<p>Comparing clock rates across Low Earth Orbit, the Moon, and Mars is only physically meaningful when you specify the <strong>reference clock</strong>, <strong>coordinate framework</strong>, and whether both <strong>velocity time dilation</strong> (special relativity) and <strong>gravitational time dilation</strong> (general relativity) are included. These are measurable physical offsets in atomic proper time—not subjective human time perception. Using <a href=\"https://www.nist.gov/news-events/news/2024/08/what-time-it-moon\" target=\"_blank\" rel=\"noopener noreferrer\">NIST's 2024 lunar clock framework</a>, <a href=\"https://www.nist.gov/news-events/news/2025/12/what-time-it-mars-nist-physicists-have-answer\" target=\"_blank\" rel=\"noopener noreferrer\">NIST's December 2025 Mars clock calculation</a>, and <a href=\"https://www.nasa.gov/wp-content/uploads/2016/05/np-2015-04-021-jsc_fundamental_physics-iss-mini-book-508.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">NASA ISS fundamental physics</a>, all annual figures below are normalized to one <strong>Earth year (365.25 Earth days)</strong>:</p>\n<table>\n<thead>\n<tr><th>Location &amp; Physical Conditions</th><th>Reference Clock &amp; Coordinate Frame</th><th>Daily Offset (&mu;s/day)</th><th>Annualized Offset (ms / Earth year, 365.25 d)</th><th>Calculation Basis, Velocity vs. Gravity &amp; Variations</th></tr>\n</thead>\n<tbody>\n<tr><td><strong>ISS Orbit</strong> (circular model: 400&ndash;420 km altitude, ~7.67&ndash;7.66 km/s)</td><td>Ideal clock on Earth's sea-level geoid (Terrestrial Time / geocentric frame)</td><td>&approx; &minus;24.7 to &minus;24.5 &mu;s/day (slower)</td><td>&approx; &minus;9.04 to &minus;8.95 ms / Earth year</td><td>Calculated from &minus;<em>v</em>&sup2;/(2<em>c</em>&sup2;) &approx; &minus;28.30 &mu;s/day (velocity) + (<em>GM</em>/<em>R</em><sub>E</sub> &minus; <em>GM</em>/<em>r</em>)/<em>c</em>&sup2; &approx; +3.55 &mu;s/day (gravity at 400 km); varies slightly with reboost altitude</td></tr>\n<tr><td><strong>Lunar Surface</strong> (Moon's selenoid)</td><td>Earth's geoid (Earth&ndash;Moon center-of-mass frame; Ashby &amp; Patla, NIST 2024)</td><td>+56.02 &mu;s/day (faster, orbit-averaged)</td><td>&approx; +20.46 ms / Earth year</td><td>Includes weaker lunar gravitational potential and lunar orbital motion averaged over one lunar orbit</td></tr>\n<tr><td><strong>Martian Surface</strong> (Mars's areoid)</td><td>Earth's geoid (Solar System Barycenter Coordinates; Ashby &amp; Patla, NIST Dec 2025)</td><td>+477 &mu;s/day average (varies by up to &plusmn;226 &mu;s/day)</td><td>&approx; +174.2 ms / Earth year (average)</td><td>Includes Mars gravity, solar potential, and 4-body Sun&ndash;Earth&ndash;Moon&ndash;Mars motion; instantaneous daily rate swings up to &plusmn;226 &mu;s/day across Mars's eccentric orbit</td></tr>\n</tbody>\n</table>\n"
+    }
+  ],
+  "donorLinks": [
+    {
+      "id": "DL-34A",
+      "targetId": "CF-34",
+      "donorSlug": "james-webb-telescope-discoveries-changing-astronomy",
+      "targetSlug": "dark-energy-weakening-desi-evidence-explained",
+      "anchorText": "DESI dark energy evidence",
+      "insertBeforeHeading": "<h2>The Long-Term Scientific Impact</h2>",
+      "snippet": "<p>Alongside JWST's early-galaxy observations, large ground-based sky surveys are testing cosmic expansion directly through <a href=\"/article/dark-energy-weakening-desi-evidence-explained\">DESI dark energy evidence</a> across millions of distant galaxies.</p>",
+      "reason": "Connects JWST cosmology cluster to CF-34 dark energy debate."
+    },
+    {
+      "id": "DL-34B",
+      "targetId": "CF-34",
+      "donorSlug": "big-bang-explosion-myth-space-expansion",
+      "targetSlug": "dark-energy-weakening-desi-evidence-explained",
+      "anchorText": "evolving dark energy",
+      "insertBeforeHeading": "<h2>Conclusion</h2>",
+      "snippet": "<p>Whether that accelerating stretch stays constant over cosmic time is now a central debate in cosmology as researchers evaluate new claims of <a href=\"/article/dark-energy-weakening-desi-evidence-explained\">evolving dark energy</a> from galaxy-clustering surveys.</p>",
+      "reason": "Connects cosmic expansion explainer directly to CF-34."
+    },
+    {
+      "id": "DL-35A",
+      "targetId": "CF-35",
+      "donorSlug": "ancient-technologies-surprisingly-advanced-engineering",
+      "targetSlug": "how-ancient-engineers-moved-massive-stone-blocks",
+      "anchorText": "ancient stone transport",
+      "insertBeforeHeading": "<h2>Frequently Asked Questions</h2>",
+      "snippet": "<p>That same empirical mastery of materials and mechanics also shaped <a href=\"/article/how-ancient-engineers-moved-massive-stone-blocks\">ancient stone transport</a>, where builders combined wooden sledges, controlled friction, and earthen ramps to move multi-ton monoliths.</p>",
+      "reason": "Connects ancient engineering roundup to CF-35 megalith physics."
+    },
+    {
+      "id": "DL-35B",
+      "targetId": "CF-35",
+      "donorSlug": "civilisation-invented-wheel-not-used-transport-first",
+      "targetSlug": "how-ancient-engineers-moved-massive-stone-blocks",
+      "anchorText": "moving massive stones",
+      "insertBeforeHeading": "<h2>Conclusion</h2>",
+      "snippet": "<p>Even long after wheeled carts appeared, early builders still relied on sledges and prepared haulage tracks for <a href=\"/article/how-ancient-engineers-moved-massive-stone-blocks\">moving massive stones</a> that would have snapped wooden axles.</p>",
+      "reason": "Connects ancient transport history to CF-35 sledges vs. rollers."
+    },
+    {
+      "id": "DL-36A",
+      "targetId": "CF-36",
+      "donorSlug": "ai-biology-data-bottleneck-virtual-cell-models-explained",
+      "targetSlug": "anthrobots-human-cells-self-assembling-living-machines",
+      "anchorText": "human-cell anthrobots",
+      "insertBeforeHeading": "<h2>What Are the Limits of This Evidence?</h2>",
+      "snippet": "<p>Predicting how cells self-organize outside their native tissue context is equally central to synthetic morphogenesis experiments such as <a href=\"/article/anthrobots-human-cells-self-assembling-living-machines\">human-cell anthrobots</a> grown from adult airway cells.</p>",
+      "reason": "Routes authority from indexed AI-biology article to Crawled-not-indexed CF-36."
+    },
+    {
+      "id": "DL-36B",
+      "targetId": "CF-36",
+      "donorSlug": "3d-printed-human-organs-explained",
+      "targetSlug": "anthrobots-human-cells-self-assembling-living-machines",
+      "anchorText": "self-assembling anthrobots",
+      "insertBeforeHeading": "<h2>How Long Until You Could Actually Get a Printed Organ</h2>",
+      "snippet": "<p>Alongside bioprinting whole scaffolds, developmental biologists are studying whether <a href=\"/article/anthrobots-human-cells-self-assembling-living-machines\">self-assembling anthrobots</a> can reveal how human cells organize and repair tissue in vitro without external scaffolds.</p>",
+      "reason": "Connects regenerative biotech cluster to Crawled-not-indexed CF-36."
+    },
+    {
+      "id": "DL-37A",
+      "targetId": "CF-37",
+      "donorSlug": "technology-behind-self-healing-materials-polymer-chains",
+      "targetSlug": "spider-silk-stronger-than-steel-molecular-bond",
+      "anchorText": "spider dragline silk",
+      "insertBeforeHeading": "<h2>Conclusion</h2>",
+      "snippet": "<p>Engineers designing resilient synthetic polymers frequently benchmark fracture energy against natural benchmarks like <a href=\"/article/spider-silk-stronger-than-steel-molecular-bond\">spider dragline silk</a>, which pairs crystalline strength with high stretch.</p>",
+      "reason": "Connects self-healing polymer science to CF-37."
+    },
+    {
+      "id": "DL-37B",
+      "targetId": "CF-37",
+      "donorSlug": "networked-metamaterials-absorb-impacts",
+      "targetSlug": "spider-silk-stronger-than-steel-molecular-bond",
+      "anchorText": "spider silk toughness",
+      "insertBeforeHeading": "<h2>From Protective Armor to Acoustic Lenses</h2>",
+      "snippet": "<p>Distributing impact energy across hierarchical structures mirrors the molecular strategy behind <a href=\"/article/spider-silk-stronger-than-steel-molecular-bond\">spider silk toughness</a>, where flexible protein chains absorb shock before crystalline regions fail.</p>",
+      "reason": "Connects impact-absorbing metamaterials to CF-37."
+    },
+    {
+      "id": "DL-38A",
+      "targetId": "CF-38",
+      "donorSlug": "mit-diamond-quantum-sensor-navigation-without-gps",
+      "targetSlug": "why-astronauts-age-slower-time-dilation-explained",
+      "anchorText": "relativistic time dilation",
+      "insertBeforeHeading": "<h2>Toward Chip-Scale Quantum Navigation Across Air, Sea, and Space</h2>",
+      "snippet": "<p>Precision timing across orbital and interplanetary navigation systems must also account for <a href=\"/article/why-astronauts-age-slower-time-dilation-explained\">relativistic time dilation</a> between Earth, lunar, and Martian clocks.</p>",
+      "reason": "Connects GPS/quantum-navigation article to CF-38 without duplicating existing GPS/Voyager links."
+    },
+    {
+      "id": "DL-38B",
+      "targetId": "CF-38",
+      "donorSlug": "mars-earth-communication-delay-explained",
+      "targetSlug": "why-astronauts-age-slower-time-dilation-explained",
+      "anchorText": "astronaut time dilation",
+      "insertBeforeHeading": "<h2>Conclusion</h2>",
+      "snippet": "<p>Synchronizing autonomous deep-space clocks across Mars and Earth also requires accounting for <a href=\"/article/why-astronauts-age-slower-time-dilation-explained\">astronaut time dilation</a> and planetary gravitational offsets measured in microseconds per day.</p>",
+      "reason": "Connects Earth-Mars communications article to CF-38 ISS/Moon/Mars clock comparison."
+    }
+  ]
+}
