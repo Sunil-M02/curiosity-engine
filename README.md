@@ -1,96 +1,23 @@
-# Curiosity Engine 🚀  
-An AI-powered workflow engine for SEO automation, market research, and developer productivity.
+# CuriosityFields — December 19, 2026 SEO Optimization Batch (`CF-34`–`CF-38`)
 
-## 🔍 Overview
-Curiosity Engine is a practical framework designed to integrate AI tools like Claude, GPT, and GitHub Copilot into real-world workflows.
+Safe, idempotent, slug-based patch package for `Sunil-M02/curiosity-engine` covering **only** `CF-34`, `CF-35`, `CF-36`, `CF-37`, and `CF-38` plus 10 verified contextual incoming internal links.
 
-It focuses on solving high-impact problems:
-- SEO automation (EEAT, AEO, GEO aligned content workflows)
-- Market research & competitive analysis
-- Developer productivity & prompt optimization
-- Structured long-form reasoning using LLMs
+## Quick Start (From Repository Root on `feat/seo-dec19-cf34-cf38`)
 
----
+1. Copy `scripts/apply-dec19-seo-optimizations.mjs` and `scripts/dec19_seo_patch_data.json` into your repository's `scripts/` directory.
+2. Preview changes without modifying any files:
+   ```bash
+   node scripts/apply-dec19-seo-optimizations.mjs --dry-run
+   ```
+3. Apply the patch to `src/data/articles.ts`:
+   ```bash
+   node scripts/apply-dec19-seo-optimizations.mjs
+   ```
+4. Verify idempotency, whitespace hygiene, and production build:
+   ```bash
+   node scripts/apply-dec19-seo-optimizations.mjs --dry-run
+   git diff --check
+   npm run build
+   ```
 
-## ⚡ Key Features
-- AI-powered content generation workflows (SEO-first)
-- Keyword clustering & topic mapping frameworks
-- Prompt engineering templates for high-quality outputs
-- Token optimization strategies for cost-efficient AI usage
-- Reusable workflows for research and analysis
-
----
-
-## 🛠️ Use Cases
-
-### 1. SEO Automation
-- Generate EEAT-compliant blog content
-- Build topical authority clusters
-- Optimize for AI Overviews (AEO)
-
-### 2. Market Research
-- Competitor analysis using LLMs
-- Industry trend extraction
-- Structured research summaries
-
-### 3. Developer Productivity
-- AI-assisted debugging & code generation
-- Prompt engineering workflows
-- Documentation automation
-
----
-
-## 🧪 Current Status
-This project is actively evolving with ongoing experiments and workflow improvements.
-
-Recent focus areas:
-- Reducing token usage while improving output quality
-- Enhancing long-context reasoning workflows
-- Building reusable AI pipelines
-
----
-
-## 🚀 Roadmap
-- [ ] CLI tool for workflow execution
-- [ ] Web interface for non-technical users
-- [ ] Prebuilt SEO automation modules
-- [ ] Open prompt library for developers & marketers
-
----
-
-## 🤝 Contribution
-This project is open for collaboration. If you're working on AI + SEO or developer workflows, feel free to contribute.
-
----
-
-## 📌 Why This Project Matters
-Most AI tools are powerful but fragmented.
-
-Curiosity Engine aims to bridge that gap by creating:
-- Structured workflows instead of one-off prompts
-- Repeatable systems instead of manual effort
-- Practical use cases instead of theoretical demos
-
----
-
-## 🔗 Repository
-https://github.com/Sunil-M02/curiosity-engine
-
-## 🚀 Recent Updates
-- Added structured AI workflows
-- Improved SEO automation framework
-- Enhanced research workflows
-
-## 🧠 Core Philosophy
-- Systems > prompts
-- Workflows > one-time outputs
-
-## 🧠 Prompt Library
-
-This repository includes a growing collection of reusable AI prompts:
-
-- SEO content generation prompts
-- AI research frameworks
-- Workflow-based prompt systems
-
-These prompts are designed for real-world use cases and optimized for quality and efficiency.
+See `IMPLEMENTATION_MANIFEST.md`, `DEC19_CHANGE_REPORT.md`, `DEC19_RESEARCH_REFERENCES.md`, and `GITHUB_DESKTOP_INSTRUCTIONS.md` for complete audit, citation, and pull-request details.
