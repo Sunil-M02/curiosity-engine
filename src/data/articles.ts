@@ -358,7 +358,7 @@ export const articles: Article[] = [
 
 <h2>Spray-On Safety for Cardboard, Fabrics, Foam, and Devices</h2>
 
-<p>Because the formulation applies cleanly by spraying, the team successfully protected everyday flammable materials including cardboard, textiles, and foam. Combining moisture resistance, bending durability, and strong self-extinguishing chemistry echoes broader resilience engineering across <a href="https://www.curiosityfields.com/article/networked-metamaterials-absorb-impacts">networked metamaterials</a>, <a href="https://www.curiosityfields.com/article/vitamin-b12-catalyst-zinc-air-battery">vitamin B12 batteries</a>, <a href="https://www.curiosityfields.com/article/bismuth-sulfide-solar-charge-recombination">next-gen solar films</a>, and <a href="https://www.curiosityfields.com/article/long-duration-energy-storage-grid-resilience-illinois">long-duration grid storage</a>.</p>
+<p>Because the formulation applies cleanly by spraying, the team successfully protected everyday flammable materials including cardboard, textiles, and foam. Combining moisture resistance, bending durability, and strong self-extinguishing chemistry echoes broader resilience engineering across <a href="https://www.curiosityfields.com/article/networked-metamaterials-absorb-impacts">networked metamaterials</a>, <a href="https://www.curiosityfields.com/article/vitamin-b12-catalyst-zinc-air-battery">vitamin B12 batteries</a>, <a href="https://www.curiosityfields.com/article/bismuth-sulfide-solar-charge-recombination">next-gen solar films</a>, and <a href="https://www.curiosityfields.com/article/long-duration-energy-storage-grid-resilience-blackouts">long-duration grid storage</a>.</p>
 
 <h2>Frequently Asked Questions</h2>
 
@@ -2187,7 +2187,7 @@ export const articles: Article[] = [
 
 <h2>Pairing Catalysts With Microbes for Future Water Plants</h2>
 
-<p>Building on earlier hydrogen-delivery membranes that feed pollutant-degrading microbes, the researchers are now testing hybrid reactors combining palladium nanoparticles with live bacteria so chemical and biological pathways reinforce each other. That modular approach echoes emerging engineering across <a href="https://www.curiosityfields.com/article/bismuth-sulfide-solar-charge-recombination">next-gen solar films</a>, <a href="https://www.curiosityfields.com/article/light-controlled-gene-editing-crispr-spatial-precision">light-controlled gene editing</a>, <a href="https://www.curiosityfields.com/article/long-duration-energy-storage-grid-resilience-illinois">long-duration grid storage</a>, and <a href="https://www.curiosityfields.com/article/networked-metamaterials-absorb-impacts">networked metamaterials</a>.</p>
+<p>Building on earlier hydrogen-delivery membranes that feed pollutant-degrading microbes, the researchers are now testing hybrid reactors combining palladium nanoparticles with live bacteria so chemical and biological pathways reinforce each other. That modular approach echoes emerging engineering across <a href="https://www.curiosityfields.com/article/bismuth-sulfide-solar-charge-recombination">next-gen solar films</a>, <a href="https://www.curiosityfields.com/article/light-controlled-gene-editing-crispr-spatial-precision">light-controlled gene editing</a>, <a href="https://www.curiosityfields.com/article/long-duration-energy-storage-grid-resilience-blackouts">long-duration grid storage</a>, and <a href="https://www.curiosityfields.com/article/networked-metamaterials-absorb-impacts">networked metamaterials</a>.</p>
 
 <h2>Frequently Asked Questions</h2>
 
@@ -3393,7 +3393,7 @@ export const articles: Article[] = [
     tags: ["Hydrogen Fuel Cells","Dual-Atom Catalysts","Dual-Sabatier Optima","Clean Energy","Tohoku University"],
     content: `<p class="lead">Chemists led by Tohoku University's Advanced Institute for Materials Research (WPI-AIMR) have overturned a long-standing catalyst design rule by showing that paired metal atoms do not follow the classic single-peak volcano model, according to a <a href="https://www.sciencedaily.com/releases/2026/11/261130075031.htm" target="_blank" rel="noopener noreferrer">December 4, 2026 Tohoku University report</a> in Angewandte Chemie International Edition (DOI: 10.1002/anie.8386838). By analyzing more than 200 dual-atom catalysts with machine learning and microkinetic simulations, the team uncovered a two-peak activity pattern called dual-Sabatier optima that could help replace expensive platinum in hydrogen fuel cells.</p>
 
-<p>Hydrogen fuel cells generate clean electricity with water as their main exhaust, yet commercial stacks still depend heavily on scarce platinum to speed up the oxygen reduction reaction (ORR). Breaking free from precious-metal bottlenecks parallels clean-tech materials advances across <a href="https://www.curiosityfields.com/article/long-duration-energy-storage-grid-resilience-illinois">long-duration energy storage</a>, <a href="https://www.curiosityfields.com/article/bismuth-sulfide-solar-charge-recombination">solar charge physics</a>, and <a href="https://www.curiosityfields.com/article/ultrathin-multiferroic-films-eliminate-dead-layers-ai-chips">ultrathin multiferroic films</a>.</p>
+<p>Hydrogen fuel cells generate clean electricity with water as their main exhaust, yet commercial stacks still depend heavily on scarce platinum to speed up the oxygen reduction reaction (ORR). Breaking free from precious-metal bottlenecks parallels clean-tech materials advances across <a href="https://www.curiosityfields.com/article/long-duration-energy-storage-grid-resilience-blackouts">long-duration energy storage</a>, <a href="https://www.curiosityfields.com/article/bismuth-sulfide-solar-charge-recombination">solar charge physics</a>, and <a href="https://www.curiosityfields.com/article/ultrathin-multiferroic-films-eliminate-dead-layers-ai-chips">ultrathin multiferroic films</a>.</p>
 
 <h2>Why Paired Atoms Defy the Classic Single-Peak Volcano Rule</h2>
 
@@ -4665,7 +4665,7 @@ export const articles: Article[] = [
     tags: ["lunar agriculture","Moon bases","NASA","vermicompost","space food"],
     content: `<p class="lead">Future astronauts could cultivate nutritious potatoes directly in lunar soil by mixing Moon dust with 30 percent organic vermicompost, according to NASA-funded Oregon State University research posted on <a href="https://www.biorxiv.org/content/10.64898/2026.02.23.707481v2" target="_blank" rel="noopener noreferrer">bioRxiv</a> (DOI: <a href="https://doi.org/10.64898/2026.02.23.707481" target="_blank" rel="noopener noreferrer">10.64898/2026.02.23.707481</a>) and reported by <a href="https://www.sciencedaily.com/releases/2026/12/261201005903.htm" target="_blank" rel="noopener noreferrer">ScienceDaily</a>. Testing five simulated lunar soils, botanists David Handy, Aymeric Goyer, and colleagues showed that while raw regolith stunts plant growth, a 70:30 regolith-to-compost blend yields tubers matching Earth-grown controls without elevating bitter glycoalkaloid toxins.</p>
 
-<p>Establishing permanent lunar habitats under NASA's Artemis program will require producing fresh calories locally rather than shipping every meal from Earth. Yet Moon dust, known as regolith, is a harsh, sterile mineral powder formed by micrometeorite impacts, solar wind, and cosmic radiation rather than biological weathering. Designing resilient closed-loop habitats sits alongside space engineering advances like <a href="https://www.curiosityfields.com/article/autonomous-caltech-robot-assembles-truss-structures-orbit">autonomous orbital robots</a> and <a href="https://www.curiosityfields.com/article/long-duration-energy-storage-grid-resilience-illinois">long-duration storage</a>.</p>
+<p>Establishing permanent lunar habitats under NASA's Artemis program will require producing fresh calories locally rather than shipping every meal from Earth. Yet Moon dust, known as regolith, is a harsh, sterile mineral powder formed by micrometeorite impacts, solar wind, and cosmic radiation rather than biological weathering. Designing resilient closed-loop habitats sits alongside space engineering advances like <a href="https://www.curiosityfields.com/article/autonomous-caltech-robot-assembles-truss-structures-orbit">autonomous orbital robots</a> and <a href="https://www.curiosityfields.com/article/long-duration-energy-storage-grid-resilience-blackouts">long-duration storage</a>.</p>
 
 <h2>Turning Sterile Moon Dust Into Productive Farmland</h2>
 
@@ -5286,7 +5286,7 @@ export const articles: Article[] = [
     tags: ["zinc-air battery","vitamin B12","energy storage","electrocatalyst","clean energy"],
     content: `<p class="lead">Chemists at the University of Cordoba have built a rechargeable zinc-air battery that uses vitamin B12 anchored to carbon nanotubes as its air-electrode catalyst, completing up to 250 charge and discharge cycles without flammable electrolytes, according to research published in the <a href="https://pubs.rsc.org/ta/article/14/50/34201/1280936/A-vitamin-B12-based-air-electrode-for-high" target="_blank" rel="noopener noreferrer">Journal of Materials Chemistry A</a> (DOI: <a href="https://doi.org/10.1039/d6ta02773c" target="_blank" rel="noopener noreferrer">10.1039/d6ta02773c</a>). By demonstrating that a natural biomolecule can drive both oxygen reduction and oxygen evolution reactions, the prototype points toward safer, recyclable alternatives to conventional lithium-ion storage.</p>
 
-<p>Lithium-ion batteries dominate portable electronics and electric vehicles, yet mining lithium, cobalt, and nickel carries steep environmental and supply-chain costs while organic liquid electrolytes pose fire hazards. Zinc-air batteries offer an appealing alternative: zinc is abundant and recyclable, water-based electrolytes are nonflammable, and drawing oxygen directly from ambient air cuts internal battery weight. Expanding clean storage chemistries complements wider grid efforts in <a href="https://www.curiosityfields.com/article/long-duration-energy-storage-grid-resilience-illinois">long-duration storage</a> and <a href="https://www.curiosityfields.com/article/flux-mediated-ligand-exchange-tunable-metal-organic-framework-glass">tunable MOF glass</a>.</p>
+<p>Lithium-ion batteries dominate portable electronics and electric vehicles, yet mining lithium, cobalt, and nickel carries steep environmental and supply-chain costs while organic liquid electrolytes pose fire hazards. Zinc-air batteries offer an appealing alternative: zinc is abundant and recyclable, water-based electrolytes are nonflammable, and drawing oxygen directly from ambient air cuts internal battery weight. Expanding clean storage chemistries complements wider grid efforts in <a href="https://www.curiosityfields.com/article/long-duration-energy-storage-grid-resilience-blackouts">long-duration storage</a> and <a href="https://www.curiosityfields.com/article/flux-mediated-ligand-exchange-tunable-metal-organic-framework-glass">tunable MOF glass</a>.</p>
 
 <h2>How Vitamin B12 Unlocks Rechargeable Zinc-Air Cycling</h2>
 
@@ -6001,7 +6001,7 @@ export const articles: Article[] = [
 
 <p>Autonomous soft machines built from nonreciprocal filaments could eventually navigate rubble, burrow through granular soil, or inspect tight industrial pipes without fragile tethers. In space and extreme environments, decentralized mechanical intelligence could complement <a href="https://www.curiosityfields.com/article/autonomous-caltech-robot-assembles-truss-structures-orbit">autonomous orbital robots</a> that must operate reliably far from human operators.</p>
 
-<p>The percolation findings also resonate far beyond robotics. Biological tissues such as epithelial cell sheets and cytoskeletal gels are natural active solids where molecular motors pull against neighboring fibers. Understanding why boosting local motor activity fails without a connected percolation pathway helps explain how living tissues coordinate collective shape changes during development or wound healing, and may inform neuromorphic hardware alongside <a href="https://www.curiosityfields.com/article/ultrathin-multiferroic-films-eliminate-dead-layers-ai-chips">ultrathin multiferroic films</a>, <a href="https://www.curiosityfields.com/article/flux-mediated-ligand-exchange-tunable-metal-organic-framework-glass">tunable MOF glass</a>, and <a href="https://www.curiosityfields.com/article/long-duration-energy-storage-grid-resilience-illinois">long-duration storage</a>.</p>
+<p>The percolation findings also resonate far beyond robotics. Biological tissues such as epithelial cell sheets and cytoskeletal gels are natural active solids where molecular motors pull against neighboring fibers. Understanding why boosting local motor activity fails without a connected percolation pathway helps explain how living tissues coordinate collective shape changes during development or wound healing, and may inform neuromorphic hardware alongside <a href="https://www.curiosityfields.com/article/ultrathin-multiferroic-films-eliminate-dead-layers-ai-chips">ultrathin multiferroic films</a>, <a href="https://www.curiosityfields.com/article/flux-mediated-ligand-exchange-tunable-metal-organic-framework-glass">tunable MOF glass</a>, and <a href="https://www.curiosityfields.com/article/long-duration-energy-storage-grid-resilience-blackouts">long-duration storage</a>.</p>
 
 <p>Still, the researchers note practical engineering limits before table-top prototypes become field-ready robots. Current demonstrations rely on macroscopic rods, rubber bands, and wired or battery-powered miniature motors, as detailed in the <a href="https://arxiv.org/abs/2510.14725" target="_blank" rel="noopener noreferrer">PNAS study preprint</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/41824502/" target="_blank" rel="noopener noreferrer">PubMed record</a>. Miniaturizing nonreciprocal actuation into chemical, pneumatic, or micro-electromechanical materials without sacrificing power density remains an active frontier.</p>
 
@@ -12198,6 +12198,8 @@ export const articles: Article[] = [
 
 <p>Neuroscientists Loren Frank and Shantanu Jadhav note that researchers are still mapping how neuromodulators like dopamine decide which trial gets tagged. Alongside <a href="https://www.curiosityfields.com/article/light-controlled-gene-editing-crispr-spatial-precision">precision molecular interventions</a> and <a href="https://www.curiosityfields.com/article/ai-model-safety-reports-disclosure-gap-explained">transparent clinical validation</a>, closed-loop stimulation that dampens pathological waking ripples after trauma could help prevent intrusive memories in post-traumatic stress disorder (PTSD).</p>
 
+
+<p>Disruptions in memory-linked brain circuits can also show up as mood shifts years before cognitive decline, as seen in research on <a href="/article/brain-tau-depression-before-memory-loss">brain tau buildup and depression before memory loss</a>.</p>
 <h2>Frequently Asked Questions</h2>
 <h3>What is a hippocampal sharp-wave ripple (SPW-R)?</h3>
 <p>A sharp-wave ripple is a synchronous, high-frequency electrical oscillation (150 to 250 hertz) lasting 50 to 100 milliseconds in the hippocampus. During a ripple, thousands of neurons fire together to replay compressed sequences of past experiences at 10 to 20 times their original waking speed.</p>
@@ -12688,6 +12690,8 @@ export const articles: Article[] = [
 
 <p>The central engineering hurdle over the next decade is no longer proving that light can be squeezed below a single nanometer. Instead, materials scientists must lock mobile surface adatoms into stable, reproducible arrays so that atomic-scale optical traps move from cryogenic laboratory microscopes into mass-manufactured photonic integrated circuits.</p>
 
+
+<p>Complementing atomic-scale light confinement in space, ultrafast lasers are now pushing temporal resolution with <a href="/article/300-attosecond-hard-x-ray-pulses-focus-power-electron-motion">300-attosecond hard X-ray pulses that track electron motion</a>.</p>
 <h2>Frequently Asked Questions</h2>
 <h3>How can photonic materials focus light smaller than its wavelength?</h3>
 <p>Photonic materials bypass the classical diffraction limit by converting free-space photons into hybrid light-matter quasiparticles such as surface plasmon polaritons or phonon polaritons. Because the electromagnetic energy binds to oscillating electrons or crystal lattice vibrations at a material's surface, its spatial footprint shrinks to the scale of the underlying atomic structure.</p>
@@ -17070,12 +17074,12 @@ export const articles: Article[] = [
     id: "why-paper-cuts-hurt-more-than-larger-wounds-nerve-density",
     slug: "why-paper-cuts-hurt-more-than-larger-wounds-nerve-density",
     title: "Why Paper Cuts Hurt More Than Larger Wounds: The Nerve Density Explanation",
-    metaTitle: "Why Paper Cuts Hurt So Much: Pain Receptors and Nerve Density",
+    metaTitle: "Why Paper Cuts Hurt So Much: Nerve & Brain Science",
     excerpt:
       "Of all the minor injuries a person can suffer, few produce as much disproportionate pain as a paper cut on the fingertip. The biology behind it is more interesting than you might expect.",
-    metaDescription: "Fingertips contain more pain receptors per cm² than anywhere on the body and paper cuts penetrate at the precise depth. Here's the neuroscience of why they sting so much.",
+    metaDescription: "Fingertips have a pain fovea in the brain, not just dense nerves. Learn how A-delta fibers, shallow depth, and constant flexing make paper cuts sting.",
     content: `
-    <p class="lead">A tiny cut from a sheet of paper hurts more than most injuries. That's not your imagination. The fingertips contain some of the highest concentrations of nociceptors (sensory nerve endings that detect pain, pressure, and heat) anywhere in the human body. When a paper edge slices through this tissue, it cuts directly into this dense nerve bed while staying too shallow to trigger the body's strongest analgesic responses.</p>
+    <p class="lead">A tiny cut from a sheet of paper hurts far more than many larger wounds, and the explanation involves both your skin and your brain. Contrary to a popular myth, fingertips do not actually have the highest density of pain nerve endings on the body; instead, they combine densely packed touch receptors with an unusually sharp cortical "pain fovea" in the primary somatosensory cortex (S1), while a shallow paper slice exposes fast-firing A-delta and C pain fibers without triggering deep-wound clotting or strong analgesic suppression.</p>
     <p>The result is a wound that fires pain signals continuously, stays open in a mechanically active location, and gets re-irritated with every movement. It's not that the cut is serious. It's that your nervous system treats this specific type of injury in a way that amplifies the experience.</p>
     <h2>Why the Fingertips Are a Pain Hotspot</h2>
     <p>The human fingertip has roughly 2,500 mechanoreceptors per square centimeter, far more than the palm, forearm, or upper arm. This density exists for precision: it's what lets you feel the edge of a page, thread a needle, or sense temperature through a glass.</p>
@@ -17111,7 +17115,22 @@ export const articles: Article[] = [
     <h2>Conclusion</h2>
     <p>Paper cuts hurt as much as they do because they exploit every mechanical disadvantage the fingertip has: maximum nerve density, minimum healing response, and constant mechanical exposure. The pain isn't disproportionate to the biology. It's exactly proportionate, which is both reassuring and unhelpful when you're trying to type through one.</p>
     <p>Understanding pain this way is part of a larger story about how the nervous system interprets injury. The same framework helps explain why <a href="https://www.curiosityfields.com/article/multitasking-neurologically-impossible-brain-task-switching">multitasking under stress feels cognitively painful</a> and why <a href="https://www.curiosityfields.com/article/what-happens-to-human-body-after-one-year-in-space">the human body adapts so dramatically to extreme environments like space</a>. Pain, attention, and physical stress all run through the same nervous system.</p>
-    <h2>Frequently Asked Questions</h2>
+
+<h2>Paper Cut vs. Deeper Skin Wound: Why Shallow Hurts More</h2>
+<p>Pain research published in <em>Annals of Neurology</em> (Mancini et al., NIH/PMC) demonstrated that fingertip spatial pain acuity is far higher than on the back of the hand even though intraepidermal nerve fiber density is actually lower at the fingertips—pointing to fine-grained cortical mapping in the brain as a major amplifier. Combined with the firing profile of myelinated A-delta fibers (sharp, immediate sting) and unmyelinated C-fibers (lingering ache, per NIH StatPearls), a shallow fingertip slice punches well above its physical size.</p>
+<table>
+<thead>
+<tr><th>Factor</th><th>Fingertip Paper Cut</th><th>Deeper Cut (e.g., Forearm or Thigh)</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Cortical Representation</strong></td><td>High-resolution "pain fovea" in primary somatosensory cortex (S1)</td><td>Lower spatial acuity and smaller cortical territory per cm²</td></tr>
+<tr><td><strong>Primary Pain Fibers</strong></td><td>Fast myelinated A-delta fibers (sharp sting) + slow C-fibers (lingering burn)</td><td>Mixed nociceptors; deeper injury more strongly engages descending pain modulation</td></tr>
+<tr><td><strong>Clotting &amp; Wound Closure</strong></td><td>Minimal bleeding; shallow slit often stays open to air, soap, and friction</td><td>Stronger bleeding forms a protective fibrin clot faster</td></tr>
+<tr><td><strong>Mechanical Re-irritation</strong></td><td>Constant flexing and gripping repeatedly pulls wound edges apart</td><td>Lower mechanical movement allows steadier initial sealing</td></tr>
+</tbody>
+</table>
+<p>This gap between physical tissue damage and perceived pain shows how heavily the brain shapes sensory experience—a principle also seen in the <a href="/article/rubber-hand-illusion-explained-body-ownership-brain">rubber hand illusion and body-ownership perception</a> and in how the body manages fluid and tissue mechanics so <a href="/article/body-water-does-not-slosh-explained">water inside the human body does not slosh</a>.</p>
+<h2>Frequently Asked Questions</h2>
     <h3>Why does a paper cut hurt more than a deeper cut?</h3>
     <p>Fingertips have an extremely high concentration of nerve endings called nociceptors. Paper cuts are too shallow to trigger the body's full pain-suppression response, so pain signals keep firing without being dampened.</p>
     <h3>Why do paper cuts sting so much with water or soap?</h3>
@@ -18554,9 +18573,9 @@ export const articles: Article[] = [
   id: "alphafold-protein-folding-explained",
   slug: "alphafold-protein-folding-explained",
   title: "The AI That Predicted Protein Structures Unsolved for 50 Years — AlphaFold Explained",
-  metaTitle: "AlphaFold Explained: How AI Solved a 50-Year Biology Problem",
+  metaTitle: "AlphaFold Explained: Protein Folding, AF3 & Limitations",
   excerpt: "AlphaFold cracked a 50-year-old biology problem that had stumped every lab on earth, and it did it in minutes.",
- metaDescription: "AlphaFold solved protein folding in minutes—a challenge that took labs years. Here's how it works, its 2024 Nobel Prize story, and why 200M protein structures are free.",
+ metaDescription: "How AlphaFold 2 solved 50-year protein folding and earned the 2024 Chemistry Nobel—plus how AlphaFold 3 models DNA and drugs and where its limits remain.",
  
   content: `
     <p class="lead">AlphaFold solved biology's protein folding problem in 2020 — a challenge scientists had been chasing since 1972. The AI, built by Google DeepMind, can predict the three-dimensional shape of a protein from nothing but its amino acid sequence, with accuracy that rivals years of laboratory work. It took minutes. The Nobel Committee gave it a Chemistry Prize in 2024. The scientific community is still catching up.</p>
@@ -18674,7 +18693,22 @@ export const articles: Article[] = [
  
     <p>Biology spent 50 years trying to predict how a chain of amino acids becomes a functioning molecule. AlphaFold did not just answer that question — it made the question cheap enough to ask about every protein in every organism on earth. The Nobel Prize arrived fast, as these things go. What arrives next, as AlphaFold 3 begins mapping the full molecular machinery of disease, will probably move faster still. The protein folding problem turned out to be a door. Nobody yet knows how many rooms are on the other side.</p>
  
-    <h2>Frequently Asked Questions</h2>
+
+<h2>AlphaFold 2 vs. AlphaFold 3: Architecture, Scope, and Known Limitations</h2>
+<p>While AlphaFold 2 transformed single-protein and multimer structure prediction, AlphaFold 3 (published in <em>Nature</em> in 2024) redesigned the pipeline around a diffusion-based all-atom architecture capable of predicting joint complexes containing proteins, DNA, RNA, small-molecule ligands, and ions. At the same time, peer-reviewed benchmarks and follow-up evaluations document important scientific boundaries that keep wet-lab structural biology essential.</p>
+<table>
+<thead>
+<tr><th>Dimension</th><th>AlphaFold 2 (2020 / 2021)</th><th>AlphaFold 3 (2024)</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Core Architecture</strong></td><td>Evoformer transformer + invariant Structure Module</td><td>Streamlined Pairformer + generative all-atom Diffusion Module</td></tr>
+<tr><td><strong>Molecules Modeled</strong></td><td>Single protein chains and protein–protein complexes (Multimer)</td><td>Proteins, DNA, RNA, small-molecule ligands, ions, post-translational modifications</td></tr>
+<tr><td><strong>Primary Breakthrough</strong></td><td>Atomic-accuracy prediction from amino acid sequence (2024 Chemistry Nobel)</td><td>Joint biomolecular interaction modeling for drug discovery</td></tr>
+<tr><td><strong>Documented Limitations</strong></td><td>Static single-conformation bias; lower confidence on intrinsically disordered regions</td><td>Static snapshots rather than dynamic ensembles; hallucinations in disordered regions; ~4.4% chirality violations on PoseBusters; occasional atomic clashes in protein–nucleic acid complexes</td></tr>
+</tbody>
+</table>
+<p>Closing the gap between static structure predictions and living cellular dynamics is now a central frontier in computational biology, closely linked to the <a href="/article/ai-biology-data-bottleneck-virtual-cell-models-explained">AI biology data bottleneck in virtual cell models</a>, <a href="/article/cell-free-protein-synthesis-drug-manufacturing">cell-free protein synthesis for rapid drug manufacturing</a>, and <a href="/article/ai-scientist-self-driving-lab-experiments-explained">self-driving AI labs running autonomous experiments</a>.</p>
+<h2>Frequently Asked Questions</h2>
  
     <h3>What is the protein folding problem?</h3>
     <p>The protein folding problem is the challenge of predicting a protein's three-dimensional structure from its amino acid sequence alone. Since shape determines function, solving it is central to understanding disease, designing drugs, and engineering new biological materials. The problem was formally described by biochemist Christian Anfinsen in his 1972 Nobel Prize lecture.</p>
@@ -23827,8 +23861,8 @@ category: "artificial-intelligence",
   category: "astronomy", // TODO: verify exact casing against live array
   tags: ["Orbital Mechanics", "Space Physics", "ISS", "Astronomy Explained"], // TODO: verify casing against live tag array
   excerpt: "Satellites don't defy gravity. They're in permanent free fall, kept aloft only by enough sideways speed to keep missing the planet beneath them.",
-  metaTitle: "Why Don't Satellites Fall? Orbital Physics Explained",
-  metaDescription: "Satellites aren't gravity-free floaters. They're falling toward Earth every second, saved only by sideways speed fast enough to keep missing the ground.",
+  metaTitle: "Why Don't Satellites Fall? Free Fall & Orbital Physics",
+  metaDescription: "Satellites stay in orbit through constant free fall, not zero gravity. Compare LEO, MEO, and GEO speeds and see how sideways velocity balances gravity.",
   author: authors[0],
   publishedAt: "2026-07-31",
   coverImage: "/images/articles/why-satellites-dont-fall-earth.jpg",
@@ -23879,6 +23913,20 @@ category: "artificial-intelligence",
 <p>The idea that satellites float above gravity, untouched by the force that pulls an apple to the ground, is one of the most persistent myths in popular science. Every satellite in the sky, from a shoebox CubeSat to the ISS, is falling toward Earth every instant.</p>
 <p>That balance is not permanent. It requires monitoring, fuel, and occasional correction. The next satellite photo that lands on a phone screen came from a piece of engineering currently, quite literally, in the middle of an endless fall, still falling, still missing, still orbiting.</p>
 
+
+<h2>LEO vs. MEO vs. GEO: How Altitude Sets Orbital Speed</h2>
+<p>Because Earth's gravitational pull weakens with the square of distance, higher satellites need less sideways velocity to stay in continuous free fall—and take far longer to complete a single loop. NASA Earthdata classifies Earth-observing and communications spacecraft into three primary orbital regimes:</p>
+<table>
+<thead>
+<tr><th>Orbital Regime</th><th>Typical Altitude</th><th>Approximate Speed</th><th>Orbital Period</th><th>Notable Examples</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Low Earth Orbit (LEO)</strong></td><td>~160–2,000 km (ISS ~407–420 km)</td><td>~7.8 km/s (~28,000 km/h)</td><td>~90 minutes</td><td>ISS, Hubble, Earth-observation satellites</td></tr>
+<tr><td><strong>Medium Earth Orbit (MEO)</strong></td><td>~2,000–35,786 km (GPS ~20,200 km)</td><td>~3.87 km/s (~13,900 km/h)</td><td>~12 hours</td><td>GPS, Galileo, navigation constellations</td></tr>
+<tr><td><strong>Geostationary Orbit (GEO)</strong></td><td>35,786 km above equator</td><td>~3.07 km/s (~11,050 km/h)</td><td>23 h 56 m 4 s</td><td>GOES weather satellites, broadcast relays</td></tr>
+</tbody>
+</table>
+<p>At these speeds and altitudes, orbital motion also connects directly to relativity and deep-space navigation: high orbital velocity and weaker gravity subtly shift onboard clocks, the same physics behind <a href="/article/why-astronauts-age-slower-time-dilation-explained">why astronauts age slightly slower in orbit</a>. Beyond Earth orbit, spacecraft trajectories face vastly longer signal round-trips, from <a href="/article/mars-earth-communication-delay-explained">Mars-to-Earth communication delays</a> to <a href="/article/voyager-1-one-light-day-interstellar-space">Voyager 1 reaching one light-day into interstellar space</a>.</p>
 <h2>Frequently Asked Questions</h2>
 
 <h3>Why don't satellites fall to Earth?</h3>
@@ -23968,6 +24016,8 @@ category: "artificial-intelligence",
 <p>The racing heart before a submission deadline is not a personal failing or a lack of discipline. It is a threat-detection system, tuned over millions of years for physical danger, doing exactly what it evolved to do.</p>
 <p>The task is not to silence that alarm entirely. It is learning to work with a body that still treats every clock like a predator waiting in the grass.</p>
 
+
+<p>Cognitive load spikes even further when time pressure collides with too many options, a dynamic explored in the <a href="/article/choice-overload-effect-psychology-explained">psychology of the choice overload effect</a>.</p>
 <h2>Frequently Asked Questions</h2>
 
 <h3>Why do deadlines cause physical stress symptoms?</h3>
@@ -28675,9 +28725,9 @@ content: `
   id: "carbon-capture-industrial-manufacturing-decarbonization", // slug-as-id, confirmed against live schema convention (Aug 31, 2026)
   slug: "carbon-capture-industrial-manufacturing-decarbonization",
   title: "Carbon Capture Could Become Part of Industrial Manufacturing",
-  metaTitle: "Carbon Capture in Industrial Manufacturing Explained", // 52 chars
+  metaTitle: "Industrial Carbon Capture: Cement, Steel & CCUS Costs", // 52 chars
   excerpt: "Cement cannot be decarbonized by switching to clean electricity, because most of its carbon dioxide comes from the limestone itself. That is why carbon capture is becoming standard factory equipment.",
-  metaDescription: "Cement releases CO2 from limestone chemistry, beyond fuel burning. See why carbon capture, not clean power alone, is now built into factories worldwide.", // 152 chars, distinct from excerpt
+  metaDescription: "Why clean electricity alone cannot decarbonize cement or steel—compare industrial carbon capture rates, IEA cost ranges, and commercial CCUS retrofits.", // 152 chars, distinct from excerpt
   content: `
 <p>Cement cannot be made clean the way a power grid can. Swapping coal for solar does not stop a cement kiln from emitting carbon dioxide, because most of that CO2 comes from the limestone itself, released the moment it is heated.</p>
 <p>That happens regardless of what fuel did the heating. This single fact is why carbon capture is shifting from climate pilot project to standard factory hardware across cement, steel, and chemical plants worldwide.</p>
@@ -28719,6 +28769,21 @@ content: `
 <p>Carbon capture is moving into factories because chemistry, not politics, requires it. Cement and similar materials release carbon dioxide as an unavoidable byproduct of the reaction that makes them useful, a constraint clean electricity cannot solve on its own.</p>
 <p>Whether the technology becomes cheap and common enough to matter at global emissions scale depends less on the engineering, which is largely proven, and more on whether tax credits, carbon border rules, and pipeline infrastructure keep pace with the industries now betting on it.</p>
 
+
+<h2>Industrial Carbon Capture by Sector: CO2 Concentration and Cost Trade-Offs</h2>
+<p>Capture economics depend heavily on how concentrated the CO2 stream is before it reaches the scrubbing unit. International Energy Agency (IEA) and European Commission Joint Research Centre (JRC) analyses show that high-purity industrial streams can be captured for roughly $15–$25 per tonne of CO2, whereas diluted flue gases from cement kilns, steel blast furnaces, and power plants require significantly more energy and capital. Modern chemical-absorption designs can reach 90%–99% capture rates with roughly 4%–10% incremental cost above 90%, while IEA estimates indicate over half of onshore U.S. geological storage potential sits below $10 per tonne of CO2.</p>
+<table>
+<thead>
+<tr><th>Industrial Sector</th><th>Primary Emissions Driver</th><th>CO2 Stream Profile</th><th>Indicative Cost &amp; Decarbonization Context (IEA / EU JRC)</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Natural Gas Processing &amp; Bioethanol</strong></td><td>Process separation</td><td>High purity (&gt;90% CO2)</td><td>Lowest capture cost (~$15–$25/t CO2); largest share of existing commercial CCUS</td></tr>
+<tr><td><strong>Ammonia &amp; Chemicals</strong></td><td>Steam methane reforming / synthesis</td><td>High-to-medium purity</td><td>CCUS-equipped ammonia/methanol typically adds ~20%–40% to unabated production cost</td></tr>
+<tr><td><strong>Cement Manufacturing</strong></td><td>~60% limestone calcination (process) + kiln heat</td><td>Medium concentration (~14%–33% CO2)</td><td>Clean power alone cannot eliminate calcination CO2; amine and oxy-fuel retrofits required</td></tr>
+<tr><td><strong>Iron &amp; Steel</strong></td><td>Coking coal reduction + furnace heat</td><td>Diluted, multi-stack flue gases</td><td>Higher capture cost due to multiple exhaust points; competes with green-hydrogen DRI</td></tr>
+</tbody>
+</table>
+<p>Scaling industrial CCUS also depends on reliable low-carbon baseload power and grid storage to offset the solvent-regeneration energy penalty—connecting factory decarbonization directly to <a href="/article/long-duration-energy-storage-grid-resilience-blackouts">long-duration energy storage for grid resilience</a>, <a href="/article/enhanced-geothermal-systems-supercritical-heat-explained">enhanced geothermal systems for firm clean heat and power</a>, and <a href="/article/ev-battery-recycling-critical-minerals-lithium-cobalt-supply">critical mineral recycling across clean-tech supply chains</a>.</p>
 <h2>Frequently Asked Questions</h2>
 
 <h3>Why can't renewable energy alone decarbonize cement production?</h3>
@@ -31323,6 +31388,8 @@ content: `
   </tbody>
 </table>
 <p>Managing multi-minute latency is one of the core <a href="/article/13-engineering-problems-mars-colonisation-harder-than-told">Mars colonization challenges</a> facing human exploration alongside <a href="/article/perseverance-rover-confirms-widespread-complex-organic-carbon-mars">Perseverance rover science</a>, <a href="/article/human-torpor-hibernation-research-mars-spaceflight">spaceflight torpor research</a>, and near-term lunar testing under the <a href="/article/artemis-iii-update-nasa-2026-moon-landing">Artemis III mission</a>.</p>
+
+<p>That signal lag grows dramatically beyond the inner solar system, reaching a historic milestone as <a href="/article/voyager-1-one-light-day-interstellar-space">Voyager 1 approaches one full light-day from Earth</a>.</p>
 <h2>Frequently Asked Questions</h2>
 
 <h3>How long does it take to send a message to Mars?</h3>
@@ -31471,6 +31538,8 @@ content: `
 <h2>Conclusion</h2>
 <p>A cortically blind patient catching a ball he swears he never saw is not a trick of willpower or a misdiagnosis. It is the visible edge of a visual system split into two working parts, one that processes the world and one that knows it is doing so. Rehabilitation researchers are now testing whether deliberately training the unconscious pathway can expand a patient's functional vision, even without restoring awareness, which would turn a strange laboratory finding into an actual clinical tool.</p>
 
+
+<p>Understanding how the primary visual cortex processes fragmented signals is also guiding next-generation prosthetics, including <a href="/article/ai-bionic-eye-visual-cortex-implant">AI-powered bionic eye implants targeting the visual cortex</a>.</p>
 <h2>Frequently Asked Questions</h2>
 
 <h3>What is blindsight in simple terms?</h3>
@@ -31904,6 +31973,8 @@ content: `
 <h2>Conclusion</h2>
 <p>The asteroid belt earns its crowded reputation from art, not physics. Real distances between its objects are measured in millions of kilometers, and the diagrams that make it look dangerous say more about the limits of scale drawings than about the region itself. <a href="https://www.curiosityfields.com/article/most-dangerous-places-universe-earth-safety">Far more violent environments exist elsewhere in the universe</a>, and the asteroid belt is not one of them. What it does offer is an intact record of the solar system's infancy, sitting in plain sight, spread across a volume so vast that spacecraft cross it with barely a detour.</p>
 
+
+<p>Direct spacecraft reconnaissance is now revealing how loosely bound rubble-pile asteroids actually behave, led by <a href="/article/esa-hera-maps-asteroid-didymos">ESA's Hera mission mapping the Didymos asteroid system</a>.</p>
 <h2>Frequently Asked Questions</h2>
 
 <h3>How many asteroids are in the asteroid belt?</h3>
@@ -32111,6 +32182,8 @@ content: `
 <h2>Conclusion</h2>
 <p>A rubber hand becoming "yours" in under two minutes isn't a parlor trick so much as a demonstration of how provisional the feeling of embodiment really is. The brain isn't checking a fixed record of what belongs to it; it's running a constant, correctable best guess built from vision, touch, and position sense. That same mechanism now informs how engineers design prosthetics and how clinicians study disorders where the feeling of ownership breaks down on its own.</p>
 
+
+<p>The same cortical maps that let the brain misattribute a rubber hand also govern spatial pain acuity—explaining <a href="/article/why-paper-cuts-hurt-more-than-larger-wounds-nerve-density">why tiny fingertip paper cuts hurt more than larger wounds</a>.</p>
 <h2>Frequently Asked Questions</h2>
 
 <h3>How long does the rubber hand illusion take to work?</h3>
@@ -33156,6 +33229,8 @@ content: `
 <p>The aluminum clock record is real, and so is the plan to rebuild the second around optical clocks. But a record is one lab's number. A definition needs several labs agreeing, clock comparisons that line up, and a time scale that can use the result.</p>
 <p>Next week's meeting looks set to keep that work moving, not finish it. The thing to watch is whether the 2030 proposal names one atom or an ensemble, because that open choice, not the next accuracy record, is the real holdup.</p>
  
+
+<p>Pushing precision beyond standard optical lattices, physicists are now linking quantum sensors through <a href="/article/entangled-atomic-clocks-quantum-time">entangled atomic clocks to measure quantum time</a>.</p>
 <h2>Frequently Asked Questions</h2>
  
 <h3>Will the second change at the October 2026 CGPM?</h3>
@@ -33805,6 +33880,8 @@ content: `
 <p>Winter sea ice is not only an ocean story. When strong atmospheric rivers and warm upwelling line up, ice can open where it never did before.</p>
 <p>What nobody knows yet is how often such alignments happen, or whether warming makes them more likely. The next winter with a run of strong atmospheric rivers will show whether Breid Bay was a one-off or an early example.</p>
  
+
+<p>Polar ice dynamics at the opposite end of the planet offer equally stark climate clues, including what the <a href="/article/barnes-ice-cap-next-glacial-cycle">retreating Barnes Ice Cap reveals about the next glacial cycle</a>.</p>
 <h2>Frequently Asked Questions</h2>
  
 <h3>What is a polynya?</h3>
@@ -33889,6 +33966,8 @@ content: `
   </tbody>
 </table>
 <p>Closing these reporting blind spots matters most where model behavior shifts fastest, including <a href="/article/fine-tuning-ai-safety-dangerous-capabilities">fine-tuning safety erosion</a>, <a href="/article/prompt-injection-attacks-ai-agents-security-explained">prompt injection attacks</a>, <a href="/article/2026-rise-of-agentic-ai-autonomous-agents-automation">autonomous AI agents</a>, and contested frontier evaluations such as <a href="/article/gpt-6-astra-agi-claim-explained">GPT-6 Astra claims</a>.</p>
+
+<p>One growing evaluation blind spot is sequential dialogue manipulation, where <a href="/article/conversation-order-multi-turn-ai-safety-jailbreak-explained">conversation order enables multi-turn AI safety jailbreaks</a> that single-prompt benchmarks miss.</p>
 <h2>Frequently Asked Questions</h2>
  
 <h3>Does a missing safety report mean the model was never tested?</h3>
@@ -34449,6 +34528,8 @@ content: `
 <h2>What the Biology Data Gap Changes</h2>
 <p>The bottleneck is real, but the lesson is not "collect more." It is "collect differently." A model that has seen millions of cells in familiar states can still fail when a gene is knocked out in a state it has never met. The $1.8 billion bet assumes broad, standardized, interventional data will fix that. The open question is how much variety is enough, and whether model capacity can keep pace once it arrives.</p>
  
+
+<p>A major benchmark for what standardized biological datasets can unlock remains <a href="/article/alphafold-protein-folding-explained">AlphaFold's breakthrough in protein folding prediction</a>, which built on decades of curated Protein Data Bank structures.</p>
 <h2>Frequently Asked Questions</h2>
  
 <h3>What is a biological foundation model?</h3>
@@ -35486,6 +35567,8 @@ content: `
 <h2>What Lunar Rover Testing Shows So Far</h2>
 <p>Lunar rover design is splitting a hard problem into testable parts: VIPER for shadowed-crater prospecting, ERNEST for speed and autonomy, the LTVs for crew-ready mobility, and laser power for sunless craters. Each part has real evidence behind it. The combined vehicle that crosses far, fast and in the dark does not exist yet, and the 2027 VIPER landing will be the first chance to see how those pieces behave together.</p>
 
+
+<p>These long-range surface mobility trials directly support NASA's revised crewed lunar roadmap outlined in our <a href="/article/artemis-iii-update-nasa-2026-moon-landing">Artemis III Moon landing schedule update</a>.</p>
 <h2>Frequently Asked Questions</h2>
 
 <h3>Why can't solar-powered rovers work in permanently shadowed regions?</h3>
@@ -35689,6 +35772,8 @@ content: `
 <p>Confirming Elias 2-24 b inside its natal gap settles a decade-long debate over whether dark rings in infant disks under 1 million years old are carved by planets rather than dust physics alone.</p>
 <p>Alongside WISPIT 2b and PDS 70, the discovery shifts planet formation from a slow aftermath of star birth to an overlapping process that builds gas giants while a star still feeds. The next test is determining whether rocky worlds assemble on the same accelerated schedule closer to their stars.</p>
 
+
+<p>Primitive bodies left over from those early disks also preserve organic chemistry, as confirmed when <a href="/article/asteroid-ryugu-samples-all-five-dna-rna-nucleobases">asteroid Ryugu samples revealed all five DNA and RNA nucleobases</a>.</p>
 <h2>Frequently Asked Questions</h2>
 
 <h3>How old is the baby planet Elias 2-24 b?</h3>
