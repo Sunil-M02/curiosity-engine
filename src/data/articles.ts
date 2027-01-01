@@ -117,6 +117,179 @@ export const authors: Author[] = [
 
 export const articles: Article[] = [
   {
+    id: "apollo-moon-rocks-oxygen-isotopes-earth-water-origins",
+    slug: "apollo-moon-rocks-oxygen-isotopes-earth-water-origins",
+    title: "Apollo Moon Rocks Show Late Meteorites Brought Little of Earth's Oceans",
+    metaTitle: "Apollo Moon Rocks Show Late Meteorites Brought Little of Earth's Oceans | CuriosityFields",
+    excerpt: "Triple oxygen isotopes in Apollo lunar regolith show meteorites over the past 4 billion years supplied at most a few percent of one Earth ocean.",
+    metaDescription: "UNM and LPI PNAS study analyzes triple oxygen isotopes in Apollo Moon rocks, constraining late meteorite delivery of Earth's oceans to a few percent.",
+    category: "science",
+    author: authors[1],
+    coverImage: "/images/articles/apollo-moon-rocks-oxygen-isotopes-earth-water-origins.jpg",
+    publishedAt: "2027-01-01",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["Apollo Moon Rocks","Earth's Oceans","Oxygen Isotopes","Planetary Science","PNAS"],
+    content: `<p class="lead">Triple oxygen-isotope measurements of lunar soil brought back by Apollo astronauts reveal that water-rich meteorites striking the Earth-Moon system over the past 4 billion years could have supplied no more than a few percent of a single Earth ocean, according to research published in the Proceedings of the National Academy of Sciences (DOI: 10.1073/pnas.2531796123) and reported by <a href="https://www.sciencedaily.com/releases/2026/12/261217201322.htm" target="_blank" rel="noopener noreferrer">ScienceDaily on December 29, 2026</a>. Led by Anthony M. Gargano of the Lunar and Planetary Institute and the University of New Mexico, the findings sharply challenge the popular hypothesis that late meteorite bombardment delivered most of Earth's water.</p>
+
+<p>Earth's shifting tectonic plates constantly recycle ancient crust, erasing early impact craters and chemical signatures. The Moon, by contrast, preserves an unbroken loose layer of broken rock and dust called regolith that silently records billions of years of cosmic debris. Unpacking deep planetary archives complements studies across <a href="https://www.curiosityfields.com/article/sodium-superoxide-1d-quantum-magnetism-spin-gap">1D quantum magnetism</a>, <a href="https://www.curiosityfields.com/article/bacteria-powered-biocomputer-microfluidic-channels">bacterial biocomputing</a>, and <a href="https://www.curiosityfields.com/article/roundworm-deletes-61-percent-dna-early-development">embryonic DNA elimination</a>.</p>
+
+<h2>Using Oxygen Isotopes to Read a 4-Billion-Year Impact Ledger</h2>
+
+<p>For decades, planetary scientists tried to measure meteorite additions in lunar soil using metal-loving (siderophile) elements. Repeated impacts melt and vaporize rock, however, separating metals from silicates and muddying how much space rock actually accumulated.</p>
+
+<p>Gargano and collaborators turned instead to oxygen, the most abundant element by mass in most rocks. Comparing subtle ratios across three oxygen isotopes let them separate two tangled effects cleanly: actual mixing of incoming meteorite material versus isotopic fractionation caused by impact vaporization.</p>
+
+<figure>
+  <img src="/images/articles/apollo-moon-rocks-oxygen-isotopes-earth-water-origins-inline-1.jpg" alt="Editorial documentary macro photograph inside a bright planetary geochemistry cleanroom showing a small sealed clear quartz sample tray holding fine gray powdered Apollo-style lunar regolith soil beside stainless micro-tweezers under crisp natural studio lighting, zero text overlays, no neon glow" />
+  <figcaption>Lunar regolith sample context modeled on the UNM and LPI PNAS study: triple oxygen-isotope analysis reveals at least ~1% of the lunar regolith mass came from carbon-rich impactors, yet scaling that flux to Earth yields only a few percent of one ocean.</figcaption>
+</figure>
+
+<h2>Why Earth's Oceans Cannot Rely on Late Delivery Alone</h2>
+
+<p>The team found that meteorite debris accounts for at least roughly 1 percent of the lunar regolith's mass, most consistent with carbon-rich meteorites partially vaporized on impact. While that small water contribution could still matter inside permanently shadowed, frigid lunar craters supporting future bases, the story flips when scaled to Earth.</p>
+
+<p>Even assuming Earth received 20 times the Moon's impact flux and factoring in an extreme deep megaregolith scenario, late water-rich meteorites would deliver no more than a few percent of a single Earth ocean. Because Earth holds the equivalent of several ocean masses inside its oceans and mantle combined, co-author Justin I. Simon notes that late meteorite delivery looks very unlikely to be the dominant source of Earth's water.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Planetary Budget Metric</th>
+      <th>Previous Late-Delivery Assumption</th>
+      <th>Apollo Triple Oxygen-Isotope Limit</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Lunar Regolith Impactor Share</td>
+      <td>Estimated via metal-loving elements</td>
+      <td>At least ~1% mass (carbon-rich meteorites)</td>
+    </tr>
+    <tr>
+      <td>Max Water Scaled to Earth (4 Gyr)</td>
+      <td>Potential dominant ocean source</td>
+      <td>No more than a few percent of 1 ocean</td>
+    </tr>
+    <tr>
+      <td>Total Water Reservoir on Earth</td>
+      <td>Several ocean masses (surface + interior)</td>
+      <td>Leaves a huge gap requiring earlier water</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>The Enduring Power of Returned Sample Science</h2>
+
+<p>Collected more than five decades ago, Apollo rocks keep answering questions the original mission planners never dreamed of asking as laboratory mass spectrometry sharpens. Linking precision lab measurements to planetary origins parallels discoveries across <a href="https://www.curiosityfields.com/article/altermagnetism-confirmed-third-fundamental-branch-of-magnetism">fundamental magnetism phases</a>, <a href="https://www.curiosityfields.com/article/quantum-interference-traps-electron-waves-2d-metal">2D quantum interference</a>, <a href="https://www.curiosityfields.com/article/photonic-materials-control-light-scale-of-atoms-picocavities">atomic-scale photonics</a>, and <a href="https://www.curiosityfields.com/article/mit-laser-fusion-shots-measure-stellar-elements">stellar fusion shots</a>.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>Why did scientists study Moon rocks to learn about Earth's oceans?</h3>
+<p>Plate tectonics constantly erases Earth's oldest impact history. The Moon's loose surface layer, or regolith, preserves a 4-billion-year archive of incoming meteorites hitting the shared Earth-Moon neighborhood.</p>
+
+<h3>How much water could late meteorites have delivered to Earth?</h3>
+<p>Even under generous assumptions giving Earth 20 times the Moon's impact flux, late meteorites over the past 4 billion years supplied at most a few percent of a single Earth ocean.</p>
+
+<h3>Why were triple oxygen isotopes better than metal-loving elements?</h3>
+<p>Oxygen makes up most rock mass, and measuring three oxygen isotopes separates true meteorite mixing from chemical changes triggered by intense melting and vaporization during high-speed impacts.</p>
+
+<h3>Does this mean meteorites delivered zero water to the Moon or Earth?</h3>
+<p>No. Co-author Justin Simon stressed that meteorites did bring water, and even modest lunar additions matter for cold crater ice reserves, yet late delivery alone cannot explain most of Earth's water.</p>
+
+<h3>What share of lunar regolith came from meteorite impacts?</h3>
+<p>Oxygen-isotope signatures indicate impact-delivered material accounts for at least approximately 1 percent of the lunar regolith's total mass, most consistent with carbon-rich meteorites.</p>`
+  },
+  {
+    id: "new-years-resolutions-success-rate-yearlong-study",
+    slug: "new-years-resolutions-success-rate-yearlong-study",
+    title: "Nearly 6 in 10 People Kept Their New Year's Resolutions in Yearlong Study",
+    metaTitle: "Nearly 6 in 10 People Kept Their New Year's Resolutions in Yearlong Study | CuriosityFields",
+    excerpt: "A 12-month Stockholm University PLOS One study finds 59.4% of respondents stuck to their New Year's resolutions, with adding habits beating quitting habits.",
+    metaDescription: "Stockholm University PLOS One study tracks New Year's resolutions over 12 months, finding 59.4% success and little extra benefit from rigid advice.",
+    category: "psychology-mind",
+    author: authors[0],
+    coverImage: "/images/articles/new-years-resolutions-success-rate-yearlong-study.jpg",
+    publishedAt: "2027-01-01",
+    readTime: 5,
+    featured: false,
+    editorsPick: false,
+    tags: ["New Year's Resolutions","Habit Formation","Behavioral Psychology","Stockholm University","PLOS One"],
+    content: `<p class="lead">Contrary to the widespread myth that almost everyone quits by February, 59.4 percent of respondents in a 12-month Stockholm University study reported still largely keeping their New Year's resolutions by December, according to research published in PLOS One (DOI: 10.1371/journal.pone.0356164) and reported by <a href="https://www.sciencedaily.com/releases/2026/12/261230080910.htm" target="_blank" rel="noopener noreferrer">ScienceDaily on December 30, 2026</a>. Led by Professor Per Carlbring and first author Martin Oscarsson across 554 initial participants (453 completing the year-end survey), the trial also found that classic goal-setting handouts made surprisingly little overall difference compared with receiving no advice at all.</p>
+
+<p>Exercise (32 percent), weight loss (13 percent), and healthier eating (11 percent) topped the list for both women and men, who posted almost identical follow-through rates (59 percent vs. 60 percent). Examining how real-world habits persist over months complements behavioral science across <a href="https://www.curiosityfields.com/article/ultra-processed-preschool-diets-child-behavior-anxiety">preschool diet behavior</a>, <a href="https://www.curiosityfields.com/article/consistent-daytime-light-deeper-restorative-sleep">daytime light sleep</a>, and <a href="https://www.curiosityfields.com/article/three-sleep-habits-linked-brain-aging-white-matter">sleep brain aging</a>.</p>
+
+<h2>Tracking Resolution Follow-Through From January to December</h2>
+
+<p>Researchers randomly assigned participants making resolutions for 2024 and 2025 into four groups: no advice, support from a friend, intermediate goals, or SMART goals (specific, measurable, attractive, realistic, and time-bound). Each month for 12 months, volunteers rated how closely they had kept their commitment over the prior 30 days on a 0 to 100 percent scale.</p>
+
+<p>By the end of January, 81 percent reported following through fully or partially. That share eased to 67 percent by April and settled at 59.4 percent by December. One notable caveat: because 453 of 554 initial participants completed the December check-in, self-selection among persistent responders may gently lift headline figures, though overall persistence still far outstrips popular cynicism.</p>
+
+<figure>
+  <img src="/images/articles/new-years-resolutions-success-rate-yearlong-study-inline-1.jpg" alt="Clean minimalist scientific editorial graphic on a pale off-white background showing a gentle descending-then-leveling slate-blue monthly curve from January through December beside subtle warm-amber bar accents comparing approach vs avoidance goal success, zero text labels, no neon glow" />
+  <figcaption>Monthly follow-through trend modeled on Stockholm University's PLOS One study: adherence moved from 81% in January to 67% in April and 59.4% in December, while adding a new behavior (61%) slightly edged out quitting an old one (56%).</figcaption>
+</figure>
+
+<h2>Why Approach Goals and Patience Beat Rigid Advice</h2>
+
+<p>Surprisingly, receiving traditional advice produced no clear statistical advantage over the control group. While SMART-goal setters posted the highest raw figure around 70 percent, the no-advice group scored 57.8 percent, intermediate goals logged just over 56 percent, and enlisting a support person came in just over 53 percent.</p>
+
+<p>Where the team did spot meaningful patterns was framing and resilience. People aiming to start a new positive habit (approach goals) succeeded 61 percent of the time versus 56 percent for those trying to quit an existing behavior. As Carlbring put it, treat a goal like a lighthouse: temporary setbacks around April do not erase long-term direction.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Study Group / Framing</th>
+      <th>12-Month Success Rate</th>
+      <th>Key Behavioral Note</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>All December Respondents (n = 453)</td>
+      <td>59.4%</td>
+      <td>81% in Jan; 67% in April; men 60%, women 59%</td>
+    </tr>
+    <tr>
+      <td>SMART Goals Group</td>
+      <td>~70%</td>
+      <td>Highest raw rate, no clear overall advice effect</td>
+    </tr>
+    <tr>
+      <td>No-Advice Control Group</td>
+      <td>57.8%</td>
+      <td>Matched traditional support/milestone advice</td>
+    </tr>
+    <tr>
+      <td>Approach vs. Avoidance Goals</td>
+      <td>61% vs. 56%</td>
+      <td>Adding a new habit outperformed quitting one</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Next Step: Testing AI Check-Ins Throughout 2027</h2>
+
+<p>Building on Swedish habit research, the multi-university team now plans a 2027 trial examining whether regular check-ins from an AI coach boost long-term follow-through and whether check-in frequency changes outcomes. Understanding motivation and attention over time connects naturally with <a href="https://www.curiosityfields.com/article/basal-ganglia-damage-strategic-thinking-brain-study">strategic decision circuits</a>, <a href="https://www.curiosityfields.com/article/waking-brain-ripples-tag-daytime-experiences-memory-storage">memory replay ripples</a>, <a href="https://www.curiosityfields.com/article/aging-gut-bacteria-vagus-nerve-memory-loss">gut-brain signaling</a>, and <a href="https://www.curiosityfields.com/article/brain-strategy-switching-deficits-kids-math-struggles">cognitive flexibility</a>.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What percentage of people kept their New Year's resolutions for a full year?</h3>
+<p>In Stockholm University's PLOS One study, 59.4 percent of December respondents (453 of 554 initial participants) reported still largely sticking to their New Year's resolutions 12 months later.</p>
+
+<h3>Did traditional goal-setting advice like finding an accountability friend help?</h3>
+<p>Surprisingly, no. Groups given traditional advice at the start of the year (support person, intermediate milestones, or SMART goals) showed no clear overall statistical benefit over the group receiving no advice.</p>
+
+<h3>Is it better to add a new habit or quit an old one?</h3>
+<p>Adding a new behavior showed a modest edge: 61 percent of participants pursuing approach goals succeeded compared with 56 percent trying to stop an existing habit.</p>
+
+<h3>When does resolution follow-through typically dip during the year?</h3>
+<p>Adherence started high at 81 percent at the end of January, dipped to 67 percent by April, and stabilized near 59.4 percent by December, showing setbacks do not guarantee failure.</p>
+
+<h3>What were the most common New Year's resolutions in the study?</h3>
+<p>Physical exercise led at 32 percent, followed by weight loss at 13 percent and healthier eating at 11 percent. Men and women shared the same top three goals and near-identical success rates.</p>`
+  },
+  {
     id: "ai-riemann-hypothesis-proof-17-million-lines-lean",
     slug: "ai-riemann-hypothesis-proof-17-million-lines-lean",
     title: "AI-Assisted Riemann Hypothesis Proof Spans 17 Million Lines of Lean Code",
