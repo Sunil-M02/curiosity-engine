@@ -3617,6 +3617,8 @@ export const articles: Article[] = [
   </tbody>
 </table>
 
+<p>Even as cheaper non-platinum catalysts lower fuel-cell stack costs, scaling hydrogen vehicles and grids still depends on overcoming the <a href="/article/hydrogen-storage-bottleneck-explained">hydrogen storage bottleneck</a> across compressed, cryogenic, and hydride tanks.</p>
+
 <h2>What Dual-Sabatier Optima Mean for Clean Energy</h2>
 
 <p>Discovering a second high-activity regime gives materials engineers fresh freedom to design low-cost oxygen reduction electrodes without relying on rare platinum mines. The same cooperative dual-atom principle could also guide catalysts for water splitting, carbon dioxide conversion, and industrial chemical synthesis.</p>
@@ -4881,6 +4883,8 @@ export const articles: Article[] = [
     </tr>
   </tbody>
 </table>
+
+<p>Closing food and soil-remediation loops on the Moon serves as an essential proving ground for <a href="/article/13-engineering-problems-mars-colonisation-harder-than-told">Mars settlement engineering</a>, where perchlorate-laden regolith adds another layer of biological risk.</p>
 
 <h2>Biological Recycling and Remaining Heavy-Metal Limits</h2>
 
@@ -6596,6 +6600,8 @@ export const articles: Article[] = [
 
 <p>For that reason, Markova and her team caution against assuming every case of late-life sadness signals Alzheimer's disease. As reported by the <a href="https://www.sciencedaily.com/releases/2026/11/261121221134.htm" target="_blank" rel="noopener noreferrer">Society for Neuroscience</a>, participants in the study were not clinically depressed at baseline, meaning the researchers tracked subclinical shifts in depressive symptoms rather than major depressive episodes triggered by bereavement, medical illness, or social isolation.</p>
 
+<p>Distinguishing genuine neurobiological progression from clinical context and <a href="/article/placebo-effect-brain-chemistry-science-healing">expectation placebo pathways</a> is equally critical when designing rigorous neurological trials.</p>
+
 <h2>Clinical Implications and Methodological Limits</h2>
 
 <p>Recognizing subclinical mood trajectories as a potential correlate of early tau pathology offers practical value for clinical trials and risk stratification. Because recruiting cognitively unimpaired individuals before irreversible neurodegeneration occurs is notoriously difficult, combining longitudinal mood tracking with blood biomarkers and imaging could help identify high-risk volunteers earlier.</p>
@@ -8225,6 +8231,8 @@ export const articles: Article[] = [
     </tbody>
   </table>
 </div>
+
+<p>The same harsh radiation and oxidizing surface chemistry that challenge biosignature preservation also rank among the core <a href="/article/13-engineering-problems-mars-colonisation-harder-than-told">Mars colonization barriers</a> facing future crewed habitats.</p>
 
 <h2>Why Organic Carbon Is Not Yet Proof of Ancient Martian Life</h2>
 <p>Despite the excitement surrounding Cheyava Falls and Bright Angel, Murphy and the SHERLOC team stress an essential scientific boundary: confirming organic carbon is not the same as confirming ancient life. Macromolecular carbon forms readily through abiotic processes as well, including hydrothermal water-rock reactions, atmospheric chemistry, and infall from carbon-rich meteorites.</p>
@@ -12364,6 +12372,8 @@ export const articles: Article[] = [
 
 <p>Clustered ripples were more than twice as common during non-REM sleep as during waking rest and co-occurred with 8-to-12-hertz retrosplenial sleep spindles at 2.5 times the rate of solo ripples (12.4 percent versus 5.0 percent, P = 0.001). During post-learning sleep, 30 percent of clustered ripples replayed extended maze corridors compared with only 12 percent of solo ripples, while widefield cortical imaging showed that clustered ripples decoupled the default mode network (DMN) from the somatomotor network (SMN) so replay could proceed without motor interference.</p>
 
+<p>Learned associations between sensory context and bodily outcomes similarly drive <a href="/article/placebo-effect-brain-chemistry-science-healing">placebo brain chemistry</a>, where prior conditioning shapes how neural circuits modulate pain and symptoms.</p>
+
 <h2>What Waking Replay Means for Learning, Micro-Breaks, and Trauma</h2>
 <p>Understanding how waking ripples tag memories and sleep ripple clusters consolidate them carries practical lessons for human cognition and clinical neurology. Investigations of <a href="https://www.curiosityfields.com/article/what-if-ageing-could-be-reversed-biology-longevity-research">cellular longevity pathways</a> and <a href="https://www.curiosityfields.com/article/ai-biology-data-bottleneck-virtual-cell-models-explained">computational biology models</a> both show that biological systems trade raw speed for selective stability, and human memory follows the same rule.</p>
 
@@ -13978,6 +13988,8 @@ export const articles: Article[] = [
     <h3>3. Lunar Dielectric Analyzer (LDA)</h3>
     <p>An instrument that measures the regolith's ability to propagate an electric field, critical for locating subsurface water ice deposits that ground-based radar has detected but not precisely characterized.</p>
  
+<p>Operating in harsh lunar vacuum and abrasive dust also puts new demands on <a href="/article/astronaut-tools-spacewalk-engineering">spacewalk tool engineering</a>, where pressurized gloves and extreme thermal swings shape every latch and fastener.</p>
+
     <h2>The Starship HLS Challenge</h2>
  
     <p>SpaceX's Starship is the tallest and most powerful launch vehicle ever built. For Artemis III, it must successfully perform <strong>cryogenic propellant transfer in orbit</strong>, a feat never achieved at this scale. Without orbital refueling, Starship cannot carry sufficient propellant to land 100 metric tons on the Moon and return to orbit. This makes SpaceX a critical-path partner whose timeline directly determines when Artemis III can fly.</p>
@@ -14037,12 +14049,12 @@ export const articles: Article[] = [
     id: "placebo-effect-brain-chemistry-healing",
     slug: "placebo-effect-brain-chemistry-science-healing",
     title: "The Science Behind the Placebo Effect: How Belief Literally Changes Your Brain Chemistry",
-    metaTitle: "The Placebo Effect: Real Opioids and Real Brain Outcomes",
+    metaTitle: "Placebo Effect & Brain Chemistry: Opioids to Context",
     excerpt:
       "The placebo effect is measurable neurobiology, not fake healing. Belief and context can trigger dopamine, endorphins, and endocannabinoids that change pain, movement, and immune responses.",
-    metaDescription: "Placebos trigger measurable opioid releases in the brain — even when patients know it's a sugar pill. Here's the neuroscience explaining why belief produces biological change.",
+    metaDescription: "How expectation and conditioning modulate pain and symptoms via opioid and dopamine pathways—plus open-label evidence and what placebos cannot cure.",
     content: `
-    <p class="lead">The placebo effect is a real biological response. When people expect relief, the brain releases its own painkillers and neuromodulators, which can reduce pain, improve movement in Parkinson's disease, and alter immune signaling even when the treatment is inert. Brain imaging confirms these changes, making the placebo effect a measurable part of physiology, not imagination.</p>
+    <p class="lead">The placebo effect is not a single brain switch or a cure for structural disease—it is a set of measurable neurobiological responses triggered by treatment context, expectation, and prior learning. Neuroimaging and pharmacological studies show that placebo analgesia can activate descending pain-modulatory networks and endogenous opioid signaling in specific experimental paradigms, while placebo responses in Parkinson's disease involve striatal dopamine release. At the same time, observed improvements in clinical trials also include natural symptom fluctuation, regression to the mean, and reporting bias, which must be separated from true causal placebo effects using untreated control groups.</p>
 
     <p>Understanding placebo responses matters beyond clinical trials. It shows how expectation, attention, and social context shape symptoms and why the way care is delivered can change outcomes.</p>
 
@@ -14132,6 +14144,22 @@ export const articles: Article[] = [
     <p>The inverse phenomenon, the nocebo effect, demonstrates that negative expectations can worsen symptoms or create side effects from inert substances. When patients are warned about pain, they experience more pain. When they expect adverse effects, they report them at higher rates.</p>
 
     <p>Nocebo responses likely involve cholecystokinin (CCK) release and anxiety-mediated hyperalgesia. This explains why detailed side-effect warnings in drug packaging can actually increase reported adverse events. The brain's threat-detection systems amplify symptoms based on anticipated harm.</p>
+
+<h2>Neurotransmitter and Expectation Mechanisms Behind Placebo Responses</h2>
+<p>A core finding of modern placebo neuroscience—synthesized by <a href="https://www.nature.com/articles/nrn3976" target="_blank" rel="noopener noreferrer">Wager &amp; Atlas in <em>Nature Reviews Neuroscience</em> (2015)</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/19338509/" target="_blank" rel="noopener noreferrer">Benedetti's neurobiological reviews</a>—is that <strong>different placebo responses recruit different neurochemical systems</strong> depending on the condition and how the expectation was learned. Furthermore, <strong>open-label placebo</strong> trials—such as <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0015591" target="_blank" rel="noopener noreferrer">Kaptchuk et al. (<em>PLOS ONE</em>, 2010)</a> in irritable bowel syndrome and <a href="https://pubmed.ncbi.nlm.nih.gov/27755279/" target="_blank" rel="noopener noreferrer">Carvalho et al. (<em>Pain</em>, 2016)</a> in chronic low back pain—are evaluated separately from blinded expectation studies and do not demonstrate universal opioid release across all conditions.</p>
+<table>
+<thead>
+<tr><th>Mechanism / Domain</th><th>Primary Neurobiological Evidence</th><th>Key Brain Regions / Pathways</th><th>Scope &amp; Clinical Limitations</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Endogenous Opioids &amp; Pain Modulation</strong></td><td>Human PET imaging (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6725254/" target="_blank" rel="noopener noreferrer">mu-opioid receptor studies</a>) and naloxone blockade show opioid release during expectation-driven placebo analgesia</td><td>Rostral anterior cingulate cortex (rACC), dorsolateral prefrontal cortex (dlPFC), periaqueductal gray (PAG)</td><td>Demonstrated primarily in experimental and clinical pain; non-opioid (e.g., endocannabinoid) pathways mediate NSAID-conditioned analgesia</td></tr>
+<tr><td><strong>Dopamine &amp; Reward / Expectation Pathways</strong></td><td>Human PET studies (<a href="https://pubmed.ncbi.nlm.nih.gov/20679593/" target="_blank" rel="noopener noreferrer">Lidstone et al., 2010</a>) show striatal dopamine release tied to expected clinical benefit in Parkinson's disease</td><td>Ventral striatum (nucleus accumbens), dorsal striatum, prefrontal expectation circuits</td><td>Modulates motor symptoms and reward valuation; does not halt underlying dopaminergic neuron degeneration</td></tr>
+<tr><td><strong>Conditioning &amp; Learned Treatment Responses</strong></td><td>Repeated pairing of active drugs with cues (taste, injection ritual) can elicit conditioned physiological responses even without conscious expectation</td><td>Conditioned autonomic, endocrine, and immune pathways alongside cortical appraisal</td><td>Effects typically extinguish without periodic active-drug reinforcement; cannot replace disease-modifying therapy</td></tr>
+<tr><td><strong>Expectation &amp; Pain-Processing Brain Regions</strong></td><td>fMRI studies show prefrontal appraisal regions modulate activity in nociceptive processing hubs</td><td>dlPFC, ventromedial PFC (vmPFC), insula, thalamus, dorsal horn of spinal cord</td><td>Modulates perceived pain and distress rather than repairing tissue tears, tumors, or infections</td></tr>
+<tr><td><strong>Clinical Context, Open-Label &amp; Trial Confounders</strong></td><td>Randomized open-label trials reported improved global IBS symptoms (<a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0015591" target="_blank" rel="noopener noreferrer">Kaptchuk et al., 2010</a>) and reduced chronic low back pain and disability when added to usual care (<a href="https://pubmed.ncbi.nlm.nih.gov/27755279/" target="_blank" rel="noopener noreferrer">Carvalho et al., 2016</a>)</td><td>Patient&ndash;clinician communication, treatment rationale, and contextual appraisal</td><td>Clinical trial "placebo arm" gains also reflect natural disease course, regression to the mean, and reporting effects—not pure neurobiology</td></tr>
+</tbody>
+</table>
+
 
     <h2>Key Takeaways: The Biology of Belief</h2>
     <div class="summary-box">
@@ -16335,15 +16363,15 @@ export const articles: Article[] = [
   {
     id: "mars-colonisation-engineering",
     slug: "13-engineering-problems-mars-colonisation-harder-than-told",
-    title: "The 13 Engineering Problems That Make Mars Colonisation Harder Than You've Been Told",
-    metaTitle: "Mars Colonisation: 13 Engineering Barriers Explained",
+    title: "The 13 Engineering Problems That Make Mars Colonization Harder Than You've Been Told",
+    metaTitle: "Mars Colonization: 13 Engineering Barriers & TRLs",
     excerpt:
       "Mars colonisation faces 13 overlapping engineering problems that no current technology fully solves. Here's what the optimistic timelines consistently leave out.",
-    metaDescription: "Landing on Mars is the easy part. Radiation, perchlorate soil, and launch windows are 3 of 13 engineering barriers that make Musk's 2029 colonisation harder.",
+    metaDescription: "Landing on Mars is not building a permanent settlement. Review 13 engineering barriers—radiation, dust, EDL, ISRU, and power—using the NASA TRL framework.",
     content: `
       <h2>The Gap Between the Announcement and the Physics</h2>
  
-      <p>SpaceX has announced Mars landing timelines several times. The dates keep shifting. That is not a project management failure. It is what happens when the physics of keeping humans alive on another planet collides with the reality of building the technology to do it.</p>
+      <p>Landing a spacecraft on Mars is not the same as establishing a permanent human settlement. While robotic rovers and orbiters have proven basic entry, navigation, and surface operations, keeping people alive for years on Mars requires solving 13 coupled engineering challenges—from galactic cosmic radiation and multi-ton heavy landing systems to closed-loop life support, perchlorate-laden dust, and industrial-scale resource production—most of which remain far below operational settlement readiness. No commercial or government Mars colonization date is currently confirmed.</p>
  
       <p>None of the problems with Mars colonisation are secret. They are all published in peer-reviewed journals, NASA technical reports, and aerospace engineering literature. They just rarely appear together in one place, which makes each one feel manageable in isolation. Together, they paint a picture significantly more sobering than most public announcements convey.</p>
  
@@ -16413,6 +16441,30 @@ export const articles: Article[] = [
         </tbody>
       </table>
  
+<h2>Mars Engineering Risk Matrix and Indicative NASA TRL Framework (TRL 1&ndash;9)</h2>
+<p>Under <a href="https://www.nasa.gov/directorates/somd/space-communications-navigation-program/technology-readiness-levels/" target="_blank" rel="noopener noreferrer">NASA's Technology Readiness Level (TRL) framework</a> (TRL 1 basic principles through TRL 9 flight-proven mission operations), a TRL applies strictly to a <strong>specific hardware component or system</strong>, never to an entire broad problem domain. Unless an official NASA rating is independently documented, component ratings below are <strong>indicative assessments based on NASA's official TRL definitions</strong>, synthesized with the <a href="https://www.nationalacademies.org/read/28594/chapter/4" target="_blank" rel="noopener noreferrer">National Academies Mars Human Exploration Strategy</a> and <a href="https://www.nasa.gov/wp-content/uploads/2026/07/martian-dust-exposure-limits-sp-20260005907.pdf" target="_blank" rel="noopener noreferrer">NASA/SP-20260005907 Martian Dust Exposure Limits (July 2026)</a>:</p>
+<table>
+<thead>
+<tr><th>Engineering Risk</th><th>Why It Matters</th><th>Existing Demonstration / Evidence</th><th>Current Limitation</th><th>Indicative Component TRL (Based on NASA Definitions)</th><th>Remaining Milestone</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>1. Interplanetary Radiation</strong></td><td>Galactic cosmic rays &amp; solar particle events raise cancer/CNS risks</td><td>MSL RAD dosimetry on transit &amp; Mars surface</td><td>Active magnetic shielding unbuilt; heavy mass penalty for passive walls</td><td>Not established / not directly comparable (broad hazard)</td><td>Validate crew-scale storm shelter &amp; regolith shielding</td></tr>
+<tr><td><strong>2. Heavy Entry, Descent &amp; Landing (EDL)</strong></td><td>Human habitats need ~20&ndash;40 metric tons vs. ~1-ton rover record</td><td>6-m LOFTID inflatable decelerator Earth re-entry (2022)</td><td>LOFTID was a 6-m Earth test and did <strong>not</strong> prove human-class Mars EDL; &gt;10-m Mars aeroshells &amp; supersonic retropropulsion remain unflown at Mars</td><td>Indicative: LOFTID 6-m Earth demo ~TRL 6&ndash;7; human-class Mars EDL not established</td><td>Flight-demonstrate human-class Mars EDL vehicle</td></tr>
+<tr><td><strong>3. Closed-Loop Life Support (ECLSS)</strong></td><td>Resupply from Earth takes 6&ndash;9+ months per launch window</td><td>ISS water (~98%) &amp; oxygen recovery loops</td><td>Frequent spare-part replacement; not fully closed for multi-year autonomy</td><td>Indicative: ISS ECLSS components TRL 9 in LEO; Mars-autonomous ECLSS not established</td><td>Demonstrate multi-year zero-resupply reliability</td></tr>
+<tr><td><strong>4. Surface Power &amp; Energy Storage</strong></td><td>Dust storms cut solar output; habitats need continuous kW-scale power</td><td>Kilopower KRUSTY ground nuclear test (2018); rover RTGs</td><td>No flight-qualified fission surface reactor on Mars yet</td><td>Indicative: Kilopower ground demo ~TRL 5&ndash;6; flight Mars fission system not established</td><td>Flight-qualify lunar/Martian fission surface power</td></tr>
+<tr><td><strong>5. In-Situ Resource Utilization (ISRU)</strong></td><td>Launching return propellant from Earth is mass-prohibitive</td><td>Perseverance MOXIE (~1% scale demo) produced 122 g total O<sub>2</sub> across 16 runs</td><td>A successful ~1% subscale demo is orders of magnitude below a full-scale operational propellant plant requiring tens of metric tons</td><td>Indicative: MOXIE subscale demo ~TRL 7&ndash;8; full-scale propellant plant not established</td><td>Scale CO<sub>2</sub>-to-O<sub>2</sub> &amp; methane plant by ~100&ndash;1,000&times;</td></tr>
+<tr><td><strong>6. Water Extraction &amp; Processing</strong></td><td>Essential for drinking, oxygen, and Sabatier methane fuel</td><td>Orbital radar mapping of subsurface water ice</td><td>No robotic drilling/melting/purification plant tested on Mars</td><td>Not established / not directly comparable</td><td>Demonstrate autonomous subsurface ice mining &amp; purification</td></tr>
+<tr><td><strong>7. Martian Dust Exposure &amp; Toxicity</strong></td><td>Fine (~1.5 &mu;m) respirable dust infiltrates airlocks &amp; lungs</td><td>NASA/SP-20260005907 sets interim 30-day limit &lt;0.1 mg/m&sup3; (&lt;10 &mu;m)</td><td>Long-term (&gt;30-day) toxicological limits &amp; peak post-EVA spikes still under study</td><td>Not established / not directly comparable</td><td>Validate suitport dust exclusion &amp; multi-year PELs</td></tr>
+<tr><td><strong>8. Perchlorates &amp; Regolith Handling</strong></td><td>0.2&ndash;0.4 wt% perchlorates in dusty Mars soils disrupt thyroid function</td><td>Phoenix &amp; Curiosity soil chemistry assays</td><td>Large-scale soil washing/remediation unproven in Martian conditions</td><td>Not established / not directly comparable</td><td>Demonstrate safe regolith sealing &amp; perchlorate remediation</td></tr>
+<tr><td><strong>9. Habitat Pressure, Thermal &amp; Shielding</strong></td><td>Mars surface pressure is &lt;1% of Earth's; temps swing &gt;100 &deg;C</td><td>ISS metal modules &amp; BEAM inflatable module in LEO</td><td>No pressurized human habitat tested on Martian regolith</td><td>Indicative: LEO BEAM module TRL 8&ndash;9; Mars surface habitat not established</td><td>Qualify durable Mars surface habitat &amp; airlocks</td></tr>
+<tr><td><strong>10. Food Production &amp; Human Health</strong></td><td>Prepackaged nutrition degrades; microgravity/0.38g effects unknown</td><td>ISS Veggie/APH salad crops; 1-year LEO crew studies</td><td>Zero human data on long-term 0.38g partial gravity or caloric self-sufficiency</td><td>Not established / not directly comparable</td><td>Conduct partial-gravity health &amp; staple-crop trials</td></tr>
+<tr><td><strong>11. Surface Mobility &amp; Maintenance</strong></td><td>Crews must traverse kilometers and repair hardware without Earth spares</td><td>Curiosity/Perseverance wheels; Apollo LRV (short duration)</td><td>Abrasive dust, wheel wear, and pressurized-rover field repair remain hard</td><td>Indicative: robotic rovers TRL 9; pressurized Mars crew rover not established</td><td>Test long-life pressurized surface rover on Moon first</td></tr>
+<tr><td><strong>12. Communication Delays &amp; Autonomy</strong></td><td>4&ndash;24 min one-way light delay + 2-week solar conjunction blackouts</td><td>Deep Space Network &amp; Delay-Tolerant Networking (DTN) trials</td><td>Real-time mission control impossible during medical/EDL emergencies</td><td>Indicative: DTN protocols ~TRL 7&ndash;8; autonomous medical/ops AI not established</td><td>Deploy autonomous onboard fault &amp; medical decision systems</td></tr>
+<tr><td><strong>13. Planetary Protection &amp; Return Capability</strong></td><td>Preventing forward/backward contamination &amp; launching from Mars</td><td>COSPAR planetary protection protocols; Mars orbiters</td><td>No spacecraft has ever launched from Mars's surface (Mars Ascent Vehicle)</td><td>Indicative: Mars Ascent Vehicle not flight-proven (not established for crew)</td><td>Demonstrate Mars surface launch &amp; sample containment</td></tr>
+</tbody>
+</table>
+
+
       <h2>Conclusion</h2>
  
       <p>None of these problems are necessarily unsolvable. Human ingenuity has resolved more daunting challenges before. But they are simultaneously unsolved, and a viable Mars colony requires all of them to be solved at the same time, reliably, in an environment where failure means people die and help is seven months away.</p>
@@ -17627,6 +17679,8 @@ export const articles: Article[] = [
     <p>Most hydrogen produced today is "grey hydrogen," made from natural gas through steam methane reforming. It is cheap but carbon-intensive. "Green hydrogen," made by splitting water using renewable electricity through electrolyzers, is clean but expensive, currently running at roughly three to five times the cost of grey hydrogen depending on electricity prices and electrolyzer efficiency.</p>
     <p>An artificial leaf bypasses the electricity step entirely. Sunlight drives the chemistry directly, which removes a conversion loss and potentially reduces costs. If the cost and durability challenges can be solved, direct solar-to-hydrogen devices could undercut electrolyzers on operating costs in sunlight-rich regions.</p>
     <p>This matters because hydrogen is one of the harder parts of the energy transition. It is difficult to electrify directly using solar or wind. Steel production, long-haul shipping, and aviation all need a chemical fuel or feedstock, and green hydrogen is one of the more credible candidates. Research into <a href="https://www.curiosityfields.com/article/sustainable-cities-2050-urban-innovation">sustainable urban systems</a> increasingly treats hydrogen infrastructure as part of the long-term picture.</p>
+
+<p>Producing solar hydrogen cleanly is only half the engineering equation—capturing and transporting that gas still confronts <a href="/article/hydrogen-storage-bottleneck-explained">hydrogen storage challenges</a> tied to compression, liquefaction, and tank weight.</p>
 
     <h2>Where the Research Frontier Is Now</h2>
     <p>Several research directions are producing genuinely interesting results.</p>
@@ -22965,11 +23019,11 @@ category: "artificial-intelligence",
   id: "auto-13",
   slug: "hydrogen-storage-bottleneck-explained",
   title: "Hydrogen Could Power the Future If Engineers Solve One Problem",
-  metaTitle: "Hydrogen Storage Problem: Why Engineers Still Struggle", // 54 chars
+  metaTitle: "Hydrogen Storage Bottleneck: Gas, Liquid & Hydrides", // 54 chars
   excerpt: "Compression, cooling, and hydrogen embrittlement quietly erase up to a third of hydrogen's energy advantage before it ever reaches an engine or fuel cell.",
-  metaDescription: "Hydrogen holds three times gasoline's usable energy per kilogram, yet compression and liquefaction waste a third of it before a single mile gets driven.", // 152 chars
+  metaDescription: "Hydrogen packs 3x gasoline's energy per kg, yet storage stays a bottleneck. Compare 700-bar gas, liquid H2, and metal hydrides at tank and material scale.", // 152 chars
   content: `
-<p>Hydrogen is not short on energy. It is short on a practical way to hold that energy still. A kilogram packs almost three times the usable energy of a kilogram of gasoline.</p>
+<p>Hydrogen carries nearly three times more usable energy per kilogram than gasoline (~33.3 kWh/kg lower heating value), yet <strong>storing hydrogen compactly, safely, and efficiently remains the central engineering bottleneck</strong> of the hydrogen economy. Because hydrogen gas has extremely low volumetric density at ambient conditions, packing practical quantities into a vehicle or facility requires either high-pressure 700-bar composite tanks, cryogenic liquefaction at 20 K (&minus;253 &deg;C) with continuous boil-off management, or solid-state metal hydrides that trade lower pressure for heavy host lattices and demanding heat-management kinetics.</p>
 <p>Yet the gas is so thin that storing it wastes a third of that advantage before a single mile gets driven. That storage penalty, not production cost, is the one problem engineers have not solved at scale.</p>
 
 <p>Hydrogen slips through steel the way water slips through sand. That single fact explains most of the industry's remaining engineering headaches.</p>
@@ -23010,6 +23064,27 @@ category: "artificial-intelligence",
 <p>Reducing or replacing that iridium requirement would cut both the cost and supply chain risk of scaling green hydrogen production, a bottleneck that sits upstream of every storage question discussed so far in this piece.</p>
 <p>Production efficiency is also improving on its own terms, independent of the storage bottleneck. Some of that progress traces back to methods like the <a href="/article/the-artificial-leaf-that-converts-sunlight-and-water-directly-into-hydrogen-fuel">artificial leaf hydrogen process</a>, which generates the gas directly from sunlight and water.</p>
 <p>None of these fixes are finished products yet. They remain active research directions, and current evidence suggests commercial parity with fossil alternatives in heavy industry is still years away rather than months.</p>
+
+<h2>Compressed Gas vs. Liquid Hydrogen vs. Metal Hydrides: System vs. Material Trade-Offs</h2>
+<p>Evaluating hydrogen storage requires keeping <strong>material-level capacity</strong> strictly separate from <strong>full storage-system capacity</strong> (which includes the pressure vessel, insulation, valves, and heat exchanger) and separating <strong>gravimetric capacity</strong> (wt% or kWh/kg) from <strong>volumetric capacity</strong> (kg H<sub>2</sub>/L or kWh/L). Data from the <a href="https://www.energy.gov/cmei/fuels/physical-hydrogen-storage" target="_blank" rel="noopener noreferrer">U.S. Department of Energy (DOE) Physical Hydrogen Storage benchmarks</a>, <a href="https://www1.eere.energy.gov/hydrogenandfuelcells/pdfs/best_practices_hydrogen_storage.pdf" target="_blank" rel="noopener noreferrer">DOE Hydrogen Storage Characterization Best Practices</a>, <a href="https://www.energy.gov/cmei/fuels/metal-hydride-storage-materials" target="_blank" rel="noopener noreferrer">DOE Metal Hydride Storage Materials program</a>, and <a href="https://www.sciencedirect.com/science/article/pii/S0360319925019020" target="_blank" rel="noopener noreferrer">2025 peer-reviewed metal hydride reviews</a> illustrate why no single method dominates every application:</p>
+<table>
+<thead>
+<tr><th>Comparison Dimension</th><th>Compressed Gaseous H<sub>2</sub> (700 bar Type IV)</th><th>Pure Liquid Hydrogen (LH<sub>2</sub>, Cryogenic)</th><th>Metal &amp; Complex Hydrides (e.g., LaNi<sub>5</sub>H<sub>6</sub>, NaAlH<sub>4</sub>, MgH<sub>2</sub>)</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Storage Mechanism</strong></td><td>Physical compression inside carbon-fiber-wrapped polymer-liner tank</td><td>Cryogenic phase change into pure liquid inside vacuum-insulated cryostat (distinct from cryo-compressed CcH<sub>2</sub>)</td><td>Chemical/interstitial absorption into solid metal or complex hydride lattice</td></tr>
+<tr><td><strong>Typical Operating Pressure</strong></td><td>350 bar (heavy duty) or 700 bar (~10,000 psi, light duty)</td><td>Low pressure (~1&ndash;10 bar)</td><td>Low-to-moderate (~1&ndash;100 bar depending on alloy)</td></tr>
+<tr><td><strong>Operating Temperature</strong></td><td>Near-ambient (~233&ndash;358 K; pre-cooling during fast fill)</td><td>~20 K (&minus;253 &deg;C)</td><td>~30&ndash;100 &deg;C (intermetallics like LaNi<sub>5</sub>) up to &gt;300 &deg;C (MgH<sub>2</sub>)</td></tr>
+<tr><td><strong>Gravimetric Capacity (System vs. Material)</strong></td><td><strong>System-level:</strong> ~4.2 wt% (~1.4 kWh/kg system, Argonne/DOE 700-bar Type IV status; DOE ultimate target 6.5 wt%)</td><td><strong>System-level:</strong> Depends strongly on tank scale, vacuum-jacketed cryostat mass, and boil-off hardware (favors large-scale vessels over small mobile tanks; distinct from cryo-compressed systems)</td><td><strong>Material-level only:</strong> ~1.38&ndash;1.4 wt% (LaNi<sub>5</sub>H<sub>6</sub>, per DOE Best Practices), ~5.6 wt% theoretical (NaAlH<sub>4</sub>), ~7.6 wt% theoretical (MgH<sub>2</sub>); <strong>full system</strong> is substantially lower after adding vessel &amp; thermal hardware</td></tr>
+<tr><td><strong>Volumetric Capacity</strong></td><td><strong>System-level:</strong> ~0.024 kg H<sub>2</sub>/L (~0.8 kWh/L system at 700 bar; DOE ultimate target 0.050 kg/L)</td><td><strong>Fluid-level:</strong> ~0.071 kg H<sub>2</sub>/L (system-level lower due to vacuum insulation and piping)</td><td><strong>Material-level:</strong> Can exceed liquid H<sub>2</sub> density inside the crystal lattice; system-level reduced by void fraction and heat-exchanger volume</td></tr>
+<tr><td><strong>Tank / System Mass Implications</strong></td><td>Heavy carbon-fiber pressure vessel dominates system cost and mass</td><td>Double-walled vacuum-jacketed cryostat adds bulk; favors large-volume tanks</td><td>Heavy metal host mass + thermal management hardware penalize mobile weight</td></tr>
+<tr><td><strong>Energy for Compression, Liquefaction, or Release</strong></td><td>~10%&ndash;15% of H<sub>2</sub> energy content for 700-bar compression</td><td>~30%&ndash;40% of H<sub>2</sub> energy content for commercial liquefaction (theoretical minimum lower)</td><td>Exothermic absorption requires heat rejection; endothermic desorption requires heat input (high for MgH<sub>2</sub>)</td></tr>
+<tr><td><strong>Thermal Management</strong></td><td>Refueling pre-cooling (&minus;40 &deg;C) to limit compression heating</td><td>Multi-layer vacuum insulation; continuous boil-off venting during dormancy</td><td>High-capacity internal heat exchangers required for fast refueling and release kinetics</td></tr>
+<tr><td><strong>Safety &amp; Operational Constraints</strong></td><td>High-pressure rupture hazard, hydrogen embrittlement of metals, permeation</td><td>Cryogenic frostbite/embrittlement, boil-off gas venting in enclosed spaces</td><td>Lower pressure safety benefit, but pyrophoricity/moisture sensitivity in complex hydrides and slow kinetics</td></tr>
+<tr><td><strong>Commercial Maturity &amp; Applications</strong></td><td><strong>Commercially deployed:</strong> FCEV passenger cars, buses, regional trucks</td><td><strong>Commercially deployed (niche/bulk):</strong> Aerospace propellants, bulk shipping, heavy liquid hubs</td><td><strong>Stationary / research stage:</strong> Niche stationary storage &amp; forklifts (intermetallics); complex/Mg hydrides &amp; near-ambient MOFs remain R&amp;D</td></tr>
+</tbody>
+</table>
+
 
 <h2>Conclusion</h2>
 <p>Hydrogen was never the fuel that needed inventing. Splitting water apart has been chemically possible for two centuries. What remained unsolved was always what happens after the hydrogen exists.</p>
@@ -23379,15 +23454,15 @@ category: "artificial-intelligence",
   category: "astronomy", // TODO: verify exact casing against live category array
   tags: ["Astronaut Tools", "NASA Engineering", "Spacewalks", "Space Technology"], // TODO: verify casing against live tag taxonomy
   excerpt: "NASA rebuilt every wrench, drill, and glove from zero because vacuum welds metal shut and boils lubricant away. Here is the engineering behind astronaut tools.",
-  metaTitle: "Astronaut Tools NASA Had to Reinvent From Scratch",
-  metaDescription: "Astronaut tools fail instantly in vacuum without redesign. Discover why NASA rebuilds every drill, wrench, and glove from scratch just to survive space.",
+  metaTitle: "Astronaut EVA Tools: NASA Torque, Gloves & Tethers",
+  metaDescription: "Why ordinary tools fail in vacuum. Compare NASA's Pistol Grip Tool, Power Ratchet Tool, pressurized glove limits, and EVA tethers using NASA specs.",
   coverImage: "/images/articles/astronaut-tools-spacewalk-engineering.jpg", // TODO: upload cover image, slug-based naming
   publishedAt: "2026-07-26", // TODO: set actual publish date
   author: authors[0],
   readTime: 6,
   featured: false,
   content: `
-<p>Astronauts do not pack a toolbox from the local hardware store. Every wrench, drill, and glove they carry into orbit gets rebuilt from scratch for a place where metal welds itself shut and oil turns to gas within minutes.</p>
+<p>Ordinary terrestrial tools cannot be used unchanged on a spacewalk because clean, oxide-free, compatible metal surfaces pressed into intimate contact in vacuum can cold-weld (vacuum alone does not automatically cause cold welding, so NASA relies on coatings, dissimilar alloys, and dry-film lubricants to prevent it), standard wet lubricants outgas, extreme thermal swings seize mechanisms, and microgravity turns every unrestrained wrench twist into an equal-and-opposite spin of the astronaut's body. Worse still, NASA's Extravehicular Mobility Unit (EMU) gloves are pressurized to roughly 4.3 psi against vacuum—turning fine finger movement into a strenuous forearm workout that requires oversized grips, programmable torque limiters, and continuous tethering.</p>
 <p>NASA calls this discipline EVA tool engineering, built purely because ordinary tools fail fast in vacuum. Every design choice below solves one specific way space tries to disable an astronaut's hands.</p>
 
 <h2>Why an Ordinary Wrench Would Kill a Spacewalk</h2>
@@ -23426,6 +23501,24 @@ category: "artificial-intelligence",
 <p>NASA has since tested electrodynamic dust shields that use an oscillating electric field to lift charged regolith particles off a surface entirely, a technology now being adapted specifically for glove joints and suit zippers ahead of Artemis surface missions where dust exposure will last for weeks rather than mere days.</p>
 <p><a href="/article/13-engineering-problems-mars-colonisation-harder-than-told">Mars colonization engineering</a> pushes cold vacuum tool design to its harshest extreme yet, since a crew years from resupply cannot afford to lose a single wrench to carelessness.</p>
 <p>A cold, thin Martian atmosphere behaves nothing like the hard vacuum of low Earth orbit, forcing entirely new seals, lubricants, and torque calculations for gear that must keep working for years without a single resupply flight.</p>
+
+<h2>NASA EVA Tool Engineering Specifications and Design Constraints</h2>
+<p>Every tool carried outside the International Space Station or on Hubble servicing missions is certified to strict <a href="https://www.nasa.gov/reference/jsc-eva-systems/" target="_blank" rel="noopener noreferrer">NASA Johnson Space Center EVA Systems</a> standards. Because torque and speed specifications vary by specific hardware model—documented in <a href="https://asd.gsfc.nasa.gov/archive/sm3a/sm3a_fact_sheets.html" target="_blank" rel="noopener noreferrer">NASA Hubble Servicing Mission 3A tool sheets</a>, <a href="https://www.techbriefs.com/component/content/article/28401-gsc-13706" target="_blank" rel="noopener noreferrer">NASA Goddard Pistol Grip Tool specifications</a>, and <a href="https://www.nasa.gov/centers-and-facilities/johnson/spacewalk-spacesuit-basics/" target="_blank" rel="noopener noreferrer">NASA Spacewalk Spacesuit Basics</a>—the table below keeps each tool's verified parameters distinct:</p>
+<table>
+<thead>
+<tr><th>EVA Tool / Subsystem</th><th>Torque &amp; Speed Control (Model-Specific)</th><th>Power Source &amp; Drive</th><th>Glove Ergonomics, Retention &amp; Thermal / Suit Constraints</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Pistol Grip Tool (PGT)</strong> (NASA Goddard / ISS &amp; Hubble)</td><td>Computer-controlled up to <strong>25 ft-lbs (34 N&middot;m)</strong> motorized (up to <strong>38 ft-lbs</strong> manual override); programmable speed up to <strong>60 RPM</strong> and turn-count limits</td><td>Self-contained rechargeable battery pack; 3/8-inch (~9.5 mm) drive</td><td>Oversized pistol grip &amp; trigger sized for pressurized gloves; logs fastener torque data; tethered via D-ring</td></tr>
+<tr><td><strong>Power Ratchet Tool (PRT)</strong> (NASA Hubble SM3A)</td><td><strong>0.5 to 25 ft-lbs</strong> motorized torque; up to <strong>75 ft-lbs</strong> manual torque; controlled speed and turn-count settings</td><td>28-volt silver-zinc battery module with controller &amp; umbilical; 3/8-inch right-angle drive (8 lb Earth mass)</td><td>Right-angle head reaches tight telescope bays; larger external battery/controller requires dual-point tether management</td></tr>
+<tr><td><strong>Manual Ratchets &amp; Wrenches</strong> (EVA hand tools)</td><td>Human-limited torque; requires rigid foot restraint (APFR) to prevent astronaut body rotation</td><td>Manual; oversized sockets and low-profile levers</td><td>Large knurled handles prevent glove-bladder pinching; anodized/coated dissimilar alloys resist cold welding and galling</td></tr>
+<tr><td><strong>Tethering &amp; Restraint Systems</strong> (Retractable Equipment Tethers / Waist Tethers)</td><td>Not torque-producing; rated for load retention and crew safety</td><td>Mechanical spring-reel or fixed braided wire/webbing</td><td>Dual-action locking hooks operable with stiff pressurized gloves; prevents orbital debris loss</td></tr>
+<tr><td><strong>Tool Bags &amp; Worksite Management</strong> (Crew Lock Bag / Mini-Workstation)</td><td>Organizes sockets, extensions, and spare fasteners at chest/waist reach</td><td>Passive fabric/metal carrier mounted to EMU Display and Control Module / waist</td><td>Zero-loose-item discipline; every socket locks onto tool caddies before release</td></tr>
+<tr><td><strong>Pressurized Glove Ergonomics</strong> (EMU Phase VI Gloves)</td><td>Limits pinch/grip endurance due to 4.3 psi suit pressure stiffening the bladder</td><td>Suit-integrated finger heaters for cold eclipse periods</td><td>Thick multi-layer thermal/micrometeoroid shell reduces tactile feedback; NASA uses <a href="https://www.nasa.gov/missions/station/glove-inspection-technology-lends-a-helping-hand-to-future-spacewalks/" target="_blank" rel="noopener noreferrer">automated glove inspection</a> to catch wear or sharp-edge cuts</td></tr>
+<tr><td><strong>Thermal &amp; Material Compatibility</strong></td><td>Survives roughly &minus;150 &deg;C to +120 &deg;C orbital thermal swings</td><td>Dry-film lubricants (e.g., MoS<sub>2</sub>) and dissimilar coated metals</td><td>Eliminates wet oils that outgas onto optics; avoids sharp burrs that could puncture suit gloves</td></tr>
+</tbody>
+</table>
+
 
 <h2>The Real Lesson Behind the Toolbox</h2>
 <p>Every wrench, glove, and drill in a spacewalker's kit exists because engineers refused to assume anything built for Earth would survive somewhere else. That same instinct now shapes tools meant for lunar dust and thin Martian air, years before a single boot lands there.</p>
@@ -31704,6 +31797,8 @@ content: `
 <p>For decades this pathway was proposed as the source of blindsight based on correlation alone. A 2019 study in Nature Communications tested it directly in monkeys with V1 lesions. Researchers selectively blocked the connection between the superior colliculus and the ventrolateral pulvinar and found that visually guided eye movements into the blind field broke down, confirming the pathway does not just accompany blindsight, it causes it.</p>
 <p>That same unconscious routing is part of why <a href="https://www.curiosityfields.com/article/brain-chips-paralysis-movement-restoration">neural interfaces built to restore movement after paralysis</a> can sometimes bypass damaged circuits rather than repair them directly, since the brain has more than one route to the same outcome.</p>
 
+<p>That separation between conscious experience and underlying sensory integration also appears in the <a href="/article/rubber-hand-illusion-explained-body-ownership-brain">rubber hand illusion</a>, where synchronized vision and touch reshape perceived body ownership.</p>
+
 <h2>Why This Rewrites the Line Between Seeing and Knowing</h2>
 <p>Blindsight is not extra vision or a hidden superpower. It shows that conscious visual experience is a distinct, later layer built on top of raw visual processing, not identical to it. The processing can survive intact while the awareness layer on top of it is destroyed, and the two rarely get studied as separate systems because in healthy vision they are inseparable.</p>
 <p>This is why blindsight keeps showing up in consciousness research well outside ophthalmology. It is one of the cleanest natural experiments demonstrating that <a href="https://www.curiosityfields.com/article/left-brain-right-brain-myth-neuroscience">popular models of how the brain divides its labor</a> are usually cruder than the underlying neuroscience.</p>
@@ -32310,9 +32405,9 @@ content: `
   id: "rubber-hand-illusion-explained-body-ownership-brain",
   slug: "rubber-hand-illusion-explained-body-ownership-brain",
   title: "Tapping A Plastic Arm Synchronously Tricks The Brain In Minutes",
-  metaTitle: "Rubber Hand Illusion: How Your Brain Adopts a Fake Hand", // 55 chars
+  metaTitle: "Rubber Hand Illusion: How the Brain Maps Ownership", // 55 chars
   excerpt: "Stroke a hidden real hand and a visible rubber one at exactly the same time, and within about a minute the brain starts treating the fake hand as part of the body. Neuroscientists have mapped the exact mechanism, and it says something surprising about how fragile the sense of self really is.", // 292 chars, distinct from metaDescription
-  metaDescription: "The rubber hand illusion tricks your brain into feeling a fake hand is real after about a minute of synchronized touch. Here is the neuroscience behind it.", // 155 chars, distinct from excerpt
+  metaDescription: "See how synchronized touch and vision shift body ownership in the rubber hand illusion, step-by-step lab controls, and why drift and ownership dissociate.", // 155 chars, distinct from excerpt
   category: "psychology-mind",
   author: authors[0], // TODO CONFIRM: needs a psychology/neuroscience-desk author, not verified against your live authors[] array
   coverImage: "/images/articles/rubber-hand-illusion-explained-body-ownership-brain.jpg", // TODO: create and upload, slug-based filename convention
@@ -32322,7 +32417,7 @@ content: `
   editorsPick: false, // TODO: confirm
   tags: ["Psychology", "Neuroscience", "Cognitive Science", "Body Ownership", "Explainers"], // TODO: verify tag casing against your live tag taxonomy array
   content: `
-<p class="lead">The rubber hand illusion is a classic psychology experiment where a person watches a fake hand being stroked in sync with their own hidden real hand, and within about a minute their brain starts treating the fake hand as part of their body. It sounds like a magic trick, but it's a well-replicated demonstration of how the brain builds the feeling of "this is my body" from moment-to-moment sensory evidence rather than fixed certainty.</p>
+<p class="lead">The rubber hand illusion demonstrates that the brain's sense of <strong>body ownership</strong> is not fixed—it is continuously constructed through <strong>multisensory integration</strong> of vision, touch, and proprioception (your internal sense of limb position). First reported by <a href="https://www.nature.com/articles/35784" target="_blank" rel="noopener noreferrer">Botvinick and Cohen in <em>Nature</em> (1998)</a>, watching a visible prosthetic hand stroked in synchrony with your own hidden hand can cause many—though not all—participants to feel the touch as originating in the rubber hand. Timing and intensity vary widely across individuals and protocols, and crucially, subjective ownership and measurable proprioceptive drift are distinct outcomes that can dissociate.</p>
 
 <h2>What The Rubber Hand Illusion Actually Shows</h2>
 <p>The illusion shows that a sense of body ownership is not automatic or fixed. It's constructed live by the brain, and it can be redirected onto an object that isn't part of the body at all if the sensory evidence lines up convincingly enough.</p>
@@ -32351,6 +32446,24 @@ content: `
 <h2>What The Illusion Reveals About The Feeling Of Self</h2>
 <p>The rubber hand illusion is often introduced as a party trick, but its real significance is what it says about the brain's default assumptions. The sense of owning a body isn't verified against some fixed internal record of what a person's hand looks like; it's inferred fresh, moment to moment, from whichever sensory evidence currently fits together best.</p>
 <p>That inference process runs constantly and mostly invisibly, the same way <a href="https://www.curiosityfields.com/article/why-walking-through-doorways-makes-you-forget">the brain quietly resets its working model of a situation</a> when the surrounding context changes. Body ownership just happens to be one of the few places where researchers can deliberately hijack that process with nothing more than two paintbrushes and a fake hand.</p>
+
+<h2>Step-by-Step Rubber Hand Illusion Protocol and Dissociation of Measures</h2>
+<p>In controlled laboratory studies—including <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3125296/" target="_blank" rel="noopener noreferrer">Rohde, Di Luca, and Ernst (2011)</a> and <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8599369/" target="_blank" rel="noopener noreferrer">sustained rubber hand illusion investigations (2021)</a>—researchers separate <strong>subjective ownership</strong> from <strong>proprioceptive drift</strong> because spatial recalibration of hand position and the conscious feeling of owning the fake hand do not always move together:</p>
+<table>
+<thead>
+<tr><th>Experimental Step</th><th>What Happens in the Lab</th><th>Sensory / Cognitive Process Tested</th><th>Key Control or Methodological Caveat</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>1. Hide Real Hand</strong></td><td>Participant's real hand rests behind an opaque vertical screen out of sight</td><td>Isolates proprioception and touch from direct visual feedback</td><td>Hand posture must match anatomical orientation to avoid baseline discomfort</td></tr>
+<tr><td><strong>2. Place Visible Artificial Hand</strong></td><td>Life-sized rubber hand sits directly in front of the participant in an anatomically plausible pose</td><td>Establishes visual plausibility for body-schema matching</td><td>Implausible angles or non-hand objects sharply weaken subjective ownership</td></tr>
+<tr><td><strong>3. Synchronous Brushing</strong></td><td>Experimenter strokes matching fingers on both the visible rubber hand and hidden real hand at the exact same time</td><td>Visual&ndash;tactile multisensory integration binds seen touch to felt touch</td><td>Onset timing varies across participants and setups—it does not occur at exactly one minute for everyone</td></tr>
+<tr><td><strong>4. Asynchronous Brushing (Control)</strong></td><td>Visible and hidden hands are stroked out of phase (temporal mismatch)</td><td>Tests whether temporal synchrony—not mere viewing—drives ownership</td><td>Rohde et al. (2011) showed asynchronous stroking can actively suppress proprioceptive drift compared to vision-only controls</td></tr>
+<tr><td><strong>5. Subjective Ownership Questionnaire</strong></td><td>Participant rates agreement with statements (e.g., "It seemed as if the rubber hand were my hand") plus control items</td><td>Measures conscious, reportable sense of body ownership</td><td>Susceptible to suggestibility/demand characteristics if control statements are omitted</td></tr>
+<tr><td><strong>6. Proprioceptive Drift Measurement</strong></td><td>With eyes closed, participant points to or estimates the hidden real hand's position before and after stroking</td><td>Measures spatial updating of perceived limb location toward the fake hand</td><td><strong>Not identical to ownership:</strong> drift and subjective ownership can dissociate across conditions</td></tr>
+<tr><td><strong>7. Interpretation &amp; Limitations</strong></td><td>Researchers compare synchronous vs. asynchronous scores across both subjective and spatial metrics</td><td>Separates low-level multisensory spatial updating from higher-level body ownership</td><td>Not all healthy participants experience strong ownership; lab illusions do not generalize directly to clinical disorders without targeted testing</td></tr>
+</tbody>
+</table>
+
 
 <h2>Conclusion</h2>
 <p>A rubber hand becoming "yours" in under two minutes isn't a parlor trick so much as a demonstration of how provisional the feeling of embodiment really is. The brain isn't checking a fixed record of what belongs to it; it's running a constant, correctable best guess built from vision, touch, and position sense. That same mechanism now informs how engineers design prosthetics and how clinicians study disorders where the feeling of ownership breaks down on its own.</p>
@@ -32788,6 +32901,8 @@ content: `
 <p>The <a href="https://www.curiosityfields.com/article/sunk-cost-fallacy-psychology-failing-decisions">sunk cost fallacy</a> is a familiar example. A friend's failing project often looks obviously worth abandoning, while your own feels one more push from working.</p>
 <p><a href="https://doi.org/10.1177/0956797614535400" target="_blank" rel="noopener noreferrer">Igor Grossmann and Ethan Kross</a> tested a version of this called Solomon's paradox. Across three experiments with 693 participants, people reasoned more wisely about another person's problems than their own, showing more awareness of the limits of their knowledge, more openness to compromise, and more attention to other perspectives.</p>
  
+<p>Just as perspective shifts how we judge actions, laboratory perception studies such as the <a href="/article/rubber-hand-illusion-explained-body-ownership-brain">body ownership illusion</a> show how flexibly the brain updates its internal model of the self.</p>
+
 <h2>How Can You Judge Your Own Mistakes More Like an Outsider?</h2>
 <p>Self-distancing worked in those same experiments. When participants thought through their problem from a third-person perspective, the gap in wise reasoning disappeared. A common adaptation is to describe your mistake as if it happened to someone else, or to ask what you would tell a friend.</p>
 <p>Distance does not mean going easy. In four experiments, <a href="https://doi.org/10.1177/0146167212445599" target="_blank" rel="noopener noreferrer">Juliana Breines and Serena Chen</a> found that people who responded to failure with self-compassion were more motivated to improve than people given other responses, such as a self-esteem boost or positive distraction. The effect appeared across personal weaknesses, moral transgressions, and test performance.</p>
@@ -33169,6 +33284,8 @@ content: `
 <li>Troubleshooting a failed experiment: not automated, and it depends on human judgment.</li>
 </ul>
  
+<p>Outside the pressurized cabin, orbital repairs still depend heavily on specialized <a href="/article/astronaut-tools-spacewalk-engineering">astronaut EVA tools</a> engineered for controlled torque and zero-gravity tethering.</p>
+
 <h2>Will Robots Replace Astronauts in Space Labs?</h2>
 <p>No evidence supports replacement. Honda chief engineer Tom Sladek framed the goal as helping crews accomplish more with fewer personnel, not removing them. The near-term aim is routine tasks, so crews can spend time on work that needs judgment.</p>
 <p>A December 2025 <a href="https://arxiv.org/html/2512.23153v1" target="_blank" rel="noopener noreferrer">preprint on an intravehicular robot</a> notes that operational robots in human spaceflight mostly rely on remote control from the ground.</p>
